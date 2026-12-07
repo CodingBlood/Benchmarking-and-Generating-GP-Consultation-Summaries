@@ -1,0 +1,46 @@
+{
+  "Subjective": [
+    "Fatigue for about 2 months.",
+    "Fatigue did not come on acutely.",
+    "No clear cause for the onset of the fatigue.",
+    "Patient sleeps a lot.",
+    "Patient continues to feel tired despite sleeping a lot.",
+    "Patient can still do sport normally (climbing 2-3x per week).",
+    "Patient can still cycle normally.",
+    "Patient experiences more muscle pain than normal.",
+    "Patient experiences more low back pain than normal.",
+    "Patient experiences morning stiffness.",
+    "Patient has no respiratory symptoms.",
+    "Patient has no palpitations.",
+    "Patient has no chest pain.",
+    "Appetite is stable.",
+    "Weight is stable.",
+    "Stools are soft.",
+    "Defecation frequency is 3-4 times a day.",
+    "Micturition is normal.",
+    "Patient's request is to find out the cause of the fatigue."
+  ],
+  "Objective": [
+    "Blood pressure is 110/60 mmHg.",
+    "Pulse is 50-60 beats per minute and regular.",
+    "Auscultation of the lungs shows no abnormalities.",
+    "Abdomen has lively peristalsis.",
+    "Abdomen is not tender.",
+    "Patient has low lumbar paravertebral pain.",
+    "There are no abnormalities on pressure on the pelvis.",
+    "There is no left-right difference in the long back muscles.",
+    "Neck muscles are freely mobile."
+  ],
+  "Assessment": [
+    "Patient has had unexplained fatigue for 2 months.",
+    "Patient has mild muscle symptoms.",
+    "Patient has mild low back symptoms.",
+    "There are no alarm symptoms in the patient's symptoms."
+  ],
+  "Plan": [
+    "Blood tests requested: Hb/full blood count.",
+    "Blood tests requested: thyroid function.",
+    "Blood tests requested: inflammatory parameters.",
+    "Further management depends on the blood results."
+  ]
+}

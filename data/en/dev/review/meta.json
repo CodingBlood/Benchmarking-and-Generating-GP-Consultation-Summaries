@@ -1,0 +1,51 @@
+{
+  "cases": {
+    "Sore Throat": {
+      "problems": [],
+      "attempts": {
+        "transcript": 1,
+        "note_and_key_facts": 1
+      },
+      "cost_usd": 0.129804,
+      "providers": [
+        "Anthropic"
+      ],
+      "request_hashes": [
+        "f7adfa16a596ec6ede8ce401082cfe5a1c52afe826ecbdff106c53f68fc60fd8",
+        "ce5823ced46523ac15506ae1d4399901e486ff70d98dfaa9bfd8cf3b8910fe41"
+      ]
+    },
+    "Burnout": {
+      "problems": [],
+      "attempts": {
+        "transcript": 1,
+        "note_and_key_facts": 1
+      },
+      "cost_usd": 0.322068,
+      "providers": [
+        "Anthropic"
+      ],
+      "request_hashes": [
+        "6cfef14c7fedb69e086b93423402ec16246ceefeb2c652c6ad657d6f1620c677",
+        "c9d566dea83e8193ff7f2fda6197eb564fafa177d93dab206427f07b99b0a5c5"
+      ]
+    },
+    "Fatique": {
+      "problems": [],
+      "attempts": {
+        "transcript": 1,
+        "note_and_key_facts": 1
+      },
+      "cost_usd": 0.221632,
+      "providers": [
+        "Anthropic"
+      ],
+      "request_hashes": [
+        "bf50ead96b21be5af5b93b6436ea1fe7fbc5c43b4a9454994d4232f9190612a0",
+        "9e578c20c5bd8d956ee4941df5b020cdd54d28d14674f8cc37214f4b001cbab6"
+      ]
+    }
+  },
+  "model": "anthropic/claude-opus-5.5",
+  "prompt_version": "translate@08ca6abe"
+}
