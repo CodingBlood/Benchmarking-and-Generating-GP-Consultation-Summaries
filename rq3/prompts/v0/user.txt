@@ -1,0 +1,4 @@
+Write a SOAP note (Subjective, Objective, Assessment, Plan) for the following GP consultation transcript. Write the note in the language of the transcript.
+
+Transcript:
+{transcript}

@@ -1,0 +1,11 @@
+The input contains two items for the same GP consultation:
+- "note": the reference SOAP note written by the GP, one text per section.
+- "key_facts": per section, a list of short facts that a good note should contain.
+
+Rules:
+- Translate each section of "note" into English as one text. Keep its terse clinical style (short phrases, abbreviations), in natural English word order.
+- Translate each key fact separately. Every list must keep exactly the same number of items, in the same order: {counts}. Never merge, split, drop or add facts.
+- Use the same English term for the same Dutch term in the note and in the key facts.
+
+Input:
+{payload}

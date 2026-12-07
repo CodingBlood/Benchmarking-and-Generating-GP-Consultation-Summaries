@@ -1,0 +1,10 @@
+The input is the transcript of a recorded GP consultation, produced by speech-to-text. It is a JSON object with a list of {n_turns} speaker turns, in order. There are no speaker labels.
+
+Rules for this transcript:
+- Return exactly {n_turns} turns in the same order: output turn i is the translation of input turn i. Never merge, split, skip or reorder turns, even very short ones ("Ja.", "Oké.").
+- Keep the spoken register. Fillers, hesitations, repetitions, false starts, unfinished sentences and informal speech stay in, as natural spoken English.
+- Do not fix speech-to-text errors or garbled fragments; translate them as literally as possible.
+- Do not add speaker labels or notes. Keep line breaks inside a turn where they are.
+
+Input:
+{payload}
