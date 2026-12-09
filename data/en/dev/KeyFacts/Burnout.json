@@ -1,0 +1,50 @@
+{
+  "Subjective": [
+    "The patient has had palpitations for several months.",
+    "The patient has had rapid breathing for several months.",
+    "The symptoms have increased in the past 2 weeks.",
+    "The symptoms occur mainly at rest.",
+    "The patient has no chest pain.",
+    "The patient notices no irregular heartbeat.",
+    "The patient experiences no dizziness.",
+    "The patient experiences no light-headedness.",
+    "The patient sometimes has shortness of breath with rapid breathing.",
+    "The patient also experiences shortness of breath at work.",
+    "The patient has difficulty falling asleep due to worrying about work.",
+    "The patient sleeps on average about 6 hours per night.",
+    "The patient works full-time (38 hours per week).",
+    "The patient regularly works longer days.",
+    "The patient asks whether there is a somatic cause for the symptoms.",
+    "The patient asks whether it is worthwhile to talk to a professional."
+  ],
+  "Objective": [
+    "Blood pressure is 120/60 mmHg.",
+    "Pulse is 65/minute, regular.",
+    "Oxygen saturation is 98%.",
+    "Respiratory rate is 14/minute.",
+    "On auscultation of the heart, normal heart sounds are heard.",
+    "On auscultation of the heart, no murmurs are heard.",
+    "On auscultation of the heart, the heart rhythm is regular.",
+    "On auscultation of the heart, the rhythm is equal.",
+    "On auscultation of the lungs, no abnormalities are heard."
+  ],
+  "Assessment": [
+    "The symptoms are consistent with overstrain with stress-related symptoms.",
+    "The stress-related symptoms manifest as palpitations.",
+    "The stress-related symptoms manifest as rapid breathing.",
+    "The stress-related symptoms manifest as sleep problems.",
+    "A somatic cause for the symptoms has not yet been fully ruled out."
+  ],
+  "Plan": [
+    "Additional blood tests have been requested for Hb.",
+    "Additional blood tests have been requested for thyroid function.",
+    "Additional blood tests have been requested for liver function.",
+    "Additional blood tests have been requested for kidney function.",
+    "The patient is referred to or makes an appointment with the mental health practice nurse (POH-GGZ) for support with stress-related symptoms.",
+    "The patient receives lifestyle advice to build in active moments of relaxation.",
+    "The patient receives lifestyle advice to maintain daily structure and regularity.",
+    "The patient is advised to contact the occupational health service for support with work-related stress.",
+    "If the symptoms increase, the patient is advised to return to the GP.",
+    "If worried, the patient is advised to return to the GP."
+  ]
+}

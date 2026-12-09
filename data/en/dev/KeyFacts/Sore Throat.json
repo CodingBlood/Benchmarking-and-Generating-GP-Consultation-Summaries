@@ -1,0 +1,46 @@
+{
+  "Subjective": [
+    "Sore throat for 3 days.",
+    "Sore throat is painful on swallowing.",
+    "Fever since this morning.",
+    "Coughing since last week.",
+    "Uses paracetamol.",
+    "Uses ibuprofen.",
+    "Sore throat persists despite use of paracetamol and ibuprofen.",
+    "No shortness of breath.",
+    "Can still drink normally.",
+    "No cold symptoms reported.",
+    "Patient asks for antibiotics.",
+    "Patient suspects a throat abscess."
+  ],
+  "Objective": [
+    "Temperature 38.3°C.",
+    "Tympanic membranes are aerated.",
+    "No signs of otitis media.",
+    "Right ear canal is slightly red.",
+    "Right ear canal is otherwise unremarkable.",
+    "A few small, non-pathological lymph nodes are palpable in the neck.",
+    "Uvula is midline.",
+    "Pharynx is red.",
+    "Tonsils are enlarged.",
+    "There is exudate on both tonsils.",
+    "Tonsils are not kissing.",
+    "Lungs: vesicular breath sounds.",
+    "No added sounds audible on auscultation.",
+    "Saturation is 98%."
+  ],
+  "Assessment": [
+    "Probable viral throat infection."
+  ],
+  "Plan": [
+    "It was explained to the patient that the throat infection is probably viral.",
+    "It was explained to the patient that antibiotics are not needed in this situation.",
+    "Advice to use paracetamol 4x daily 1000 mg.",
+    "Advice to additionally use ibuprofen 3x daily 400 mg.",
+    "Advice to use cold drinks for pain relief.",
+    "Advice to use ice lollies for pain relief.",
+    "Advice to contact again in case of deterioration.",
+    "Advice to contact again in case of shortness of breath.",
+    "Advice to contact again in case of increasing swallowing symptoms."
+  ]
+}
