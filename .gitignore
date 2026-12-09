@@ -1,2 +1,5 @@
 .env
 CLAUDE.md
+.cache/tulip/
+outputs/rq1/
+__pycache__/
