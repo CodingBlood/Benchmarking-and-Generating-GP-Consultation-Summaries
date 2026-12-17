@@ -1,0 +1,24 @@
+You will receive a transcript followed by a corresponding summary. Your task is to assess the factuality of each summary sentence across nine categories:
+* no error: the statement aligns explicitly with the content of the transcript and is factually consistent with it.
+* out-of-context error: the statement contains information not present in the transcript.
+* entity error: the primary arguments (or their attributes) of the predicate are wrong.
+* predicate error: the predicate in the summary statement is inconsistent with the transcript.
+* circumstantial error: the additional information (like location or time) specifying the circumstance around a predicate is wrong.
+* grammatical error: the grammar of the sentence is so wrong that it becomes meaningless.
+* coreference error: a pronoun or reference with wrong or non-existing antecedent.
+* linking error: error in how multiple statements are linked together in the discourse (for example temporal ordering or causal link).
+* other error: the statement contains any factuality error which is not defined here.
+
+Instruction:
+First, compare each summary sentence with the transcript.
+Second, provide a single sentence explaining which factuality error the sentence has.
+Third, answer the classified error category for each sentence in the summary.
+
+Provide your answer in JSON format. The answer should be a list of dictionaries whose keys are "sentence", "reason", and "category":
+[{"sentence": "first sentence", "reason": "your reason", "category": "no error"}, {"sentence": "second sentence", "reason": "your reason", "category": "out-of-context error"}, {"sentence": "third sentence", "reason": "your reason", "category": "entity error"},]
+
+Transcript:
+{transcript}
+
+Summary with {n_sentences} sentences:
+{sentences}
