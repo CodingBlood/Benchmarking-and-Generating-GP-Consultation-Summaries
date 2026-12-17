@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 import hashlib
+import json
 import re
 from pathlib import Path
 from .client import Completion, chat
@@ -51,12 +52,12 @@ def model_settings(model: str, repeat: int) -> dict:
     """Call settings per model. Temperature stays at each model's default (Haiku
     can't set it); models that accept a seed get seed=repeat, so every repeat is
     a different but reproducible sample."""
-    if model.startswith(("deepseek/", "openai/")):
+    if model == "tulip" or model.startswith(("deepseek/", "openai/", "tulip/")):
         return {"seed": repeat}
     return {}
 
 
-# --- parsing free text into sections ----------------------------------------
+# --- parsing free text and JSON into sections -------------------------------
 
 ALIASES = {
     "Subjective": {"subjective", "subjectief", "s"},
@@ -73,6 +74,23 @@ BULLET = re.compile(r"^\s*(?:[-–—•*]|\d+[.)])\s+")
 SENTENCE_END = re.compile(r"(?<=[.!?])\s+(?=[A-ZÀ-ÖØ-Þ])")
 RULE = re.compile(r"^[-–—=_*\s]+$")  # horizontal rules like ---
 LABEL = re.compile(r"^[^.!?:]{1,40}:$")  # sub-heading lines like "Vitale functies:"
+
+SOAP_SCHEMA = {
+    "type": "json_schema",
+    "json_schema": {
+        "name": "soap_note",
+        "strict": True,
+        "schema": {
+            "type": "object",
+            "additionalProperties": False,
+            "required": SECTIONS,
+            "properties": {
+                s: {"type": "array", "items": {"type": "string"}}
+                for s in SECTIONS
+            },
+        },
+    },
+}
 
 
 def split_statements(text: str) -> list[str]:
@@ -112,6 +130,38 @@ def parse_free_text(text: str) -> dict:
     return note
 
 
+def parse_json_note(text: str) -> dict | None:
+    """Parse strict JSON SOAP output into the standard note dict, or None on failure."""
+    clean = text.strip()
+    if clean.startswith("```"):
+        clean = re.sub(r"^```(?:json)?\s*|\s*```$", "", clean, flags=re.DOTALL)
+    try:
+        data = json.loads(clean)
+    except json.JSONDecodeError:
+        match = re.search(r"\{.*\}", clean, re.DOTALL)
+        if not match:
+            return None
+        try:
+            data = json.loads(match.group(0))
+        except json.JSONDecodeError:
+            return None
+
+    if not isinstance(data, dict) or not all(s in data for s in SECTIONS):
+        return None
+
+    note: dict[str, list[str] | str] = {}
+    for s in SECTIONS:
+        val = data[s]
+        if isinstance(val, list):
+            note[s] = [item for x in val for item in split_statements(str(x)) if str(x).strip()]
+        elif isinstance(val, str):
+            note[s] = split_statements(val)
+        else:
+            return None
+    note["Unstructured"] = ""
+    return note
+
+
 # --- variants ---------------------------------------------------------------
 
 def v0(model: str, transcript: str, repeat: int = 0) -> tuple[dict, list[Completion]]:
@@ -121,4 +171,21 @@ def v0(model: str, transcript: str, repeat: int = 0) -> tuple[dict, list[Complet
     return parse_free_text(c.text), [c]
 
 
-VARIANTS = {"v0": v0}
+def v1(model: str, transcript: str, repeat: int = 0) -> tuple[dict, list[Completion]]:
+    """Structured clinical prompt + strict JSON schema (CREOLA-inspired)."""
+    messages = [
+        {"role": "system", "content": load_prompt("v1", "system.txt")},
+        {"role": "user", "content": load_prompt("v1", "user.txt").replace("{transcript}", transcript)},
+    ]
+    completions: list[Completion] = []
+    for attempt in range(3):
+        r = repeat + attempt * 1000
+        c = chat(model, messages, response_format=SOAP_SCHEMA, repeat=r, **model_settings(model, r))
+        completions.append(c)
+        note = parse_json_note(c.text)
+        if note is not None:
+            return note, completions
+    return parse_free_text(completions[-1].text), completions
+
+
+VARIANTS = {"v0": v0, "v1": v1}
