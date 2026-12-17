@@ -21,7 +21,8 @@ from .judge import Judge, make_judge
 
 PROMPTS = Path(__file__).resolve().parent / "prompts"
 SECTIONS = ["Subjective", "Objective", "Assessment", "Plan"]
-
+CRITICAL = ["fabricated finding", "negation error", "wrong value / dose",
+            "wrong timing", "wrong person", "unsupported diagnosis / plan"]
 
 # --- prompts -----------------------------------------------------------------
 
@@ -29,11 +30,16 @@ def load_prompt(variant: str, name: str) -> str:
     return (PROMPTS / variant / f"{name}.txt").read_text(encoding="utf-8")
 
 
-def fact_checking_prompt(transcript: str, sentences: list[str], variant: str = "vanilla") -> str:
+def fact_checking_prompt(transcript: str, sentences: list[str], variant: str = "vanilla", sections=None) -> str:
+    tagged = []
+    for i in range(len(sentences)):
+        sec = sections[i][0] if sections else "?"  # "Subjective" -> "S"
+        tagged.append(f"[{sec}] {sentences[i]}")
     return (load_prompt(variant, "fact_checking")
             .replace("{transcript}", transcript)
             .replace("{n_sentences}", str(len(sentences)))
-            .replace("{sentences}", "\n".join(sentences)))
+            .replace("{sentences}", "\n".join(sentences))
+            .replace("{sentences_with_sections}", "\n".join(tagged)))
 
 
 def keyfact_prompt(sentences: list[str], keyfacts: list[str], variant: str = "vanilla") -> str:
@@ -83,15 +89,33 @@ def parse_json_list(text: str) -> list[dict] | None:
 def parse_fact_checking(text: str, n: int) -> dict:
     items = parse_json_list(text)
     if items is None:
-        return {"ok": False, "labels": [], "types": [], "reasons": [], "error": "no JSON list"}
-    types, labels, reasons = [], [], []
+        return {"ok": False, "labels": [], "types": [], "reasons": [], "correct": [], "error": "no JSON list"}
+    types, labels, reasons, correct, severity = [], [], [], [], []
     for it in items:
-        category = str(it.get("category", "")).strip().lower().strip("[]")
-        types.append(category)
-        labels.append(0 if category == "no error" else 1)
+        raw = it.get("correct_section", [])
+        if not isinstance(raw, list):
+            raw = [raw]
+        allowed = []
+        for x in raw:
+            letter = str(x).strip().upper()[:1]
+            if letter in "SOAP" and letter:
+                allowed.append(letter)
+        correct.append(allowed)
+        raw_cat = it.get("category", [])
+        if not isinstance(raw_cat, list):
+            raw_cat = [raw_cat]
+        cats =[]
+        for cat in raw_cat:
+            cats.append(str(cat).strip().lower().strip("[]"))
+        types.append(cats)
+        labels.append(0 if cats == ["no error"] else 1)
         reasons.append(str(it.get("reason", "")))
+        sev = str(it.get("severity", "none")).strip().lower()
+        severity.append(sev if sev in ("major", "minor") else "none")
     ok = len(labels) == n
     return {"ok": ok, "labels": labels[:n], "types": types[:n], "reasons": reasons[:n],
+            "correct": correct[:n],
+            "severity": severity[:n],
             "error": None if ok else f"{len(labels)} judgements for {n} sentences"}
 
 
@@ -132,9 +156,64 @@ def scores(fc_labels: list[int], kf_labels: list[int], kf_lines: list[list[int]]
         "conciseness": ratio(len(matched_lines), n_sentences),
     }
 
+def placement(sent_sections, correct):
+    n_checked, n_ok = 0, 0
+    for i in range(min(len(sent_sections), len(correct))):
+        if not correct[i] or sent_sections[i] == "Unstructured":
+            continue                      # no answer, or no section to check
+        n_checked += 1
+        if sent_sections[i][0] in correct[i]:
+            n_ok += 1
+    return ratio(n_ok, n_checked)
+
+def critical_error(labels, severity):
+    for i in range(min(len(labels), len(severity))):
+        if labels[i] == 1 and severity[i] == "major":
+            return 1
+    return 0
+
+def focus_score(kf_labels, kf_lines, weights):
+    n = min(len(weights), len(kf_labels))
+
+    facts_per_line = {}
+    for j in range(n):
+        if kf_labels[j] == 1:
+            for line in kf_lines[j]:
+                facts_per_line[line] = facts_per_line.get(line, 0) + 1
+
+    total_weight = 0
+    for j in range(n):
+        if kf_labels[j] == 1 and kf_lines[j]:
+            total_weight += weights[j]
+
+    n_lines = len(facts_per_line)
+    if total_weight == 0 or n_lines == 0:
+        return None
+
+    diff = 0
+    for j in range(n):
+        if kf_labels[j] == 1 and kf_lines[j]:
+            space = 0
+            for line in kf_lines[j]:
+                space += 1 / facts_per_line[line]
+            diff += abs(weights[j] / total_weight - space / n_lines)
+    return 1 - diff / 2
+
+
+def weighted_scores(kf_labels, kf_lines, weights, n_sentences):
+    total, found = 0, 0
+    for j in range(min(len(weights), len(kf_labels))):
+        total += weights[j]
+        if kf_labels[j] == 1:
+            found += weights[j]
+    focus = focus_score(kf_labels, kf_lines, weights)
+    return {"weighted_completeness": ratio(found, total),
+            "focus": focus,
+            "focus_problem": None if focus is None else (1 if focus < 0.5 else 0)}
+
 
 def section_scores(sent_sections: list[str], fc_labels: list[int], kf_sections: list[str],
-                   kf_labels: list[int], kf_lines: list[list[int]]) -> dict:
+                   kf_labels: list[int], kf_lines: list[list[int]], weights_flat=None) -> dict:
     matched_lines = set()
     for lines in kf_lines:
         matched_lines.update(lines)
@@ -154,13 +233,21 @@ def section_scores(sent_sections: list[str], fc_labels: list[int], kf_sections: 
         # key facts of this section: how many exist, how many were found in the note
         kidx = []
         n_found = 0
+        w_total, w_found = 0, 0
         for j, sec in enumerate(kf_sections):
             if sec == s and j < len(kf_labels):
                 kidx.append(j)
                 n_found += kf_labels[j]
+                if weights_flat:
+                    w_total += weights_flat[j]
+                    if kf_labels[j] == 1:
+                        w_found += weights_flat[j]
+
+
         out[s] = {
             "faithfulness": ratio(n_no_error, len(idx)),
             "completeness": ratio(n_found, len(kidx)),
+            "weighted_completeness": ratio(w_found, w_total) if weights_flat else None,
             "conciseness": ratio(n_linked, len(idx)),
             "n_sentences": len(idx),
             "n_keyfacts": len(kidx),
@@ -210,14 +297,14 @@ def ask(judge: Judge, prompt: str, parse, parse_args: tuple, repeat: int):
 
 
 def evaluate(transcript: str, note: dict, keyfacts: dict, variant: str = "vanilla", repeat: int = 0,
-             judge: Judge | None = None) -> dict:
+             judge: Judge | None = None, weights: dict | None = None) -> dict:
     judge = judge or make_judge("tulip")
     sents, sent_secs = flatten_note(note)
     facts, fact_secs = flatten_keyfacts(keyfacts)
     if not sents:
         raise ValueError("note has no sentences")
 
-    fc, fc_calls = ask(judge, fact_checking_prompt(transcript, sents, variant),
+    fc, fc_calls = ask(judge, fact_checking_prompt(transcript, sents, variant, sent_secs),
                        parse_fact_checking, (len(sents),), repeat)
     kf, kf_calls = ask(judge, keyfact_prompt(sents, facts, variant),
                        parse_keyfact_alignment, (len(facts), len(sents)), repeat)
@@ -230,7 +317,8 @@ def evaluate(transcript: str, note: dict, keyfacts: dict, variant: str = "vanill
         sentence_rows.append({"section": sent_secs[i], "text": sents[i],
                               "error": fc["labels"][i] if has else None,
                               "type": fc["types"][i] if has else None,
-                              "reason": fc["reasons"][i] if has else None})
+                              "reason": fc["reasons"][i] if has else None,
+                              "correct_section": fc["correct"][i] if has else None})
 
     # per key fact: found in the note or not, and in which note lines
     keyfact_rows = []
@@ -249,12 +337,23 @@ def evaluate(transcript: str, note: dict, keyfacts: dict, variant: str = "vanill
         all_cached = all_cached and c.cached
         hashes.append(c.request_hash)
 
+    result_scores = scores(fc["labels"], kf["labels"], kf["lines"], len(sents))
+    result_scores["placement"] = placement(sent_secs, fc["correct"])
+
+    result_scores["critical_error"] = critical_error(fc["labels"], fc["severity"])
+    flat = None
+    if weights:
+        flat = []
+        for s in SECTIONS:
+            flat.extend(weights.get(s, []))
+        result_scores.update(weighted_scores(kf["labels"], kf["lines"], flat, len(sents)))
+
     return {
         "variant": variant,
         "repeat": repeat,
         "judge": judge.name,
-        "scores": scores(fc["labels"], kf["labels"], kf["lines"], len(sents)),
-        "sections": section_scores(sent_secs, fc["labels"], fact_secs, kf["labels"], kf["lines"]),
+        "scores": result_scores,
+        "sections": section_scores(sent_secs, fc["labels"], fact_secs, kf["labels"], kf["lines"], flat),
         "parse_ok": {"fact_checking": fc["ok"], "keyfact_alignment": kf["ok"]},
         "parse_errors": {"fact_checking": fc.get("error"), "keyfact_alignment": kf.get("error")},
         "sentences": sentence_rows,

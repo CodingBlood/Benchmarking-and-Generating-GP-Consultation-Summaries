@@ -24,7 +24,8 @@ from .finesure import SECTIONS, evaluate
 from .judge import make_judge
 
 OUT = ROOT / "outputs" / "rq1"
-DIMS = ["faithfulness", "completeness", "conciseness"]
+DIMS = ["faithfulness", "completeness", "weighted_completeness", "conciseness", "focus",
+        "focus_problem", "placement", "critical_error"]
 
 
 def cases(names: list[str]) -> list[str]:
@@ -78,13 +79,15 @@ def main() -> None:
     print(f"{'source':40} {'case':14} {'note':4} j  {'faith':5} {'compl':5} {'conc':5}  parse   tokens in/out")
     for case in cases(args.cases):
         transcript = load_transcript(case, args.lang)
+        wfile = ROOT / "weights" / f"{case}.json"
+        weights = json.loads(wfile.read_text(encoding="utf-8")) if wfile.exists() else None
         keyfacts = load_keyfacts(case, args.lang)
         notes = notes_for(args.target, case, args.lang)
         if not notes:
             print(f"  (no notes for {case} / {args.lang} in {args.target})")
         for source, note_id, note in notes:
             for j in range(args.judge_repeats):
-                res = evaluate(transcript, note, keyfacts, variant=args.variant, repeat=j, judge=judge)
+                res = evaluate(transcript, note, keyfacts, variant=args.variant, repeat=j, judge=judge, weights=weights)
                 res.update({"case": case, "lang": args.lang, "source": source, "note_id": note_id})
                 path = eval_dir / judge.name.replace("/", "__") / source.replace("/", "__") / args.lang / f"{case}__{note_id}__j{j}.json"
                 path.parent.mkdir(parents=True, exist_ok=True)
@@ -101,7 +104,7 @@ def main() -> None:
                        "parse_ok": ok == "ok", **{d: sc[d] for d in DIMS}}
                 for s in SECTIONS:
                     for d in DIMS:
-                        row[f"{s[0]}_{d}"] = res["sections"][s][d]
+                        row[f"{s[0]}_{d}"] = res["sections"][s].get(d)
                 rows.append(row)
 
     if rows:
