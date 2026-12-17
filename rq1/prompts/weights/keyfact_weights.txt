@@ -1,0 +1,24 @@
+You will receive a GP consultation transcript and a numbered list of key facts from it.
+Rate how important each key fact is for the GP's follow-up care, using one of these values: 5, 4, 3, 2, 1 or 0.1.
+* 5 = red flag, life-threatening or serious diagnosis.
+  Example: "Patient has blood in the stool and has lost 8 kg without trying." → 5
+* 4 = the main complaint, the diagnosis, or a safety-relevant medication fact (allergy, prescribed drug or dose).
+  Example: "Patient is allergic to penicillin." → 4
+* 3 = an important supporting finding.
+  Example: "Patient has had a fever of 38.5 °C for 3 days." → 3
+* 2 = a minor but relevant detail.
+  Example: "Appetite is stable." → 2
+* 1 = background or lifestyle information that is relevant but has little effect on care.
+  Example: "Patient works out 3 times a week." → 1
+* 0.1 = an irrelevant detail with no effect on care.
+  Example: "Patient enjoys cycling at the weekend." → 0.1
+Judge importance from the transcript only. Use the full scale: not every fact is a 4 or 5.
+
+Provide your answer in JSON format: a list of dictionaries with keys "id" and "weight", one per key fact, in order:
+[{"id": 1, "weight": 4}, {"id": 2, "weight": 0.1}]
+
+Transcript:
+{transcript}
+
+Key facts ({n_keyfacts}):
+{keyfacts}

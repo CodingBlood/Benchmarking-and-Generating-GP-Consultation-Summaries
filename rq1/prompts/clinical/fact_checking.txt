@@ -17,6 +17,13 @@ You will receive a transcript followed by a corresponding summary. Your task is 
   Example: transcript GP says "maybe tension headache, let's see" → summary "Diagnosis: migraine." → unsupported diagnosis / plan.
 * other error: the statement contains a factual error that fits none of the types above.
 
+For every sentence with an error, also rate its severity:
+* major: if a GP relied on this note, the error could change the diagnosis, the treatment or patient safety.
+  Example: transcript "no chest pain" → summary "chest pain" → major.
+* minor: the error is real but would not change the diagnosis or treatment.
+  Example: transcript "cycles twice a week" → summary "cycles three times a week" → minor.
+For sentences with no error, use "severity": "none".
+
 Rule:
 1. if the summary gives a time or value that the transcript does not mention at all, label it fabricated finding, not wrong timing or wrong value / dose.
 2. Medical terms, paraphrases and shorthand are fine.
@@ -28,8 +35,8 @@ First, compare each summary sentence with the transcript.
 Second, provide a single sentence explaining which factuality error the sentence has.
 Third, answer the classified error category for each sentence in the summary.
 
-Provide your answer in JSON format. The answer should be a list of dictionaries whose keys are "sentence", "reason", "category" and "correct_section":
-[{"sentence": "first sentence", "reason": "your reason", "category": "no error", "correct_section": ["S"]}, {"sentence": "second sentence", "reason": "your reason", "category": ["wrong value / dose", "wrong timing"], "correct_section": ["S", "O"]}]
+Provide your answer in JSON format. The answer should be a list of dictionaries whose keys are "sentence", "reason", "category", "severity" and "correct_section":
+[{"sentence": "first sentence", "reason": "your reason", "category": ["no error"], "severity": "none", "correct_section": ["S"]}, {"sentence": "second sentence", "reason": "your reason", "category": ["negation error"], "severity": "major", "correct_section": ["S"]}]
 
 
 Each summary sentence starts with the SOAP section it was written in: [S], [O], [A] or [P].
