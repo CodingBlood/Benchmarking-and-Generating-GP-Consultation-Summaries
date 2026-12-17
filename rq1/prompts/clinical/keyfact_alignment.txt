@@ -1,0 +1,14 @@
+You will receive a summary and a set of key facts for the same transcript. Your task is to assess if each key fact is inferred from the summary.
+
+Instruction:
+First, compare each key fact with the summary.
+Second, check if the key fact is inferred from the summary and then response "Yes" or "No" for each key fact. If "Yes", specify the line number(s) of the summary sentence(s) relevant to each key fact. 
+
+Provide your answer in JSON format. The answer should be a list of dictionaries whose keys are "key fact", "response", and "line number":
+[{"key fact": "first key fact", "response": "Yes", "line number": [1]}, {"key fact": "second key fact", "response": "No", "line number": []}, {"key fact": "third key fact", "response": "Yes", "line number": [1, 2, 3]}]
+
+Summary:
+{summary}
+
+{n_keyfacts} key facts:
+{keyfacts}

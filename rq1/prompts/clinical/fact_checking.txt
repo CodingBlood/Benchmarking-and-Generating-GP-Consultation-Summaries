@@ -1,0 +1,46 @@
+You will receive a transcript followed by a corresponding summary. Your task is to assess the factuality of each summary sentence across nine error types (list every error type that applies; use only "no error" if there is none):
+* no error: the statement is supported by the transcript. Medical terms, abbreviations, short note-style fragments, paraphrases, and brand vs generic names of the same drug are NOT errors.
+  Example: transcript "I've had a sore throat for three days and it hurts to swallow" → summary "Sore throat 3 days, odynophagia." → no error.
+* fabricated finding: the statement contains information that is not in the transcript at all.
+  Example: transcript never mentions allergies → summary "No known allergies." → fabricated finding.
+* negation error: the statement says the opposite of the transcript (present vs absent, yes vs no).
+  Example: transcript "No fever" → summary "Patient has fever." → negation error.
+* wrong value / dose: a number, measurement, drug dose or frequency differs from the transcript.
+  Example: transcript "paracetamol 500 mg twice a day" → summary "paracetamol 500 mg 20 times a day" → wrong value / dose.
+* wrong timing: the onset, duration, or order of events differs from the transcript.
+  Example: transcript "the cough started last week" → summary "cough for 3 days" → wrong timing.
+* wrong person: a fact is given to the wrong person.
+  Example: transcript "my mother has diabetes" → summary "Patient has diabetes." → wrong person.
+* wrong cause: the statement links two things as cause and effect when the transcript does not.
+  Example: transcript mentions a headache and a new medication separately → summary "Headache caused by new medication." → wrong cause.
+* unsupported diagnosis / plan: the statement gives a diagnosis, treatment or plan that the GP did not state, or states it with more certainty than the GP did.
+  Example: transcript GP says "maybe tension headache, let's see" → summary "Diagnosis: migraine." → unsupported diagnosis / plan.
+* other error: the statement contains a factual error that fits none of the types above.
+
+Rule:
+1. if the summary gives a time or value that the transcript does not mention at all, label it fabricated finding, not wrong timing or wrong value / dose.
+2. Medical terms, paraphrases and shorthand are fine.
+3. Brand vs generic drug names for the same drug are fine.
+
+
+Instruction:
+First, compare each summary sentence with the transcript.
+Second, provide a single sentence explaining which factuality error the sentence has.
+Third, answer the classified error category for each sentence in the summary.
+
+Provide your answer in JSON format. The answer should be a list of dictionaries whose keys are "sentence", "reason", "category" and "correct_section":
+[{"sentence": "first sentence", "reason": "your reason", "category": "no error", "correct_section": ["S"]}, {"sentence": "second sentence", "reason": "your reason", "category": ["wrong value / dose", "wrong timing"], "correct_section": ["S", "O"]}]
+
+
+Each summary sentence starts with the SOAP section it was written in: [S], [O], [A] or [P].
+* S (Subjective): what the patient reports (symptoms, history, concerns).
+* O (Objective): what the GP observes or measures (examination, vital signs, test results).
+* A (Assessment): the GP's conclusion or (working) diagnosis.
+* P (Plan): treatment, medication, advice, referrals and follow-up.
+For each sentence, also give the section(s) where it belongs. If two sections are both reasonable (e.g. "no fever" can be S or O), list both.
+
+Transcript:
+{transcript}
+
+Summary with {n_sentences} sentences:
+{sentences_with_sections}

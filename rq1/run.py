@@ -24,7 +24,7 @@ from .finesure import SECTIONS, evaluate
 from .judge import make_judge
 
 OUT = ROOT / "outputs" / "rq1"
-DIMS = ["faithfulness", "completeness", "conciseness"]
+DIMS = ["faithfulness", "completeness", "conciseness", "placement"]
 
 
 def cases(names: list[str]) -> list[str]:
@@ -101,7 +101,7 @@ def main() -> None:
                        "parse_ok": ok == "ok", **{d: sc[d] for d in DIMS}}
                 for s in SECTIONS:
                     for d in DIMS:
-                        row[f"{s[0]}_{d}"] = res["sections"][s][d]
+                        row[f"{s[0]}_{d}"] = res["sections"][s].get(d)
                 rows.append(row)
 
     if rows:
