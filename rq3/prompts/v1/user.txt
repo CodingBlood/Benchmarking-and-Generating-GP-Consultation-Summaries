@@ -1,0 +1,4 @@
+Write the SOAP note as JSON for the following GP consultation transcript.
+
+Transcript:
+{transcript}
