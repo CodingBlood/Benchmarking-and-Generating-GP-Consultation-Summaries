@@ -20,10 +20,11 @@ import hashlib
 import json
 import os
 import ssl
+import sys
 import time
 import urllib.error
 import urllib.request
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -69,6 +70,7 @@ class Completion:
     latency_s: float
     cached: bool  # True if served from the disk cache (cost already paid)
     request_hash: str
+    dropped_params: list[str] = field(default_factory=list)  # sent without these because the server rejected them
 
 
 def _ssl_context() -> ssl.SSLContext:
@@ -226,6 +228,7 @@ def _pace_tulip() -> None:
 def post_tulip(body: dict, timeout: float) -> dict:
     headers = {"Authorization": f"Bearer {tulip_api_key()}", "Content-Type": "application/json", **TULIP_HEADERS}
     payload = dict(body)
+    dropped: list[str] = []
     ctx = _ssl_context()
     last_err: Exception | None = None
     for attempt in range(MAX_ATTEMPTS):
@@ -241,14 +244,19 @@ def post_tulip(body: dict, timeout: float) -> dict:
                 data = json.loads(resp.read().decode("utf-8"))
             if "error" in data or not data.get("choices"):
                 raise TulipError(f"bad response: {json.dumps(data)[:500]}")
+            if dropped:
+                data["dropped_params"] = dropped  # cached with the response, reported in Completion
             return data
         except urllib.error.HTTPError as e:
             detail = e.read().decode("utf-8", "replace")[:500]
             if e.code in (401, 403):
                 raise TulipError(f"TULIP rejected the key (HTTP {e.code}: {detail}). Check TUDELFT_TULIP_API_KEY and eduVPN.") from None
-            # If TULIP's server rejects response_format (e.g. strict json_schema), retry once without it.
+            # If TULIP's server rejects response_format (e.g. strict json_schema), retry once without it
+            # and record that, so the note isn't mistaken for schema-constrained output.
             if e.code == 400 and "response_format" in payload:
                 payload = {k: v for k, v in payload.items() if k != "response_format"}
+                dropped.append("response_format")
+                print(f"WARNING: TULIP rejected response_format, retrying without it ({detail[:150]})", file=sys.stderr)
                 continue
             if e.code not in RETRY_STATUS:
                 raise TulipError(f"HTTP {e.code}: {detail}") from None
@@ -280,6 +288,7 @@ def to_completion(raw: dict, latency_s: float, cached: bool, req_hash: str, *, p
         latency_s=latency_s,
         cached=cached,
         request_hash=req_hash,
+        dropped_params=raw.get("dropped_params", []),
     )
 
 
