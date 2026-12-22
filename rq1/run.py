@@ -101,7 +101,7 @@ def main() -> None:
                       f"{fmt(sc['conciseness'])}  {ok:6}  {u['input_tokens']}/{u['output_tokens']}"
                       f"{'  (cached)' if u['cached'] else ''}")
                 row = {"judge": judge.name, "source": source, "case": case, "lang": args.lang, "note_id": note_id, "judge_repeat": j,
-                       "parse_ok": ok == "ok", **{d: sc[d] for d in DIMS}}
+                       "parse_ok": ok == "ok", **{d: sc.get(d) for d in DIMS}}
                 for s in SECTIONS:
                     for d in DIMS:
                         row[f"{s[0]}_{d}"] = res["sections"][s].get(d)
