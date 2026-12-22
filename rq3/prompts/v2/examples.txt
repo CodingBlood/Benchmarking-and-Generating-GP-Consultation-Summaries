@@ -1,0 +1,7 @@
+
+Examples:
+Below are reference notes from other consultations. Use them only as examples of style: how short the phrases are, how much detail to include and what belongs in which section.
+- They are about different patients. Never copy findings, values, diagnoses or advice from them.
+- All rules above still apply. In particular, include the clinician's diagnostic reasoning in the Assessment, even where an example gives only a diagnosis.
+
+{examples}
