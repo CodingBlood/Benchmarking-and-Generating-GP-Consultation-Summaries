@@ -1,0 +1,51 @@
+{
+  "Subjective": [
+    "For 1.5 weeks the patient has had constant pain in the lower back on the right.",
+    "Pain radiates via the dorsal side of the right thigh.",
+    "Pain radiates via the lateral side of the right lower leg into the right foot.",
+    "Paracetamol gives no pain relief.",
+    "Ibuprofen gives no pain relief.",
+    "The pain interferes with sleep.",
+    "The pain interferes with work.",
+    "The pain interferes with sports.",
+    "Patient experiences no subjective loss of strength in the legs.",
+    "Movement is limited by the pain.",
+    "Patient experiences a duller sensation on the outside of the right lower leg into the foot.",
+    "Patient experiences slight tingling on the outside of the right lower leg into the foot.",
+    "There is no loss of sensation in the saddle area.",
+    "There are no micturition disorders.",
+    "There are no defecation disorders.",
+    "Patient mainly wants a reduction of the pain symptoms."
+  ],
+  "Objective": [
+    "There are no visible abnormalities of the back.",
+    "There are no visible abnormalities of the legs.",
+    "There is no tenderness over the spine.",
+    "Straight Leg Raise on the right is positive.",
+    "Straight Leg Raise on the left is negative.",
+    "There is hypoaesthesia on the lateral side of the right lower leg.",
+    "There is hypoaesthesia on the lateral side of the right foot.",
+    "Strength in both legs is symmetrical.",
+    "Strength in both legs is normal.",
+    "The tendon reflexes in the legs are normal."
+  ],
+  "Assessment": [
+    "There is a right-sided lumbosacral radicular syndrome, suspected of herniated nucleus pulposus.",
+    "There are no indications of cauda equina syndrome.",
+    "There are no indications of severe neurological deficit."
+  ],
+  "Plan": [
+    "Pregabalin is started.",
+    "Pregabalin is built up slowly according to schedule.",
+    "Advice is not to drive during the pregabalin build-up phase.",
+    "Patient is referred for physiotherapy.",
+    "Information has been given about herniated nucleus pulposus/lumbosacral radicular syndrome.",
+    "Information has been given about the expected course of the symptoms.",
+    "Information has been given about the expected treatment.",
+    "In case of new loss of strength, contact immediately.",
+    "In case of loss of sensation in the saddle area, contact immediately.",
+    "In case of micturition disorders, contact immediately.",
+    "In case of defecation disorders, contact immediately.",
+    "A follow-up appointment has been made in 1 week."
+  ]
+}
