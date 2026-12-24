@@ -96,22 +96,27 @@ SENTENCE_END = re.compile(r"(?<=[.!?])\s+(?=[A-ZÀ-ÖØ-Þ])")
 RULE = re.compile(r"^[-–—=_*\s]+$")  # horizontal rules like ---
 LABEL = re.compile(r"^[^.!?:]{1,40}:$")  # sub-heading lines like "Vitale functies:"
 
-SOAP_SCHEMA = {
-    "type": "json_schema",
-    "json_schema": {
-        "name": "soap_note",
-        "strict": True,
-        "schema": {
-            "type": "object",
-            "additionalProperties": False,
-            "required": SECTIONS,
-            "properties": {
-                s: {"type": "array", "items": {"type": "string"}}
-                for s in SECTIONS
+
+def schema_for(keys: list[str], name: str = "soap_note") -> dict:
+    return {
+        "type": "json_schema",
+        "json_schema": {
+            "name": name,
+            "strict": True,
+            "schema": {
+                "type": "object",
+                "additionalProperties": False,
+                "required": keys,
+                "properties": {
+                    s: {"type": "array", "items": {"type": "string"}}
+                    for s in keys
+                },
             },
         },
-    },
-}
+    }
+
+
+SOAP_SCHEMA = schema_for(SECTIONS)
 
 
 def split_statements(text: str) -> list[str]:
@@ -151,8 +156,8 @@ def parse_free_text(text: str) -> dict:
     return note
 
 
-def parse_json_note(text: str) -> dict | None:
-    """Parse strict JSON SOAP output into the standard note dict, or None on failure."""
+def parse_json_keys(text: str, keys: list[str]) -> dict[str, list[str]] | None:
+    """Parse strict JSON object containing `keys` into {key: [statements]}, or None."""
     clean = text.strip()
     if clean.startswith("```"):
         clean = re.sub(r"^```(?:json)?\s*|\s*```$", "", clean, flags=re.DOTALL)
@@ -167,20 +172,27 @@ def parse_json_note(text: str) -> dict | None:
         except json.JSONDecodeError:
             return None
 
-    if not isinstance(data, dict) or not all(s in data for s in SECTIONS):
+    if not isinstance(data, dict) or not all(k in data for k in keys):
         return None
 
-    note: dict[str, list[str] | str] = {}
-    for s in SECTIONS:
-        val = data[s]
+    out: dict[str, list[str]] = {}
+    for k in keys:
+        val = data[k]
         if isinstance(val, list):
-            note[s] = [item for x in val for item in split_statements(str(x)) if str(x).strip()]
+            out[k] = [item for x in val for item in split_statements(str(x)) if str(x).strip()]
         elif isinstance(val, str):
-            note[s] = split_statements(val)
+            out[k] = split_statements(val)
         else:
             return None
-    note["Unstructured"] = ""
-    return note
+    return out
+
+
+def parse_json_note(text: str) -> dict | None:
+    """Parse strict JSON SOAP output into the standard note dict, or None on failure."""
+    parsed = parse_json_keys(text, SECTIONS)
+    if parsed is None:
+        return None
+    return {**parsed, "Unstructured": ""}
 
 
 # --- variants ---------------------------------------------------------------
@@ -220,6 +232,23 @@ def json_note(model: str, messages: list[dict], repeat: int) -> tuple[dict, list
     return parse_free_text(completions[-1].text), completions
 
 
+def json_keys(model: str, messages: list[dict], keys: list[str], schema_name: str, repeat: int) -> tuple[dict[str, list[str]], list[Completion]]:
+    """Generate a strict-JSON subset of SOAP sections; up to 3 attempts if unparseable."""
+    schema = schema_for(keys, name=schema_name)
+    completions: list[Completion] = []
+    for attempt in range(3):
+        r = repeat + attempt * 1000
+        c = chat(model, messages, response_format=schema, repeat=r, **generation_settings(model, r))
+        completions.append(c)
+        parsed = parse_json_keys(c.text, keys)
+        if parsed is not None:
+            return parsed, completions
+    fb = parse_free_text(completions[-1].text)
+    if fb["Unstructured"] and len(keys) == 1:
+        return {keys[0]: split_statements(fb["Unstructured"])}, completions
+    return {k: fb[k] for k in keys}, completions
+
+
 def v1(model: str, case: str, lang: str, repeat: int = 0) -> tuple[dict, list[Completion]]:
     """Structured clinical prompt + strict JSON schema (CREOLA-inspired)."""
     return json_note(model, system_user_messages("v1", load_transcript(case, lang)), repeat)
@@ -239,4 +268,27 @@ def v2(model: str, case: str, lang: str, repeat: int = 0) -> tuple[dict, list[Co
     return json_note(model, messages, repeat)
 
 
-VARIANTS = {"v0": v0, "v1_text": v1_text, "v1": v1, "v2": v2}
+def v3(model: str, case: str, lang: str, repeat: int = 0) -> tuple[dict, list[Completion]]:
+    """Sequential section-by-section chain (S+O -> A -> P) inspired by Brake & Schaaf (2024)."""
+    transcript = load_transcript(case, lang)
+    sys_msg = {"role": "system", "content": load_prompt("v3", "system.txt")}
+    completions: list[Completion] = []
+
+    so_prompt = load_prompt("v3", "step_so.txt").replace("{transcript}", transcript)
+    so, c1 = json_keys(model, [sys_msg, {"role": "user", "content": so_prompt}], ["Subjective", "Objective"], "soap_so", repeat)
+    completions.extend(c1)
+
+    so_json = json.dumps(so, ensure_ascii=False, indent=1)
+    a_prompt = load_prompt("v3", "step_a.txt").replace("{so_json}", so_json).replace("{transcript}", transcript)
+    a, c2 = json_keys(model, [sys_msg, {"role": "user", "content": a_prompt}], ["Assessment"], "soap_a", repeat)
+    completions.extend(c2)
+
+    soa_json = json.dumps({**so, **a}, ensure_ascii=False, indent=1)
+    p_prompt = load_prompt("v3", "step_p.txt").replace("{soa_json}", soa_json).replace("{transcript}", transcript)
+    p, c3 = json_keys(model, [sys_msg, {"role": "user", "content": p_prompt}], ["Plan"], "soap_p", repeat)
+    completions.extend(c3)
+
+    return {**so, **a, **p, "Unstructured": ""}, completions
+
+
+VARIANTS = {"v0": v0, "v1_text": v1_text, "v1": v1, "v2": v2, "v3": v3}
