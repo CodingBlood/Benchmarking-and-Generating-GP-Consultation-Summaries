@@ -1,0 +1,15 @@
+You will receive a GP consultation transcript and the key facts from it.
+List the separate health problems discussed in this consultation, and mark the main one (the main reason for the visit).
+* A problem is a complaint or condition the GP deals with, e.g. "fatigue", "knee pain", "sore throat".
+* Symptoms the GP explains with one diagnosis are ONE problem, named after that diagnosis if the GP gave one (e.g. sore throat + cough from a viral infection → "viral throat infection").
+* Background facts (lifestyle, work, family history) are not problems.
+* Use short English names (1-3 words). Most consultations have 1 or 2 problems.
+
+Provide your answer in JSON format: a list of dictionaries with keys "problem" and "main", with exactly one "main": true:
+[{"problem": "fatigue", "main": true}, {"problem": "knee pain", "main": false}]
+
+Transcript:
+{transcript}
+
+Key facts:
+{keyfacts}
