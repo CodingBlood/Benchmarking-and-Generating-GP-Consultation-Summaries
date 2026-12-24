@@ -5,7 +5,7 @@ import hashlib
 import json
 import re
 from pathlib import Path
-from .client import Completion, chat
+from .client import Completion, chat, is_tulip
 
 ROOT = Path(__file__).resolve().parent.parent
 PROMPTS = Path(__file__).resolve().parent / "prompts"
@@ -35,16 +35,27 @@ def load_transcript(case: str, lang: str = "nl") -> str:
     return (data_dir(case, lang) / "Transcripts" / f"{case}.txt").read_text(encoding="utf-8-sig").strip()
 
 
+def load_reference_note(case: str, lang: str = "nl") -> dict:
+    """The reference SOAP note as {section: [statements]}."""
+    text = (data_dir(case, lang) / "SOAP-examples" / f"{case}.txt").read_text(encoding="utf-8-sig")
+    note = parse_free_text(text)
+    return {s: note[s] for s in SECTIONS}
+
+
 def load_prompt(variant: str, name: str) -> str:
     return (PROMPTS / variant / name).read_text(encoding="utf-8")
 
 
+PROMPT_FOLDERS = {"v2": ["v1", "v2"]}  # variants that reuse another variant's prompt files
+
+
 def prompt_hash(variant: str) -> str:
-    """Hash of all prompt files of a variant: changes whenever any prompt text changes."""
+    """Hash of all prompt files a variant uses: changes whenever any prompt text changes."""
     h = hashlib.sha256()
-    for path in sorted((PROMPTS / variant).rglob("*.txt")):
+    for path in [p for d in PROMPT_FOLDERS.get(variant, [variant]) for p in sorted((PROMPTS / d).rglob("*.txt"))]:
         h.update(path.relative_to(PROMPTS).as_posix().encode())
-        h.update(path.read_bytes())
+        # read_text turns CRLF into LF, so the hash is the same on Windows and macOS/Linux
+        h.update(path.read_text(encoding="utf-8").encode("utf-8"))
     return h.hexdigest()[:8]
 
 
@@ -55,6 +66,16 @@ def model_settings(model: str, repeat: int) -> dict:
     if model == "tulip" or model.startswith(("deepseek/", "openai/", "tulip/")):
         return {"seed": repeat}
     return {}
+
+
+def generation_settings(model: str, repeat: int) -> dict:
+    """Everything passed to `chat` when generating a note; run.py saves the same dict.
+    Kept apart from `model_settings`, which the RQ1 judge also uses. TULIP defaults to
+    temperature 0 and thinking off: at temperature 0 all repeats would be (almost)
+    identical, so notes are sampled at 1.0."""
+    if is_tulip(model):
+        return {"reasoning_effort": None, "temperature": 1.0, **model_settings(model, repeat)}
+    return {"reasoning_effort": "medium", **model_settings(model, repeat)}
 
 
 # --- parsing free text and JSON into sections -------------------------------
@@ -163,24 +184,35 @@ def parse_json_note(text: str) -> dict | None:
 
 
 # --- variants ---------------------------------------------------------------
+# Every variant is a function (model, case, lang, repeat) -> (note, completions).
 
-def v0(model: str, transcript: str, repeat: int = 0) -> tuple[dict, list[Completion]]:
+def v0(model: str, case: str, lang: str, repeat: int = 0) -> tuple[dict, list[Completion]]:
     """Zero-shot baseline: short instruction, four section names, free text."""
-    prompt = load_prompt("v0", "user.txt").replace("{transcript}", transcript)
-    c = chat(model, [{"role": "user", "content": prompt}], repeat=repeat, **model_settings(model, repeat))
+    prompt = load_prompt("v0", "user.txt").replace("{transcript}", load_transcript(case, lang))
+    c = chat(model, [{"role": "user", "content": prompt}], repeat=repeat, **generation_settings(model, repeat))
     return parse_free_text(c.text), [c]
 
 
-def v1(model: str, transcript: str, repeat: int = 0) -> tuple[dict, list[Completion]]:
-    """Structured clinical prompt + strict JSON schema (CREOLA-inspired)."""
-    messages = [
-        {"role": "system", "content": load_prompt("v1", "system.txt")},
-        {"role": "user", "content": load_prompt("v1", "user.txt").replace("{transcript}", transcript)},
+def system_user_messages(variant: str, transcript: str) -> list[dict]:
+    return [
+        {"role": "system", "content": load_prompt(variant, "system.txt")},
+        {"role": "user", "content": load_prompt(variant, "user.txt").replace("{transcript}", transcript)},
     ]
+
+
+def v1_text(model: str, case: str, lang: str, repeat: int = 0) -> tuple[dict, list[Completion]]:
+    """v1's clinical prompt with free-text output: v0 -> v1_text shows the effect of the
+    prompt, v1_text -> v1 the effect of the JSON schema. Keep its prompt in sync with v1."""
+    c = chat(model, system_user_messages("v1_text", load_transcript(case, lang)), repeat=repeat, **generation_settings(model, repeat))
+    return parse_free_text(c.text), [c]
+
+
+def json_note(model: str, messages: list[dict], repeat: int) -> tuple[dict, list[Completion]]:
+    """Generate a note with the strict JSON schema; up to 3 attempts if it can't be parsed."""
     completions: list[Completion] = []
     for attempt in range(3):
         r = repeat + attempt * 1000
-        c = chat(model, messages, response_format=SOAP_SCHEMA, repeat=r, **model_settings(model, r))
+        c = chat(model, messages, response_format=SOAP_SCHEMA, repeat=r, **generation_settings(model, r))
         completions.append(c)
         note = parse_json_note(c.text)
         if note is not None:
@@ -188,4 +220,23 @@ def v1(model: str, transcript: str, repeat: int = 0) -> tuple[dict, list[Complet
     return parse_free_text(completions[-1].text), completions
 
 
-VARIANTS = {"v0": v0, "v1": v1}
+def v1(model: str, case: str, lang: str, repeat: int = 0) -> tuple[dict, list[Completion]]:
+    """Structured clinical prompt + strict JSON schema (CREOLA-inspired)."""
+    return json_note(model, system_user_messages("v1", load_transcript(case, lang)), repeat)
+
+
+def example_notes(case: str, lang: str) -> str:
+    """The dev reference notes in v1's output format, without `case` itself (a dev case
+    must not see its own answer): 2 examples for a dev case, 3 for a test case."""
+    notes = [load_reference_note(c, lang) for c in DEV if c != case]
+    return "\n\n".join(f"Example {i}:\n{json.dumps(n, ensure_ascii=False, indent=1)}" for i, n in enumerate(notes, 1))
+
+
+def v2(model: str, case: str, lang: str, repeat: int = 0) -> tuple[dict, list[Completion]]:
+    """v1 + few-shot: reference notes (without transcripts) in the language of the input."""
+    messages = system_user_messages("v1", load_transcript(case, lang))
+    messages[0]["content"] += load_prompt("v2", "examples.txt").replace("{examples}", example_notes(case, lang))
+    return json_note(model, messages, repeat)
+
+
+VARIANTS = {"v0": v0, "v1_text": v1_text, "v1": v1, "v2": v2}
