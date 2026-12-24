@@ -13,13 +13,13 @@ OUT = ROOT / "weights"
 ALLOWED = (0.1, 1, 2, 3, 4, 5)
 
 
-def label_case(judge, case):
-    facts, secs = flatten_keyfacts(load_keyfacts(case, "nl"))
+def label_case(judge, case, lang):
+    facts, secs = flatten_keyfacts(load_keyfacts(case, lang))
     numbered = []
     for i in range(len(facts)):
         numbered.append(f"[{i + 1}] {facts[i]}")
     prompt = ((PROMPTS / "weights" / "keyfact_weights.txt").read_text(encoding="utf-8")
-              .replace("{transcript}", load_transcript(case, "nl"))
+              .replace("{transcript}", load_transcript(case, lang))
               .replace("{n_keyfacts}", str(len(facts)))
               .replace("{keyfacts}", "\n".join(numbered)))
     items = parse_json_list(judge.ask(prompt, repeat=0).text)
@@ -46,15 +46,20 @@ def check_same_order(case):
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--cases", nargs="+", default=["all"])
+    p.add_argument("--lang", default="nl", choices=["nl", "en"])
     p.add_argument("--judge", default="tulip")
     a = p.parse_args()
     judge = make_judge(a.judge)
-    OUT.mkdir(exist_ok=True)
+    out_dir = OUT / a.lang
+    out_dir.mkdir(parents=True, exist_ok=True)
     for case in cases(a.cases):
-        w = label_case(judge, case)
-        (OUT / f"{case}.json").write_text(json.dumps(w, indent=1), encoding="utf-8")
+        try:
+            w = label_case(judge, case, a.lang)
+        except FileNotFoundError:
+            print(f"skip {case}: no {a.lang} key facts")
+            continue
+        (out_dir / f"{case}.json").write_text(json.dumps(w, indent=1), encoding="utf-8")
         print(case, w)
-        check_same_order(case)
 
 
 if __name__ == "__main__":

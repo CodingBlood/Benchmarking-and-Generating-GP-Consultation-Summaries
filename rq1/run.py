@@ -24,7 +24,7 @@ from .finesure import SECTIONS, evaluate
 from .judge import make_judge
 
 OUT = ROOT / "outputs" / "rq1"
-DIMS = ["faithfulness", "completeness", "weighted_completeness", "conciseness", "focus",
+DIMS = ["faithfulness", "weighted_completeness", "conciseness", "focus",
         "focus_problem", "placement", "critical_error"]
 
 
@@ -76,12 +76,12 @@ def main() -> None:
     total_cost = 0.0
     print(f"judge: {judge.name}")
     rows = []
-    print(f"{'source':40} {'case':14} {'note':4} j  {'faith':5} {'compl':5} {'conc':5}  parse   tokens in/out")
+    print(f"{'source':40} {'case':14} {'note':4} j  {'faith':5} {'wcomp':5} {'conc':5}  parse   tokens in/out")
     for case in cases(args.cases):
         transcript = load_transcript(case, args.lang)
-        wfile = ROOT / "weights" / f"{case}.json"
+        wfile = ROOT / "weights" / args.lang / f"{case}.json"
         weights = json.loads(wfile.read_text(encoding="utf-8")) if wfile.exists() else None
-        pfile = ROOT / "problems" / f"{case}.json"
+        pfile = ROOT / "problems" / args.lang / f"{case}.json"
         problems = json.loads(pfile.read_text(encoding="utf-8")) if pfile.exists() else None
         keyfacts = load_keyfacts(case, args.lang)
         notes = notes_for(args.target, case, args.lang)
@@ -99,7 +99,7 @@ def main() -> None:
                 ok = "ok" if all(res["parse_ok"].values()) else "FAIL"
                 u = res["usage"]
                 total_cost += u["cost_usd"]
-                print(f"{source:40} {case:14} {note_id:4} {j}  {fmt(sc['faithfulness'])} {fmt(sc['completeness'])} "
+                print(f"{source:40} {case:14} {note_id:4} {j}  {fmt(sc['faithfulness'])} {fmt(sc.get('weighted_completeness'))} "
                       f"{fmt(sc['conciseness'])}  {ok:6}  {u['input_tokens']}/{u['output_tokens']}"
                       f"{'  (cached)' if u['cached'] else ''}")
                 row = {"judge": judge.name, "source": source, "case": case, "lang": args.lang, "note_id": note_id, "judge_repeat": j,

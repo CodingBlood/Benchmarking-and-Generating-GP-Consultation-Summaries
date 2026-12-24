@@ -8,10 +8,10 @@ from .run import cases, load_keyfacts
 OUT = ROOT / "problems"
 
 
-def label_case(judge, case):
-    facts, _ = flatten_keyfacts(load_keyfacts(case, "en"))
+def label_case(judge, case, lang):
+    facts, _ = flatten_keyfacts(load_keyfacts(case, lang))
     prompt = ((PROMPTS / "problems" / "problems.txt").read_text(encoding="utf-8")
-              .replace("{transcript}", load_transcript(case, "en"))
+              .replace("{transcript}", load_transcript(case, lang))
               .replace("{keyfacts}", "\n".join(facts)))
     items = parse_json_list(judge.ask(prompt, repeat=0).text)
     if not items:
@@ -31,17 +31,19 @@ def label_case(judge, case):
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--cases", nargs="+", default=["all"])
+    p.add_argument("--lang", default="nl", choices=["nl", "en"])
     p.add_argument("--judge", default="tulip")
     a = p.parse_args()
     judge = make_judge(a.judge)
-    OUT.mkdir(exist_ok=True)
+    out_dir = OUT / a.lang
+    out_dir.mkdir(parents=True, exist_ok=True)
     for case in cases(a.cases):
         try:
-            out = label_case(judge, case)
+            out = label_case(judge, case, a.lang)
         except FileNotFoundError:
             print(f"skip {case}: no key facts")
             continue
-        (OUT / f"{case}.json").write_text(json.dumps(out, indent=1), encoding="utf-8")
+        (out_dir / f"{case}.json").write_text(json.dumps(out, indent=1), encoding="utf-8")
         print(case, out)
 
 
