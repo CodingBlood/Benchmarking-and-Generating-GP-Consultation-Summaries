@@ -283,6 +283,24 @@ def ask(judge: Judge, prompt: str, parse, parse_args: tuple, repeat: int):
             parsed = p2
     return parsed, calls
 
+CAP = 0.5  # highest overall score for a note with a critical error or a focus problem
+def overall_score(sections, critical, focus_problem):
+    """Per section: mean of faithfulness, weighted completeness and conciseness.
+    The 4 sections count equally. Capped at CAP if there is a critical error
+    or a focus problem (None = not applicable, ignored)."""
+    section_means = []
+    for s in SECTIONS:
+        sc = sections.get(s, {})
+        parts = [sc.get(d) for d in ("faithfulness", "weighted_completeness", "conciseness")]
+        parts = [p for p in parts if p is not None]
+        if parts:
+            section_means.append(sum(parts) / len(parts))
+    if not section_means:
+        return None
+    score = sum(section_means) / len(section_means)
+    if critical == 1 or focus_problem == 1:
+        score = min(score, CAP)
+    return score
 
 def evaluate(transcript: str, note: dict, keyfacts: dict, variant: str = "vanilla", repeat: int = 0,
              judge: Judge | None = None, weights: dict | None = None, problems: dict | None = None) -> dict:
@@ -340,13 +358,15 @@ def evaluate(transcript: str, note: dict, keyfacts: dict, variant: str = "vanill
         for s in SECTIONS:
             flat.extend(weights.get(s, []))
         result_scores.update(weighted_scores(kf["labels"], kf["lines"], flat, len(sents)))
-
+    sections = section_scores(sent_secs, fc["labels"], fact_secs, kf["labels"], kf["lines"], flat)
+    result_scores["overall"] = overall_score(sections, result_scores["critical_error"],
+                                             result_scores.get("focus_problem"))
     return {
         "variant": variant,
         "repeat": repeat,
         "judge": judge.name,
         "scores": result_scores,
-        "sections": section_scores(sent_secs, fc["labels"], fact_secs, kf["labels"], kf["lines"], flat),
+        "sections": sections,
         "parse_ok": {"fact_checking": fc["ok"], "keyfact_alignment": kf["ok"]},
         "parse_errors": {"fact_checking": fc.get("error"), "keyfact_alignment": kf.get("error")},
         "sentences": sentence_rows,
