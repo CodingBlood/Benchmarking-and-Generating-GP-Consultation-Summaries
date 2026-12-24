@@ -24,7 +24,7 @@ from .finesure import SECTIONS, evaluate
 from .judge import make_judge
 
 OUT = ROOT / "outputs" / "rq1"
-DIMS = ["faithfulness", "weighted_completeness", "conciseness", "focus",
+DIMS = ["overall", "faithfulness", "weighted_completeness", "conciseness", "focus",
         "focus_problem", "placement", "critical_error"]
 
 
