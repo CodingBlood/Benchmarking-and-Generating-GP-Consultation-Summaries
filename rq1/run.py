@@ -81,13 +81,15 @@ def main() -> None:
         transcript = load_transcript(case, args.lang)
         wfile = ROOT / "weights" / f"{case}.json"
         weights = json.loads(wfile.read_text(encoding="utf-8")) if wfile.exists() else None
+        pfile = ROOT / "problems" / f"{case}.json"
+        problems = json.loads(pfile.read_text(encoding="utf-8")) if pfile.exists() else None
         keyfacts = load_keyfacts(case, args.lang)
         notes = notes_for(args.target, case, args.lang)
         if not notes:
             print(f"  (no notes for {case} / {args.lang} in {args.target})")
         for source, note_id, note in notes:
             for j in range(args.judge_repeats):
-                res = evaluate(transcript, note, keyfacts, variant=args.variant, repeat=j, judge=judge, weights=weights)
+                res = evaluate(transcript, note, keyfacts, variant=args.variant, repeat=j, judge=judge, weights=weights, problems=problems)
                 res.update({"case": case, "lang": args.lang, "source": source, "note_id": note_id})
                 path = eval_dir / judge.name.replace("/", "__") / source.replace("/", "__") / args.lang / f"{case}__{note_id}__j{j}.json"
                 path.parent.mkdir(parents=True, exist_ok=True)
