@@ -1,0 +1,12 @@
+Step 1 of 3: Extract ONLY the Subjective and Objective sections from the consultation transcript.
+
+- Subjective: Patient-reported symptoms, onset and duration, course/triggers, relevant medical or medication history, patient-reported negatives, and the patient's request or concern.
+- Objective: Clinician-observed findings only, such as physical examination results, vital signs, and measurements performed during the consultation. Do not include patient-reported symptoms here.
+- If the transcript contains no information for a section, return an empty array [] for that section. Never guess or pad.
+
+Return ONLY a JSON object with exactly the keys "Subjective" and "Objective", each mapping to an array of strings.
+
+Transcript:
+{transcript}
+
+Write the note in the language of the transcript above.

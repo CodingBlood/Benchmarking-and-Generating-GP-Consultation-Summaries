@@ -4,6 +4,8 @@
   parameters the provider does not support. Reasoning effort defaults to "medium".
 - TULIP: TU Delft's free Gemma 4 31B endpoint (model "tulip" or "tulip/chat";
   requires TUDELFT_TULIP_API_KEY in .env and TU Delft network / eduVPN).
+  Gemma 4 only has a binary thinking switch (off when reasoning_effort is None,
+  on for any effort level).
 - Caches every response on disk, so re-running never pays twice. `repeat`
   is part of the cache key: repeat=0,1,2 give three independent samples.
 - Returns token usage and actual cost for every call.
@@ -167,12 +169,14 @@ def build_tulip_body(
     max_tokens: int | None = None,
 ) -> dict:
     route = "chat" if model == "tulip" else model.split("/", 1)[1]
+    # Gemma 4 on TULIP only supports a binary thinking toggle (not low/medium/high tiers).
+    enable_thinking = bool(reasoning_effort and reasoning_effort != "none")
     body: dict = {
         "model": route,
         "messages": messages,
         "max_tokens": max_tokens or 8192,
         "temperature": 0.0 if temperature is None else temperature,
-        "chat_template_kwargs": {"enable_thinking": bool(reasoning_effort)},
+        "chat_template_kwargs": {"enable_thinking": enable_thinking},
     }
     optional = {
         "response_format": response_format,
@@ -311,12 +315,10 @@ def chat(
     `provider` overrides the pinned provider from PROVIDERS (OpenRouter only).
     """
     if is_tulip(model):
-        # Keep thinking off by default on TULIP (matching rq1/tulip.py) unless caller explicitly sets reasoning_effort="high".
-        tulip_effort = reasoning_effort if reasoning_effort == "high" else None
         body = build_tulip_body(
             model,
             messages,
-            reasoning_effort=tulip_effort,
+            reasoning_effort=reasoning_effort,
             response_format=response_format,
             seed=seed,
             temperature=temperature,

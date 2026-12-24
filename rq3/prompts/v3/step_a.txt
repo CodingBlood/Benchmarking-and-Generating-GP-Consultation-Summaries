@@ -1,0 +1,15 @@
+Step 2 of 3: Given the consultation transcript and the Subjective and Objective findings already extracted below, write ONLY the Assessment section.
+
+- Assessment: The clinician's stated diagnostic reasoning, working diagnosis, or differential diagnosis based on the consultation. Always include the diagnosis or working diagnosis the clinician states, even if it is only mentioned while explaining the plan, with the same degree of certainty. If the clinician names no cause, give the main symptom as the working diagnosis.
+- Ensure the Assessment aligns with the extracted Subjective and Objective findings and does not repeat raw findings verbatim unless needed for reasoning.
+- If the transcript contains no information for Assessment, return [].
+
+Extracted Subjective and Objective:
+{so_json}
+
+Return ONLY a JSON object with exactly the key "Assessment" mapping to an array of strings.
+
+Transcript:
+{transcript}
+
+Write the note in the language of the transcript above.

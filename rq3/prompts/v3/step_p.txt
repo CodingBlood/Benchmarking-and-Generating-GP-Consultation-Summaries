@@ -1,0 +1,16 @@
+Step 3 of 3: Given the consultation transcript and the Subjective, Objective, and Assessment sections already written below, write ONLY the Plan section.
+
+- Plan: Follow-up steps discussed, including diagnostic tests/labs, prescribed or advised medications with exact dose and frequency, self-care/lifestyle advice, referrals, expected timelines for results, and return/safety-netting instructions (when to contact the GP again).
+- Ensure the Plan is fully consistent with the Assessment (no contradictions) and do not repeat Subjective, Objective, or Assessment statements here.
+- Keep the overall note concise (aim for 120 to 180 words total across Subjective, Objective, Assessment, and Plan) without dropping clinical findings.
+- If the transcript contains no information for Plan, return [].
+
+Subjective, Objective, and Assessment already written:
+{soa_json}
+
+Return ONLY a JSON object with exactly the key "Plan" mapping to an array of strings.
+
+Transcript:
+{transcript}
+
+Write the note in the language of the transcript above.
