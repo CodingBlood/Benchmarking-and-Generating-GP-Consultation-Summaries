@@ -1,0 +1,35 @@
+{
+  "Subjective": [
+    "Pain in the left ear for a few days.",
+    "Patient has a feeling as if there is water in the left ear.",
+    "The pain in the left ear increases after showering.",
+    "The pain score has increased from 4 to 6–7 after showering.",
+    "Patient has no fever.",
+    "Patient reports no other symptoms.",
+    "Patient wants to know what is going on.",
+    "Patient wants to get rid of the ear pain."
+  ],
+  "Objective": [
+    "Temperature 36.2 °C (afebrile).",
+    "Left ear canal is red.",
+    "Left ear canal is swollen.",
+    "Left ear canal shows signs of inflammation.",
+    "The left tympanic membrane is poorly visible.",
+    "Right ear canal is clean.",
+    "Right tympanic membrane appears unremarkable."
+  ],
+  "Assessment": [
+    "Otitis externa left."
+  ],
+  "Plan": [
+    "Patient has received an explanation of the diagnosis otitis externa.",
+    "Patient has received an explanation of the expected course of otitis externa.",
+    "Paracetamol 1000 mg up to a maximum of 4x per day for pain has been advised.",
+    "Ear drops with anti-inflammatory have been prescribed for the left ear.",
+    "The ear drops are to be used 3x per day.",
+    "The ear drops are to be used for 1 week.",
+    "Advice given to keep the left ear dry.",
+    "Advice given not to clean the left ear with cotton buds.",
+    "Follow-up appointment is scheduled in 1 week."
+  ]
+}

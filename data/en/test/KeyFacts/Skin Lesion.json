@@ -1,0 +1,35 @@
+{
+  "Subjective": [
+    "The patient has had a spot on the neck for about 2 weeks.",
+    "The spot started after shaving as a small wound.",
+    "The spot became thicker after an insect bite.",
+    "The spot became redder after an insect bite.",
+    "The spot itches.",
+    "The spot is not painful.",
+    "The patient has had no previous similar skin spots in the past.",
+    "There is a family history of skin symptoms due to the sun.",
+    "The patient's request is to know what the spot is.",
+    "The patient wants to know what treatment is possible for the spot."
+  ],
+  "Objective": [
+    "There is a raised spot on the neck.",
+    "The spot is approximately 0.5 cm in size.",
+    "The spot is pinkish-red in colour.",
+    "The spot has a slightly redder centre.",
+    "The spot has no crust.",
+    "There are no palpable cervical lymph nodes."
+  ],
+  "Assessment": [
+    "There is a suspicion of a pyogenic granuloma on the neck.",
+    "There is a suspicion of an atypical mole on the neck."
+  ],
+  "Plan": [
+    "A photo of the spot has been taken.",
+    "The photo of the spot has been sent to dermatology via e-consultation for assessment.",
+    "Agreed that the GP will contact the patient by telephone on Friday for the result.",
+    "Possible treatment with cryotherapy with liquid nitrogen has been discussed.",
+    "Possible treatment with surgical excision under local anaesthesia has been discussed.",
+    "Possible tissue examination in case of surgical excision has been discussed.",
+    "It has been agreed that if there is no direct telephone contact on Friday, a voicemail with advice will be left."
+  ]
+}

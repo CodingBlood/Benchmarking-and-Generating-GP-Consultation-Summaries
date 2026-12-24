@@ -1,0 +1,35 @@
+{
+  "Subjective": [
+    "Symptoms of irritated right eye since Tuesday morning.",
+    "Right eye is red.",
+    "Right eye is swollen.",
+    "Patient feels as if there is something in the right eye.",
+    "Patient has no eye pain.",
+    "Since yesterday there is also redness of the other eye.",
+    "Patient does not wear contact lenses.",
+    "Patient has no photophobia.",
+    "Patient has no other signs of illness.",
+    "Patient asks whether the symptoms are consistent with a normal eye infection.",
+    "Patient asks whether antibiotic eye drops are needed."
+  ],
+  "Objective": [
+    "Right eye is redder than the left eye.",
+    "Right eye is more swollen than the left eye.",
+    "No foreign body visible in the eye.",
+    "Both pupils react normally to light."
+  ],
+  "Assessment": [
+    "Picture is most consistent with viral conjunctivitis."
+  ],
+  "Plan": [
+    "Information about viral conjunctivitis given.",
+    "Patient advised not to rub the eyes.",
+    "Use of artificial tears for relief advised.",
+    "Rinsing of the eyes with lukewarm water if irritated advised as needed.",
+    "Patient instructed to make contact again if symptoms persist longer than 2 weeks.",
+    "Patient instructed to make contact again if pain increases.",
+    "Patient instructed to make contact again if pus production increases.",
+    "Patient instructed to make contact again if the eyes are stuck shut.",
+    "Patient instructed to make contact again if visual acuity decreases."
+  ]
+}

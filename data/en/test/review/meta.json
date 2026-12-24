@@ -1,0 +1,111 @@
+{
+  "cases": {
+    "Back Pain": {
+      "problems": [],
+      "attempts": {
+        "transcript": 1,
+        "note_and_key_facts": 1
+      },
+      "cost_usd": 0.255072,
+      "providers": [
+        "Anthropic"
+      ],
+      "request_hashes": [
+        "235ad28ae3545ad07c5b5d843e2a6feba440823a98f7489d894a854ea093b41b",
+        "abb05dd8142c527c5533039733740012cf9fad83d6298ff23f8490c177fa261e"
+      ]
+    },
+    "Constipation": {
+      "problems": [],
+      "attempts": {
+        "transcript": 1,
+        "note_and_key_facts": 1
+      },
+      "cost_usd": 0.148316,
+      "providers": [
+        "Anthropic"
+      ],
+      "request_hashes": [
+        "3507d2c4310852aa9f617ca5b0782243cee8347508c4d17c2ac6a2d7acfe19fd",
+        "1743ae88385b7f420539f45cd0b10f5838e7365335d4361e8e9568aa0e4f35f3"
+      ]
+    },
+    "Dizziness": {
+      "problems": [],
+      "attempts": {
+        "transcript": 1,
+        "note_and_key_facts": 1
+      },
+      "cost_usd": 0.242276,
+      "providers": [
+        "Anthropic"
+      ],
+      "request_hashes": [
+        "cca907984d30a7d3731def6f695633ed20020d80744b5f6214f098af2868c33e",
+        "bf6876b828e4019b0e63a64d295662216c9a5b6eedef99365b1d3d576c9579fb"
+      ]
+    },
+    "Earache": {
+      "problems": [],
+      "attempts": {
+        "transcript": 1,
+        "note_and_key_facts": 1
+      },
+      "cost_usd": 0.14038,
+      "providers": [
+        "Anthropic"
+      ],
+      "request_hashes": [
+        "6759b40fc80feeab70406363753e9f9ea1467736fd4f5830c4035570313b4a66",
+        "386c496d138087f9646214eb1a8df377eabeff568fecb7852b52bc1e6e7a9058"
+      ]
+    },
+    "Eye Infection": {
+      "problems": [],
+      "attempts": {
+        "transcript": 1,
+        "note_and_key_facts": 1
+      },
+      "cost_usd": 0.16682,
+      "providers": [
+        "Anthropic"
+      ],
+      "request_hashes": [
+        "7cb95fd69709c3a8891277d8c74ef8c361e1dc9cd9be00ad9c99cc8ae75fbc07",
+        "514e6e0889d9c2779d6171a1044e15e968c8d90dc231706648a2b82d6c9203ce"
+      ]
+    },
+    "Migraine": {
+      "problems": [],
+      "attempts": {
+        "transcript": 1,
+        "note_and_key_facts": 1
+      },
+      "cost_usd": 0.228364,
+      "providers": [
+        "Anthropic"
+      ],
+      "request_hashes": [
+        "7d2687f863e3e971a455f77f6fea9b4515cc04b2f9579441130c8de8263c112e",
+        "8714c77d5d9847dbaaa5404dcd859c0787b77be086e978d17c4dc83c4d68cf65"
+      ]
+    },
+    "Skin Lesion": {
+      "problems": [],
+      "attempts": {
+        "transcript": 1,
+        "note_and_key_facts": 1
+      },
+      "cost_usd": 0.184364,
+      "providers": [
+        "Anthropic"
+      ],
+      "request_hashes": [
+        "165f51f2e78ef94388b88dbd2221197227fde9ddfd443aa432dbcdc8a1552963",
+        "6afcfc4295066c0d0bf57a155f6342472e15ede654384d2d0632f2d38b2d9c99"
+      ]
+    }
+  },
+  "model": "anthropic/claude-opus-5.5",
+  "prompt_version": "translate@08ca6abe"
+}
