@@ -1,0 +1,40 @@
+{
+  "Subjective": [
+    "Patient has had rotatory vertigo for 3 days.",
+    "The rotatory vertigo started when getting out of bed.",
+    "The dizziness increases with head movements.",
+    "Patient has no hearing loss.",
+    "Patient has no ringing in the ears (tinnitus).",
+    "Patient has not noticed any speech disturbances.",
+    "Patient has not noticed any loss of strength.",
+    "Patient has not noticed any sensory disturbances.",
+    "Patient has not fainted.",
+    "Patient has not been ill recently (no recent infection or episode of illness).",
+    "Patient does not smoke.",
+    "Patient does not use alcohol.",
+    "Patient does not use drugs.",
+    "Patient has nausea during the dizzy spells.",
+    "Patient experiences palpitations during the dizzy spells.",
+    "Patient wants clarity about the cause of the dizziness.",
+    "Patient wants clarity about the treatment of the dizziness."
+  ],
+  "Objective": [
+    "Blood pressure is 110/70 mmHg.",
+    "Pulse rate is 62 beats per minute and regular.",
+    "No focal deficits found on neurological examination.",
+    "There is no nystagmus on pursuit movements.",
+    "The Dix-Hallpike test is positive on the left.",
+    "The Dix-Hallpike test is positive on the right."
+  ],
+  "Assessment": [
+    "Probable diagnosis: benign paroxysmal positional vertigo (BPPV)."
+  ],
+  "Plan": [
+    "Patient has received an explanation of the nature of BPPV.",
+    "Patient has received an explanation of the expected course of BPPV.",
+    "Patient has been reassured that the symptoms are not consistent with a brain tumour.",
+    "An Epley manoeuvre was performed in the practice.",
+    "Patient has received instructions for home exercises for BPPV.",
+    "Patient has been referred to Thuisarts.nl for information about BPPV and exercises."
+  ]
+}

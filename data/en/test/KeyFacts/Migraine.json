@@ -1,0 +1,52 @@
+{
+  "Subjective": [
+    "Headache for about 2 months.",
+    "Headache mainly right-sided.",
+    "Headache is sometimes diffuse.",
+    "Headache is increasing in severity.",
+    "Headache occurs almost weekly.",
+    "Episodes of headache last a few days.",
+    "Nausea with severe headache.",
+    "No vomiting during headache episodes.",
+    "Glittering in the visual field with headache.",
+    "No flashes of light with headache.",
+    "Headache improves in a dark room.",
+    "Patient uses paracetamol for the headache.",
+    "Patient uses ibuprofen for the headache.",
+    "Ibuprofen has a better effect than paracetamol.",
+    "No clear trigger factor stress.",
+    "No clear trigger factor coffee.",
+    "No clear trigger factor energy drinks.",
+    "Family history: father with migraine.",
+    "Family history: grandfather with cluster headache.",
+    "Patient wants to know whether the symptoms fit migraine.",
+    "Patient wants to know whether the symptoms fit cluster headache.",
+    "Patient asks about optimal treatment of the headache symptoms."
+  ],
+  "Objective": [
+    "Blood pressure 120/80 mmHg.",
+    "Pulse rate 50/min.",
+    "Pulse is regular and unremarkable.",
+    "Cranial nerves are intact on neurological examination.",
+    "Coordination on finger-to-nose test is normal.",
+    "Muscle strength in the arms is normal.",
+    "Muscle strength in the legs is normal.",
+    "Romberg test is not abnormal.",
+    "There is a slight abnormality when walking along a straight line.",
+    "No other focal neurological deficits."
+  ],
+  "Assessment": [
+    "Probable diagnosis migraine.",
+    "No indications of a secondary alarming cause of headache"
+  ],
+  "Plan": [
+    "Explanation given about the probable diagnosis of migraine.",
+    "Advice to take paracetamol at the onset of an attack up to a maximum of 4x2 tablets per day.",
+    "Advice to add ibuprofen if needed.",
+    "Information from Thuisarts.nl about migraine has been discussed with the patient.",
+    "Patient is advised to keep a headache diary.",
+    "Follow-up appointment in 4 weeks has been scheduled for evaluation and management.",
+    "Advice to make contact sooner if symptoms increase.",
+    "Advice to make contact sooner if the pattern of symptoms changes."
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "Subjective": [
+    "For approximately 3 months the patient has had constipation.",
+    "Patient has hard stools.",
+    "Patient has intervals of 2 to 3 days between bowel movements.",
+    "With the constipation the patient experiences abdominal pain.",
+    "With the constipation the patient experiences abdominal cramps.",
+    "With the constipation the patient experiences a bloated feeling in the abdomen.",
+    "Patient has no change in appetite.",
+    "Patient has a normal eating pattern.",
+    "Patient is underweight.",
+    "Patient has no recent weight loss.",
+    "Patient sees no blood in the stools.",
+    "Patient's request: patient wants advice for softer stools."
+  ],
+  "Objective": [
+    "Abdomen: normal peristalsis.",
+    "Abdomen: variable tympany.",
+    "Abdomen: tenderness on palpation in the lower left abdomen.",
+    "Abdomen: dullness on percussion in the lower left abdomen."
+  ],
+  "Assessment": [
+    "There is constipation.",
+    "The symptom pattern is consistent with a constipation-predominant variant of irritable bowel syndrome.",
+    "There are no alarm symptoms."
+  ],
+  "Plan": [
+    "Patient starts psyllium fibre in sachets.",
+    "Psyllium fibre must be taken daily with sufficient water.",
+    "Duration of treatment with psyllium fibre is 6 weeks.",
+    "A follow-up appointment is scheduled in 6 weeks.",
+    "Patient should contact sooner in case of increasing abdominal pain.",
+    "Patient should contact sooner in case of fever.",
+    "Patient should contact sooner in case of blood in the stools.",
+    "Referring the patient to a dietitian at the next consultation is being considered."
+  ]
+}

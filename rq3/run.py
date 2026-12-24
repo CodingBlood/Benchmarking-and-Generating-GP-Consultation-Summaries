@@ -4,7 +4,7 @@
         anthropic/claude-haiku-5.5 --cases dev --lang nl --run-id smoke-v0
 
 Writes outputs/runs/<run_id>/<model>/<lang>/<variant>/<case>__r<k>.json
-plus run.json with the run's metadata.
+plus run__<variant>__<lang>.json with the run's metadata, so one run folder can hold several variants.
 """
 
 from __future__ import annotations
@@ -13,7 +13,7 @@ import json
 import subprocess
 from datetime import datetime, timezone
 from .client import CACHE_DIR
-from .pipeline import DEV, ROOT, SECTIONS, TEST, VARIANTS, load_transcript, model_settings, prompt_hash
+from .pipeline import DEV, ROOT, SECTIONS, TEST, VARIANTS, generation_settings, prompt_hash
 
 OUT = ROOT / "outputs" / "runs"
 
@@ -62,16 +62,15 @@ def main() -> None:
         "lang": args.lang,
         "repeats": args.repeats,
     }
-    (run_dir / "run.json").write_text(json.dumps(meta, indent=2), encoding="utf-8")
+    (run_dir / f"run__{args.variant}__{args.lang}.json").write_text(json.dumps(meta, indent=2), encoding="utf-8")
 
     fn = VARIANTS[args.variant]
     total = 0.0
     print(f"{'model':36} {'case':14} r  S  O  A  P unstr  in/out/reason tok  cost$    cached")
     for model in args.models:
         for case in meta["cases"]:
-            transcript = load_transcript(case, args.lang)
             for r in range(args.repeats):
-                note, comps = fn(model, transcript, repeat=r)
+                note, comps = fn(model, case, args.lang, repeat=r)
                 last = comps[-1]
                 usage = sum_usage(comps)
                 record = {
@@ -82,7 +81,8 @@ def main() -> None:
                     "variant": args.variant,
                     "prompt_version": meta["prompt_version"],
                     "repeat": r,
-                    "settings": {"reasoning_effort": "medium", **model_settings(model, r)},
+                    "settings": generation_settings(model, r),
+                    "dropped_params": sorted({d for c in comps for d in c.dropped_params}),  # e.g. a rejected JSON schema
                     "note": note,
                     "usage": usage,
                     "finish_reason": last.finish_reason,
