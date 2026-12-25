@@ -46,7 +46,10 @@ def load_prompt(variant: str, name: str) -> str:
     return (PROMPTS / variant / name).read_text(encoding="utf-8")
 
 
-PROMPT_FOLDERS = {"v2": ["v1", "v2"]}  # variants that reuse another variant's prompt files
+PROMPT_FOLDERS = {
+    "v2": ["v1", "v2"],
+    "v4": ["v1", "v2", "v4"],
+}  # variants that reuse another variant's prompt files
 
 
 def prompt_hash(variant: str) -> str:
@@ -291,4 +294,40 @@ def v3(model: str, case: str, lang: str, repeat: int = 0) -> tuple[dict, list[Co
     return {**so, **a, **p, "Unstructured": ""}, completions
 
 
-VARIANTS = {"v0": v0, "v1_text": v1_text, "v1": v1, "v2": v2, "v3": v3}
+def v4(model: str, case: str, lang: str, repeat: int = 0) -> tuple[dict, list[Completion]]:
+    """Self-refine / clinical verification loop (Draft via v2 -> Audit -> Revise) inspired by Madaan et al. (2023)."""
+    transcript = load_transcript(case, lang)
+    draft, draft_comps = v2(model, case, lang, repeat=repeat)
+    completions: list[Completion] = list(draft_comps)
+
+    draft_json = json.dumps({s: draft[s] for s in SECTIONS}, ensure_ascii=False, indent=1)
+    sys_msg = {"role": "system", "content": load_prompt("v4", "system.txt")}
+
+    critique_prompt = (
+        load_prompt("v4", "critique.txt")
+        .replace("{draft_json}", draft_json)
+        .replace("{transcript}", transcript)
+    )
+    critique_comp = chat(
+        model,
+        [sys_msg, {"role": "user", "content": critique_prompt}],
+        repeat=repeat,
+        **generation_settings(model, repeat),
+    )
+    completions.append(critique_comp)
+    critique = critique_comp.text.strip()
+    if critique.upper().strip(" .`*") == "NO_ISSUES":
+        return draft, completions
+
+    revise_prompt = (
+        load_prompt("v4", "revise.txt")
+        .replace("{draft_json}", draft_json)
+        .replace("{critique}", critique)
+        .replace("{transcript}", transcript)
+    )
+    final_note, revise_comps = json_note(model, [sys_msg, {"role": "user", "content": revise_prompt}], repeat)
+    completions.extend(revise_comps)
+    return final_note, completions
+
+
+VARIANTS = {"v0": v0, "v1_text": v1_text, "v1": v1, "v2": v2, "v3": v3, "v4": v4}

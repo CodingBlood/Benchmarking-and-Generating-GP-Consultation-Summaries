@@ -1,0 +1,21 @@
+Audit the draft SOAP note below against the consultation transcript. List ONLY concrete errors or omissions you find—do not praise what is already correct and do not invent anything not explicitly stated in the transcript.
+
+Check these 5 things in order:
+1. Omissions: Clinical facts stated in the transcript that are missing from the draft—especially:
+   - relevant negative findings (symptoms or red flags explicitly denied)
+   - onset, duration, course, or relevant work/lifestyle triggers
+   - physical exam details, vital signs, and qualifiers (e.g. regular rhythm, equal sounds, normal/abnormal findings)
+   - clinician's diagnostic reasoning or working diagnosis
+   - plan items (tests, exact drug doses/frequencies, advice, timelines, return/safety-netting conditions)
+2. Hallucinations / inaccuracies: Any claim, number, unit, laterality, or dose in the draft not explicitly supported by the transcript.
+3. Section placement: Any patient-reported symptom placed in Objective, clinician exam finding placed in Subjective, or diagnosis/plan in the wrong section.
+4. Language errors: Any word or phrase written in the wrong language (must match the transcript's language).
+5. Redundancy: Duplicated facts across sections or conversational filler.
+
+Draft SOAP note (JSON):
+{draft_json}
+
+Transcript:
+{transcript}
+
+Output a concise bulleted list of specific fixes needed (or write "NO_ISSUES" if none).

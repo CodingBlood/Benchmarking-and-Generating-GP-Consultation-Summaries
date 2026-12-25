@@ -1,0 +1,18 @@
+Produce the final corrected SOAP note as JSON by applying the verified audit feedback below to the draft SOAP note.
+
+Revision rules:
+- Apply every valid fix from the audit (restore missing facts, remove any unsupported claims, fix section placement, fix wrong-language words, remove repetition).
+- Double-check against the transcript: include ONLY facts explicitly stated in the transcript. Do NOT add anything speculative.
+- Keep one distinct clinical fact or closely related instruction per string in each section's array, aiming for 120 to 180 words total without dropping clinical findings.
+- Write the entire note strictly in the language of the transcript.
+
+Draft SOAP note (JSON):
+{draft_json}
+
+Audit feedback:
+{critique}
+
+Transcript:
+{transcript}
+
+Return ONLY a JSON object with exactly the keys "Subjective", "Objective", "Assessment", and "Plan", each mapping to an array of strings.
