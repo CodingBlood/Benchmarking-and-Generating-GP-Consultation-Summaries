@@ -1,0 +1,14 @@
+Step 2 of 3: Write ONLY the Assessment section for the consultation transcript below. The Subjective and Objective sections are already written.
+
+- Assessment (at most 30 words): The clinician's stated working diagnosis or differential diagnosis, with the same degree of certainty, plus the reasoning the clinician states for it: causes considered unlikely or ruled out, and what still has to be ruled out. Always include the diagnosis the clinician states, even if it is only mentioned while explaining the plan. If the clinician names no cause, give the main symptom as the working diagnosis.
+- Treatment, advice and follow-up arrangements belong in the Plan, not here.
+- Do not repeat the findings themselves and do not add reasoning the clinician did not state.
+
+Transcript:
+{transcript}
+
+Subjective and Objective already written:
+{note_json}
+
+Return ONLY a JSON object with exactly the key "Assessment" mapping to an array of strings.
+Write the note in {language}, the language of the transcript above.
