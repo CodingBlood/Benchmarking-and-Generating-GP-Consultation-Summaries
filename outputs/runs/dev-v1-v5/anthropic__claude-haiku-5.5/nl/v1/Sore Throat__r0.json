@@ -1,0 +1,59 @@
+{
+  "case": "Sore Throat",
+  "language": "nl",
+  "model": "anthropic/claude-haiku-5.5",
+  "provider": "Anthropic",
+  "variant": "v1",
+  "prompt_version": "v1@d2fa92f4",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": "medium"
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Keelpijn al drie dagen, pijnlijk bij slikken, drinken lukt wel.",
+      "Vanochtend een beetje koorts; vorige week hoesten en niet fit, hoest nu weg.",
+      "Geen benauwdheid, geen verkoudheid of snotneus.",
+      "Gebruikt paracetamol en ibuprofen; vanochtend twee paracetamol ingenomen.",
+      "Vriendin met abces; patiënt denkt dat antibiotica nodig is.",
+      "Eerder keelontsteking gehad; als kind eenmaal antibiotica gekregen.",
+      "Vraag om antibiotica."
+    ],
+    "Objective": [
+      "Linker trommelvlies luchthoudend, geen ontstekingstekens.",
+      "Rechter gehoorgang lichtjes rood, verder rustig.",
+      "Kleine niet-pathologische submandibulaire lymfeklieren palpabel.",
+      "Temperatuur 38,3 °C, drie uur na twee paracetamol.",
+      "Uvula mediaan, faryngeale boog licht rood.",
+      "Tonsillen lichtjes vergroot, niet kissing, beslag beiderzijds; geen abcesverdenking.",
+      "Longen: vesiculair ademgeruis, geen bijgeluiden.",
+      "Saturatie 98%."
+    ],
+    "Assessment": [
+      "Keelontsteking, meest waarschijnlijk viraal.",
+      "Geen tekenen van peritonsillair abces.",
+      "Antibiotica niet geïndiceerd."
+    ],
+    "Plan": [
+      "Geen antibiotica.",
+      "Paracetamol 1000 mg viermaal daags.",
+      "Ibuprofen driemaal daags, eventueel tablet van 400 mg, indien paracetamol onvoldoende helpt.",
+      "Voldoende drinken; koude dranken of waterijsjes.",
+      "Uitzieken.",
+      "Contact opnemen bij toenemende ziekte, benauwdheid of onvermogen om te slikken."
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 4238,
+    "output_tokens": 1258,
+    "reasoning_tokens": 604,
+    "cost_usd": 0.0010528
+  },
+  "finish_reason": "stop",
+  "latency_s": 7.07,
+  "request_hashes": [
+    "79ed0f4aead7273c9f92d17d77de7ad7c7b1de8ed969ac2794440db0b03058c9"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "case": "Burnout",
+  "language": "nl",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "Google",
+  "variant": "v1",
+  "prompt_version": "v1@d2fa92f4",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": "medium",
+    "seed": 0
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Drukke baan als arts interne geneeskunde, fulltime 38-uurscontract met lange dagen en onderbezetting; voelt zich soms onzeker en vindt het pittig.",
+      "Sinds enkele maanden hartkloppingen en snel ademen, laatste twee weken bijna dagelijks; spierspanning/stijfheid en vermoeidheid.",
+      "Hartkloppingen treden spontaan in rust op (o.a. in bad/naar bed), niet bij inspanning; regelmatig, voelbaar tot in hals, duren soms een half uur en trekken spontaan weg.",
+      "Geen pijn op de borst, geen onregelmatige hartslag, geen duizeligheid/licht in hoofd; bij snel ademen soms benauwd gevoel.",
+      "Inslapen moeizaam door piekeren over werk; slaapt gemiddeld ongeveer 6 uur; op vrije dagen langer slapen.",
+      "Moeite met nee zeggen en schuldgevoel naar collega's; goede steun van huisgenoten/vrienden/collega's.",
+      "Vraagt somatische oorzaak uit te sluiten en of gesprek met praktijkondersteuner zinvol is."
+    ],
+    "Objective": [
+      "Bloeddruk 120/60 mmHg, hartslag 65/min, zuurstofsaturatie 98%, ademfrequentie 14/min.",
+      "Longen: goed ademgeruis over alle longvelden, geen bijgeluiden.",
+      "Hart: normale harttonen, geen souffles.",
+      "Buikonderzoek overgeslagen omdat geen buikklachten."
+    ],
+    "Assessment": [],
+    "Plan": [
+      "Bloedonderzoek: Hb, schildklierwaarden, leverfunctie en nierfunctie.",
+      "Uitslag binnen twee werkdagen; telefonisch of via online portaal controleren.",
+      "Vandaag afspraak maken bij praktijkondersteuner ggz; hierop hoeft bloeduitslag niet te wachten.",
+      "Actief ontspanningsmomenten en energiegevende activiteiten enkele keren per week inbouwen; regelmaat in slaap en werk behouden.",
+      "Overweeg afspraak met arboarts over rooster/contract en tips.",
+      "Bij toenemende klachten of zorgen opnieuw contact opnemen met huisarts."
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 4707,
+    "output_tokens": 1568,
+    "reasoning_tokens": 1042,
+    "cost_usd": 0.0032937
+  },
+  "finish_reason": "stop",
+  "latency_s": 21.8,
+  "request_hashes": [
+    "7f34e5212ebb5abb230f7b1ddf8a89037d5697c2424ccd4c28f7e9c281346e26"
+  ]
+}

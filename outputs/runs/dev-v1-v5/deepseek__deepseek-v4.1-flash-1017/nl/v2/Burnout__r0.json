@@ -1,0 +1,60 @@
+{
+  "case": "Burnout",
+  "language": "nl",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "Google",
+  "variant": "v2",
+  "prompt_version": "v2@df185ef9",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": "medium",
+    "seed": 0
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Drukke baan als arts interne geneeskunde; fulltime 38-uurscontract.",
+      "Sinds enkele maanden hartkloppingen en snel ademen, laatste 2 weken bijna dagelijks.",
+      "Veel spanning in lichaam en stijve spieren.",
+      "Hartkloppingen vooral in rust, bijvoorbeeld in bad 's avonds; niet bij inspanning.",
+      "Hartslag regelmatig en voelbaar, soms hoorbaar.",
+      "Geen pijn op de borst, geen onregelmatige hartslag, geen duizeligheid of licht in hoofd.",
+      "Snel ademen kan benauwd aanvoelen, ook op werk/toilet.",
+      "Inslapen moeilijk door piekeren over werk; slaapt ongeveer 6 uur.",
+      "Geen buikklachten.",
+      "Goed steunsysteem via huisgenoten, vrienden en collega's.",
+      "Hulpvraag: somatische oorzaak uitsluiten, o.a. bloedarmoede, en gesprek met praktijkondersteuner."
+    ],
+    "Objective": [
+      "Bloeddruk 120/60 mmHg.",
+      "Hartslag circa 65/min.",
+      "Zuurstofsaturatie 98%.",
+      "Ademfrequentie 14/min.",
+      "Longen: goed ademgeruis over alle longvelden, geen bijgeluiden.",
+      "Hart: normale harttonen, geen souffles.",
+      "Buikonderzoek overgeslagen wegens geen buikklachten."
+    ],
+    "Assessment": [],
+    "Plan": [
+      "Bloedonderzoek: Hb, schildklierwaarden, leverfunctie en nierfunctie.",
+      "Uitslag binnen 2 werkdagen; praktijk bellen of online portaal bekijken.",
+      "Afspraak praktijkondersteuner ggz maken, kan al vandaag; niet wachten op bloeduitslag.",
+      "Advies actieve ontspanningsmomenten enkele keren per week.",
+      "Advies regelmaat houden: op tijd opstaan en op tijd naar bed.",
+      "Advies contact opnemen met arboarts/arbodienst voor tips en eventuele aanpassing rooster/contract.",
+      "Bij toenemende klachten of zorgen opnieuw contact opnemen."
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 5537,
+    "output_tokens": 1735,
+    "reasoning_tokens": 1200,
+    "cost_usd": 0.0037431
+  },
+  "finish_reason": "stop",
+  "latency_s": 22.5,
+  "request_hashes": [
+    "3db831a09c42455d26721f6779d51652f894ed86991b0c6e60e3e2a2f26fb0e7"
+  ]
+}

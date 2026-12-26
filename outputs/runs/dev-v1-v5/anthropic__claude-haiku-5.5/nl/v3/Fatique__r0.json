@@ -1,0 +1,77 @@
+{
+  "case": "Fatique",
+  "language": "nl",
+  "model": "anthropic/claude-haiku-5.5",
+  "provider": "Anthropic",
+  "variant": "v3",
+  "prompt_version": "v3@01dbcde5",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": "medium"
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Voelt zich de laatste tijd ongelooflijk moe; complaint al ongeveer twee maanden",
+      "Overdag constant moe en slaapt veel, wordt moe wakker",
+      "Mogelijk oppervlakkig slapen",
+      "Geen duidelijke aanleiding of voorafgaande ziekte; onduidelijk of ontstaan plotseling of geleidelijk",
+      "Geen ziekmelding op werk, wel meerdere keren overwogen; aan het einde van de dag erg moe, doet dan niets meer",
+      "In weekend alleen uitrusten en bijslapen",
+      "Sport lukt nog: klimt twee tot drie keer per week, geen verminderde spierkracht, geen routes die niet meer lukken",
+      "Fietst (niet elektrisch) zonder verzuring of kortademigheid",
+      "Gevoel van meer spierpijn dan normaal",
+      "Meer rugpijn dan normaal",
+      "Zorgen over reumatische aandoening na zelf zoeken op internet; ochtendstijfheid herkend",
+      "Vader heeft ook altijd last van rug; geen familieanamnese van gewrichtsklachten gemeld",
+      "Geen gewrichtsklachten in handen of voeten in afgelopen maanden; geen gewrichtspijn opgevallen",
+      "Snurkt niet; wordt ongeveer één keer per week wakker geschrokken, al het hele leven; partner merkt dat",
+      "Geen luchtwegklachten; hooikoortsklachten onder controle met medicatie (pilletjes en oogdruppels)",
+      "Geen hartkloppingen, geen pijn op de borst",
+      "Eetlust goed",
+      "Gewicht stabiel, ongeveer 72 kg",
+      "Ontlasting dagelijks, meerdere keren per dag (soms vier keer), soepel",
+      "Plassen gaat goed",
+      "Geen andere klachten",
+      "Wenst bloedonderzoek"
+    ],
+    "Objective": [
+      "Bloeddruk 110/60 mmHg",
+      "Hartslag 60 of lager, circa 40 bpm genoemd; sportief",
+      "Longen klinken netjes bij auscultatie",
+      "Rugonderzoek: geen pijn bij druk op wervels; drukpijn laag paravertebraal naast midline; geen pijn bij druk op bekken zijdelings; geen links-rechts verschil; massage lange rugspieren niet pijnlijk",
+      "Nekbewegingen vrij, geen extra pijn; schouders vrij",
+      "Buik: levendige peristaltiek; percussie wisselende geluiden; palpatie ongemakkelijk maar niet pijnlijk, geen scherpe pijn",
+      "Geen grove afwijkingen bij onderzoek",
+      "Bloedonderzoek: bloedarmoede, schildklierfunctie en ontstekingsparameters"
+    ],
+    "Assessment": [
+      "Vermoeidheid van ongeveer twee maanden zonder duidelijke aanleiding; oorzaak nog onduidelijk",
+      "Mogelijk oppervlakkig slapen als mogelijke bijdragende factor",
+      "Bloedarmoede en schildklieraandoening overwogen als mogelijke oorzaak van de klachten",
+      "Ontstekingsparameters bepalen; reumatische aandoening vindt clinicus totaal onwaarschijnlijk indien ontstekingswaarden volledig normaal zijn",
+      "Ernstige oorzaak nog niet uitgesloten; lichamelijk onderzoek zonder grove afwijkingen",
+      "Conditioneel fysiek niet dramatisch achteruit; hartslag 40 bpm passend bij sportieve persoon en beschouwd als goed teken"
+    ],
+    "Plan": [
+      "Bloedonderzoek: bloedarmoede, schildklierfunctie en ontstekingsparameters",
+      "Patiënt laat bloedprikken; uitslagen de dag na het prikken beschikbaar",
+      "Patiënt belt huisarts de dag na het prikken voor telefonische afspraak om uitslagen te bespreken en verder beleid te bepalen",
+      "Formulier voor bloedprikken verschijnt in inbox van patiënt; patiënt maakt zelf geen afspraak bij Atal Medial"
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 19353,
+    "output_tokens": 1736,
+    "reasoning_tokens": 313,
+    "cost_usd": 0.0028033
+  },
+  "finish_reason": "stop",
+  "latency_s": 12.45,
+  "request_hashes": [
+    "3bb41801581b5d8c01cc30ef454efa0675ba86deff96fe859421eeadc5fd518d",
+    "7b63aa24c75effb3b325e83b62ee301cc30f92d87855825205cde95c36eb1291",
+    "dc158c8ba451aabee8cbdbd77aaeee432e6ad9edb3f28d7c00bfbc6c70c7c521"
+  ]
+}

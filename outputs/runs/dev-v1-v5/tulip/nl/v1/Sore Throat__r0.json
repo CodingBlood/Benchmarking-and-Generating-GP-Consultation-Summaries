@@ -1,0 +1,60 @@
+{
+  "case": "Sore Throat",
+  "language": "nl",
+  "model": "chat",
+  "provider": "tulip",
+  "variant": "v1",
+  "prompt_version": "v1@d2fa92f4",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": null,
+    "temperature": 1.0,
+    "seed": 0
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Keelpijn sinds drie dagen, pijnlijk bij slikken",
+      "Koorts vanochtend",
+      "Hoesten vorige week, inmiddels verdwenen",
+      "Gebruik van paracetamol en ibuprofen",
+      "Geen benauwdheid",
+      "Geen snotterige neus",
+      "Eerdere voorgeschiedenis van keelontsteking (kinderjaren, behandeld met antibiotica)",
+      "Zorg over mogelijk abces"
+    ],
+    "Objective": [
+      "Temperatuur: 38,3 °C",
+      "Saturatie: 98%",
+      "Linker Trommelvlies: luchthoudend, geen ontsteking",
+      "Rechtergehoorgang: lichte roodheid, verder geen ontsteking",
+      "Lymfeklieren: enkele kleine submandibulaire lymfeklieren, niet pathologisch",
+      "Keel: uvula mediaan, farynxboog licht rood, tonsillen vergroot (niet kissing) met beiderzijds beslag",
+      "Geen tekenen van abces",
+      "Longen: vesiculair ademgeruis, geen bijgeluiden"
+    ],
+    "Assessment": [
+      "Keelontsteking, vermoedelijk viraal"
+    ],
+    "Plan": [
+      "Geen antibiotica",
+      "Paracetamol: 4 maal daags 1000 mg",
+      "Ibuprofen: indien nodig 3 maal daags 400 mg",
+      "Voldoende drinken, koude drankjes of waterijsjes tegen de pijn",
+      "Ziektebeloop uitzieken",
+      "Contact opnemen bij verergering, benauwdheid of slikproblemen"
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 2278,
+    "output_tokens": 418,
+    "reasoning_tokens": 0,
+    "cost_usd": 0
+  },
+  "finish_reason": "stop",
+  "latency_s": 18.05,
+  "request_hashes": [
+    "72e86b16e7361389a4d41c7e42ee4f06a945281fd3f3674f2bb020e9dd2c17cd"
+  ]
+}

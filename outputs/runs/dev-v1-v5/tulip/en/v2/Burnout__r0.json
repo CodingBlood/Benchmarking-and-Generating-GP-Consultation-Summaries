@@ -1,0 +1,58 @@
+{
+  "case": "Burnout",
+  "language": "en",
+  "model": "chat",
+  "provider": "tulip",
+  "variant": "v2",
+  "prompt_version": "v2@df185ef9",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": null,
+    "temperature": 1.0,
+    "seed": 0
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Palpitations and fast breathing for several months, increasing in frequency to almost daily over the last two weeks.",
+      "Symptoms occur spontaneously, often during moments of rest (e.g., taking a bath) or at work (e.g., in the toilet).",
+      "Reports heart pounding felt in the neck and shortness of breath.",
+      "No chest pain, irregular heartbeat, dizziness, or light-headedness.",
+      "Difficulty falling asleep due to ruminating and worrying about the next workday; sleeps approximately 6 hours per night.",
+      "Reports high work stress as a newly qualified doctor in internal medicine due to understaffing and long hours.",
+      "Describes difficulty saying no to extra shifts and feelings of guilt.",
+      "Patient's request: Rule out somatic causes (e.g., anaemia) and advice on professional support."
+    ],
+    "Objective": [
+      "Blood pressure: 120/60 mmHg.",
+      "Heart rate: 65 bpm.",
+      "Oxygen saturation: 98%.",
+      "Respiratory rate: 14 breaths per minute.",
+      "Lungs: Normal breath sounds throughout all fields, no added sounds.",
+      "Heart: Normal heart sounds, no murmurs."
+    ],
+    "Assessment": [
+      "Overstrained due to work, borderline burnout"
+    ],
+    "Plan": [
+      "Blood tests: Hb, thyroid levels, liver function, and kidney function.",
+      "Results available within two working days via phone or online portal.",
+      "Referral to mental health practice nurse for support; appointment to be made at front desk today.",
+      "Advice to actively incorporate relaxation moments and maintain regular daily routines.",
+      "Suggestion to consult the hospital's occupational health physician regarding rosters and workload.",
+      "Safety-net: Return to GP if symptoms worsen or worries persist."
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 4825,
+    "output_tokens": 412,
+    "reasoning_tokens": 0,
+    "cost_usd": 0
+  },
+  "finish_reason": "stop",
+  "latency_s": 15.47,
+  "request_hashes": [
+    "88958d3d31c2172f37106325aa917f44b5b1d21ad94935e3d6872eaa275ad0a7"
+  ]
+}

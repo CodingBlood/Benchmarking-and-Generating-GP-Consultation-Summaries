@@ -1,0 +1,83 @@
+{
+  "case": "Burnout",
+  "language": "en",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "Google",
+  "variant": "v3",
+  "prompt_version": "v3@01dbcde5",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": "medium",
+    "seed": 0
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Reports stress symptoms related to a very busy job.",
+      "Works as a newly qualified doctor in internal medicine; reports understaffing, extra shifts, long days, and uncertainty about missing things.",
+      "Reports enjoying work at times and getting energy from good days, but finds the current period very tough.",
+      "Reports body tension and very stiff muscles.",
+      "Reports episodes of fast breathing and feeling the heart pounding.",
+      "Reports palpitations that are regular but faster and noticeable; sometimes felt in the neck and sometimes audible.",
+      "Palpitations occur at rest, such as in the bath or when going to bed; not with exertion.",
+      "Palpitations last sometimes around half an hour and often disappear spontaneously.",
+      "Denies chest pain with palpitations.",
+      "Denies irregular heartbeat.",
+      "Denies dizziness or light-headedness.",
+      "Reports sometimes breathing very fast and feeling a bit breathless, including at rest and when on the toilet at work.",
+      "Symptoms have been present intermittently for a few months and have become almost daily over the last two weeks.",
+      "Reports sleep-onset problems with worrying and ruminating about the next day and uncertainty about wards.",
+      "Usually goes to bed between 10:00 and 10:30 pm; gets up around 6:15 am; reports often sleeping about six hours, sometimes lying awake until around midnight.",
+      "Reports feeling tired on non-working days and sleeping for a long time then.",
+      "Works full-time on a 38-hour contract with often longer days.",
+      "Reports reducing coffee intake helps palpitations.",
+      "Reports laughing with a nice colleague and relaxation in the evening can help.",
+      "Reports an avoidant and people-pleasing tendency and inner struggle/restlessness when wanting to say no.",
+      "Reports guilt about leaving colleagues with work when saying no.",
+      "Reports a good support system with housemates, friends, and colleagues who are doctors and understands the work pressure.",
+      "Denies previous physical symptoms from people-pleasing.",
+      "Concerned about a possible somatic cause, including anaemia.",
+      "Requests blood tests to rule out somatic causes and consideration of talking with a practice nurse.",
+      "Denies abdominal symptoms."
+    ],
+    "Objective": [
+      "Blood pressure 120/60.",
+      "Heart rate approximately 65 per minute.",
+      "Oxygen saturation 98%.",
+      "Respiratory rate 14 per minute; breathing calmly at the time.",
+      "Lungs: good breath sounds over all lung fields; no added sounds.",
+      "Heart: normal heart sounds; no murmurs.",
+      "Abdominal examination skipped.",
+      "Physical examination completely normal."
+    ],
+    "Assessment": [
+      "Working diagnosis: work-related overstrain/overload, with clinician describing a borderline burnout picture.",
+      "Palpitations and fast breathing are considered likely related to work-related stress/overload.",
+      "Somatic causes are to be ruled out; clinician suspects blood tests will in principle not be abnormal.",
+      "Blood tests planned to exclude anaemia and assess thyroid, liver, and kidney function as possible somatic contributors."
+    ],
+    "Plan": [
+      "Arrange blood tests for Hb, thyroid function, liver function, and kidney function to exclude somatic causes, including anaemia.",
+      "Blood test results expected within two working days; patient can call the practice to review results or view them in the online portal.",
+      "Make an appointment with the mental health practice nurse at the front desk today; do not wait for blood test results before doing so.",
+      "Advise actively building relaxation moments into the week, a few times weekly, using activities that give energy, such as coffee at a favourite place, calling a friend, walking, or swimming.",
+      "Advise maintaining regularity, including getting up for work in the morning and going to bed on time in the evening.",
+      "If available at the hospital, advise making an appointment with the occupational health physician for further tips and to discuss possible contract or roster adjustments.",
+      "Return to the GP if there are ongoing questions or worries, or if symptoms worsen."
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 12517,
+    "output_tokens": 2077,
+    "reasoning_tokens": 1278,
+    "cost_usd": 0.0062475
+  },
+  "finish_reason": "stop",
+  "latency_s": 25.520000000000003,
+  "request_hashes": [
+    "6c185dbec917ddd346b65c126d9131c188f0f35c9cec346048d4e8a0a91d86df",
+    "d715905018a7746b54bc44e75474ba4bf0e66529c2df99ba82e119d81fd49263",
+    "7bb75fcbeb63f401600ae7822e0bcfa6959bf9b3d61f059f1605a2fbdd89f1df"
+  ]
+}

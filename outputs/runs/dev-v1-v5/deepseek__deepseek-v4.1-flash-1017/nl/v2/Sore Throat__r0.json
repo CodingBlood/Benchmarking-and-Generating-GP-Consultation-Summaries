@@ -1,0 +1,58 @@
+{
+  "case": "Sore Throat",
+  "language": "nl",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "Google",
+  "variant": "v2",
+  "prompt_version": "v2@df185ef9",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": "medium",
+    "seed": 0
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Sinds drie dagen keelpijn; vanochtend ook een beetje koorts.",
+      "Klachten begonnen met wat hoesten; vorige week al niet fit, hoesten is nu weg.",
+      "Slikken is zeer pijnlijk; drinken lukt wel.",
+      "Geen benauwdheid, geen snotterige neus.",
+      "Heeft vanochtend twee paracetamol ingenomen; ook ibuprofen gebruikt.",
+      "Eerder keelontsteking gehad, jaren geleden; als kind antibiotica gehad.",
+      "Vriendin had vergelijkbare klachten met een abces; patiënt vraagt zich af of zij ook een abces heeft en of antibiotica nodig is."
+    ],
+    "Objective": [
+      "Temperatuur: 38,3 °C.",
+      "Linkeroor: luchthoudend trommelvlies, geen tekenen van ontsteking.",
+      "Rechteroor: iets roodheid in gehoorgang, verder rustig, geen tekenen van ontsteking.",
+      "Hals: enkele kleine submandibulaire lymfeklieren, niet pathologisch.",
+      "Keel: uvula mediaan, iets rode farynxboog, vergrote tonsillen, niet kissing, beslag beiderzijds; geen verdenking op abces.",
+      "Longen: vesiculair ademgeruis, geen bijgeluiden.",
+      "Saturatie: 98%."
+    ],
+    "Assessment": [
+      "Keelontsteking, meest waarschijnlijk viraal.",
+      "Geen tekenen van een abces; geen indicatie voor antibiotica."
+    ],
+    "Plan": [
+      "Geen antibiotica.",
+      "Paracetamol 4 maal daags 1000 mg.",
+      "Ibuprofen 3 keer per dag 400 mg indien onvoldoende pijnstilling.",
+      "Goed blijven drinken; koude drankjes of waterijsjes kunnen tegen de pijn helpen.",
+      "Uitzieken.",
+      "Opnieuw contact opnemen bij veel zieker worden, benauwdheid of niet meer goed kunnen slikken."
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 3282,
+    "output_tokens": 1933,
+    "reasoning_tokens": 1447,
+    "cost_usd": 0.0033042
+  },
+  "finish_reason": "stop",
+  "latency_s": 18.8,
+  "request_hashes": [
+    "a5af7991d5f639f899452625073a4f78f3bef7b96353d5eab4bfa216a3b8ca49"
+  ]
+}

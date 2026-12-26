@@ -1,0 +1,50 @@
+{
+  "case": "Fatique",
+  "language": "nl",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "Google",
+  "variant": "v1",
+  "prompt_version": "v1@d2fa92f4",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": "medium",
+    "seed": 0
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Sinds 2 maanden intense vermoeidheid, hele dag; slaapt veel maar wordt moe wakker; mogelijk oppervlakkig slapen.",
+      "Geen duidelijke aanleiding of acuut ontstaan; niet ziek gemeld; werk gaat moeizaam, 's avonds niets meer, weekenden uitrusten.",
+      "Klimt 2-3x/week zonder krachtverlies; fietsen (niet elektrisch) lukt; geen verzuring of dyspneu.",
+      "Meer spierpijn en rugpijn dan normaal; mogelijk ochtendstijfheid; geen kleine gewrichten handen/voeten; vader rugklachten.",
+      "Snurkt niet; schrikt 1x/week wakker, levenslang; geen nieuw luchtwegklachten; hooikoorts onder controle.",
+      "Geen hartkloppingen/thoracale pijn; eetlust goed; gewicht stabiel circa 72 kg; ontlasting 3-4x/dag soepel; plassen normaal.",
+      "Vraagt naar reuma en wil bloedonderzoek."
+    ],
+    "Objective": [
+      "Bloeddruk 110/60; hartslag 60 of lager (60, 50, 40), passend bij sportief iemand.",
+      "Longen helder; geen grove afwijkingen.",
+      "Rug: drukpijn onderin naast de middenlijn; bekken van opzij pijnloos; geen links-rechts verschil.",
+      "Nek vrij beweeglijk zonder extra pijn; schouders vrij.",
+      "Buik: levendige peristaltiek, wisselende percussie, soepel, iets ongemakkelijk maar geen pijn."
+    ],
+    "Assessment": [],
+    "Plan": [
+      "Bloedonderzoek: bloedarmoede, schildklier, ontstekingsfactoren.",
+      "Formulier in inbox; bloedprikken bij Atal Medial, niet zelf praktijkafspraak maken.",
+      "Uitslagen dag na prikken; patiënt belt dag erna voor telefonische afspraak over uitslagen en beleid."
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 3382,
+    "output_tokens": 2684,
+    "reasoning_tokens": 2213,
+    "cost_usd": 0.0042354
+  },
+  "finish_reason": "stop",
+  "latency_s": 31.0,
+  "request_hashes": [
+    "e665a26816f3b5363aa2e247ca16398d87bfaaa3f36992669b8c592a13cf03df"
+  ]
+}

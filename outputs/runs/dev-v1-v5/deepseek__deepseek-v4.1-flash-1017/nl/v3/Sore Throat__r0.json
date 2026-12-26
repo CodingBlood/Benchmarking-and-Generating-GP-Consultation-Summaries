@@ -1,0 +1,66 @@
+{
+  "case": "Sore Throat",
+  "language": "nl",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "Google",
+  "variant": "v3",
+  "prompt_version": "v3@01dbcde5",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": "medium",
+    "seed": 0
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Keelpijn sinds drie dagen.",
+      "Vanmorgen koorts.",
+      "Keelpijn pijnlijk bij slikken; alles doet pijn met slikken.",
+      "Kan nog wel drinken, maar met veel pijn.",
+      "Vorige week niet helemaal fit; begon met hoesten.",
+      "Hoesten is inmiddels weg.",
+      "Geen benauwdheid.",
+      "Geen snotterige neus/verkoudheid.",
+      "Geen andere klachten.",
+      "Gebruikt paracetamol en ibuprofen; vanochtend 2 paracetamol ingenomen.",
+      "Eerder keelontsteking gehad, enkele jaren geleden; als kind antibiotica hiervoor gehad.",
+      "Ontkent zieke mensen in omgeving, maar noemt een vriendinnetje met dezelfde klachten en een abces.",
+      "Maakt zich zorgen over een mogelijk abces en vraagt om antibiotica."
+    ],
+    "Objective": [
+      "Linkeroor: luchthoudend trommelvlies, geen tekenen van ontsteking.",
+      "Rechteroor: iets roodheid in de gehoorgang, verder rustig, geen tekenen van ontsteking.",
+      "Hals: enkele kleine submandibulaire lymfeklieren, niet pathologisch.",
+      "Temperatuur 38,3.",
+      "Keel: uvula mediaan; iets rode farynxboog; vergrote tonsillen, niet kissing; beetje beslag beiderzijds.",
+      "Geen verdenking op abces.",
+      "Longen: vesiculair ademgeruis, geen bijgeluiden.",
+      "Saturatie 98%."
+    ],
+    "Assessment": [
+      "Keelontsteking, meest waarschijnlijk viraal.",
+      "Geen verdenking op een abces."
+    ],
+    "Plan": [
+      "Paracetamol maximaal 4 maal daags 1000 mg blijven innemen.",
+      "Bij onvoldoende pijnverlichting ibuprofen 3 maal daags 400 mg toevoegen.",
+      "Goed blijven drinken; koude drankjes of waterijsjes kunnen tegen de pijn helpen.",
+      "Geen antibiotica voorgeschreven; keelontsteking is waarschijnlijk viraal en moet uitzieken.",
+      "Bij duidelijke verslechtering, benauwdheid of als goed slikken niet meer lukt opnieuw contact opnemen."
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 7489,
+    "output_tokens": 2578,
+    "reasoning_tokens": 2026,
+    "cost_usd": 0.0053403
+  },
+  "finish_reason": "stop",
+  "latency_s": 31.400000000000002,
+  "request_hashes": [
+    "9d362eaa649f9df60073fe28b359a37af9c3621ff943b0d0922c88854ebf35b1",
+    "16e2deddf0376e59139128da1ffc644fb3ba385f8f0bee56b3cb070226f295be",
+    "30ea893d351be621373f8c08ff315288a09965f4a5a5a86f4073fac72d2e0d48"
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "case": "Fatique",
+  "language": "en",
+  "model": "chat",
+  "provider": "tulip",
+  "variant": "v3",
+  "prompt_version": "v3@01dbcde5",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": null,
+    "temperature": 1.0,
+    "seed": 0
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Patient reports feeling incredibly tired for approximately two months",
+      "Complains of sleeping a lot and waking up tired",
+      "Reports possible shallow sleep",
+      "No clear trigger or acute onset identified",
+      "Fatigue impacting work performance, though patient has not called in sick",
+      "Patient continues to climb 2-3 times per week and cycle without noticing a decline in physical fitness or muscle strength",
+      "Reports increased muscle pain, specifically in the back",
+      "Reports morning stiffness",
+      "Patient's father has a history of back trouble",
+      "Denies pain in small joints of hands or feet",
+      "Denies snoring",
+      "Reports waking up with a start occasionally (approx. once a week), noted as a lifelong occurrence",
+      "Denies respiratory symptoms",
+      "Reports history of hay fever, currently well-controlled with pills and eye drops",
+      "Denies heart palpitations or chest pain",
+      "Appetite and weight stable (72 kg)",
+      "Bowel movements are daily (up to 4 times per day), described as smooth",
+      "Urination is normal",
+      "Patient expressed concern regarding possible rheumatism"
+    ],
+    "Objective": [
+      "Blood pressure: 110/60 mmHg",
+      "Heart rate: 40-60 bpm",
+      "Lungs: Sound completely fine",
+      "Back examination: Tenderness upon palpation at the bottom, next to the middle",
+      "Pelvis: No pain upon palpation from the side",
+      "Long back muscles: No left-right difference noted",
+      "Neck: Full range of motion without extra pain",
+      "Shoulders: Free",
+      "Abdomen: Lively peristalsis, no pain upon palpation, soft"
+    ],
+    "Assessment": [
+      "Fatigue of unknown etiology",
+      "Differential diagnosis includes anaemia, thyroid dysfunction, or inflammatory conditions such as rheumatism"
+    ],
+    "Plan": [
+      "Order blood tests to screen for anaemia, thyroid dysfunction, and inflammatory markers",
+      "Patient to contact GP the day after the blood test to schedule a phone appointment for result review and further management"
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 9574,
+    "output_tokens": 491,
+    "reasoning_tokens": 0,
+    "cost_usd": 0
+  },
+  "finish_reason": "stop",
+  "latency_s": 32.51,
+  "request_hashes": [
+    "a75d0738542d79093edf14bf35197459a93107de9660edbbf96a29915f31d93f",
+    "e80ae156627beea5c9c555411ca10b5814a3e29263329a3388b28e789798e988",
+    "384ee173520b595c16b0db28fa9d38b33f2530830f5c76b1fa877de6f28608a0"
+  ]
+}

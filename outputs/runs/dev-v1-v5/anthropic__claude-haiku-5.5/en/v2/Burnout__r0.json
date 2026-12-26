@@ -1,0 +1,59 @@
+{
+  "case": "Burnout",
+  "language": "en",
+  "model": "anthropic/claude-haiku-5.5",
+  "provider": "Anthropic",
+  "variant": "v2",
+  "prompt_version": "v2@df185ef9",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": "medium"
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Stress symptoms: muscle tension and stiffness, fast breathing, heart pounding; attributes to very busy job as newly qualified doctor in internal medicine.",
+      "Palpitations sometimes spontaneous, e.g. in the evening in bath; not on exertion; no chest pain; not irregular; no dizziness or light-headedness.",
+      "Breathlessness at times, including at rest and at work toilet; noticed breathing fast.",
+      "Symptoms present for months, gradually worsening; now almost daily for last two weeks.",
+      "Symptoms limit daily life; keep her/him awake at night; ruminates about next day and uncertainty.",
+      "Sleep: goes to bed 22:00-22:30, wakes 06:15, usually about 6 hours sleep, sometimes awake until midnight; sleeps longer on days off.",
+      "Full-time work (38-hour contract), long days, understaffing, extra shifts; reduced coffee intake helps; feels guilt about leaving colleagues with work.",
+      "Lives with doctor housemates; good support from friends and colleagues.",
+      "Patient's request: rule out somatic cause, e.g. anaemia; advice on talking to a professional."
+    ],
+    "Objective": [
+      "Blood pressure: 120/60 mmHg.",
+      "Heart rate: around 65 bpm, regular.",
+      "Oxygen saturation: 98%.",
+      "Respiratory rate: 14 per minute, calm breathing.",
+      "Heart: normal heart sounds, no murmurs.",
+      "Lungs: no abnormalities, good breath sounds over all fields, no added sounds.",
+      "Abdominal examination skipped; patient reports no abdominal symptoms."
+    ],
+    "Assessment": [
+      "Stress-related symptoms, likely due to work overstrain; borderline burnout.",
+      "Somatic causes to be excluded by blood tests (Hb, thyroid, liver and kidney function)."
+    ],
+    "Plan": [
+      "Blood tests: Hb, thyroid function, liver function, kidney function.",
+      "Results within two working days; call practice or view online portal.",
+      "Make appointment with mental health practice nurse today, without waiting for blood results.",
+      "Build regular relaxation moments into life several times a week; maintain regularity, get up and go to bed on time.",
+      "Consider occupational health physician for tips on contract or rosters.",
+      "Return to GP if questions remain, symptoms worsen, or still worried."
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 7030,
+    "output_tokens": 773,
+    "reasoning_tokens": 0,
+    "cost_usd": 0.0010895
+  },
+  "finish_reason": "stop",
+  "latency_s": 4.2,
+  "request_hashes": [
+    "a52b952889a3edba687525c71b54bafb33e2bc930d29d1bdb7203430e75d5fdd"
+  ]
+}

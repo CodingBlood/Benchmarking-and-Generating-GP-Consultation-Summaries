@@ -1,0 +1,64 @@
+{
+  "case": "Fatique",
+  "language": "en",
+  "model": "chat",
+  "provider": "tulip",
+  "variant": "v5",
+  "prompt_version": "v5@e5b57dd8",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": null,
+    "temperature": 1.0,
+    "seed": 0
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Persistent fatigue and excessive sleep for 2 months, waking up tired.",
+      "Gradual onset with no clear trigger.",
+      "Work performance maintained but difficult; rests on weekends.",
+      "Maintains physical activity: climbing 2-3 times per week and cycling.",
+      "Reports increased muscle pain and back pain.",
+      "Reports morning stiffness.",
+      "Family history: father has back trouble.",
+      "No joint pain, no snoring, no respiratory symptoms, no palpitations, no chest pain.",
+      "Appetite and weight stable (72 kg).",
+      "Regular bowel movements (3-4 times daily).",
+      "Patient's concern: possible rheumatism.",
+      "Recent hay fever treated with pills and eye drops, well controlled"
+    ],
+    "Objective": [
+      "Blood pressure: 110/60 mmHg.",
+      "Heart rate: 40-60 bpm.",
+      "Lungs: sound completely fine.",
+      "Back: tenderness at the bottom next to the middle; no pain on pelvic pressure; no left-right difference.",
+      "Neck: full range of motion, no extra pain.",
+      "Shoulders: free.",
+      "Abdomen: lively peristalsis, soft, no pain on palpation."
+    ],
+    "Assessment": [
+      "Fatigue",
+      "Undetermined etiology; anaemia, thyroid dysfunction, and inflammatory causes to be ruled out via blood tests.",
+      "Rheumatism considered unlikely given absence of joint pain."
+    ],
+    "Plan": [
+      "Blood tests to check for anaemia, thyroid function, and inflammatory markers.",
+      "Patient to call the day after the blood test to schedule a phone appointment for results and further plan."
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 29661,
+    "output_tokens": 423,
+    "reasoning_tokens": 0,
+    "cost_usd": 0
+  },
+  "finish_reason": "stop",
+  "latency_s": 43.84,
+  "request_hashes": [
+    "7794108de618becabdfbed7634ad5265f9c473b73e53b0f2704e09e55d8f6120",
+    "fc62243bfb6afca5c4d16b6018c69b4a641a6fcedc4f2a358d0854eb331e2a48",
+    "933e7de6646757dd12952a587b29ab06de639afe57e9b0a033cd236d1d0c4c8c",
+    "35746b2ac9fd7c3e564847d15d0362e301dd95971e43d88dbb8a0af01993171e"
+  ]
+}

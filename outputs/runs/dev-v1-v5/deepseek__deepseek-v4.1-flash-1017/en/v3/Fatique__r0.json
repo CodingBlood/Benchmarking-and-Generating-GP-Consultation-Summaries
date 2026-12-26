@@ -1,0 +1,76 @@
+{
+  "case": "Fatique",
+  "language": "en",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "Google",
+  "variant": "v3",
+  "prompt_version": "v3@01dbcde5",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": "medium",
+    "seed": 0
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Fatigue for approximately 2 months.",
+      "Tired all day and sleeps a lot but wakes up tired.",
+      "Possible shallow sleep.",
+      "No clear trigger or preceding illness identified.",
+      "Onset unclear: cannot say whether sudden or gradual.",
+      "Has not called in sick at work, but has considered it several times.",
+      "Very tired at end of day and no longer does activities.",
+      "Rests and catches up on sleep or lounging at weekends.",
+      "Exercise tolerance fine; climbs 2-3 times per week.",
+      "Cycles everywhere on a non-electric bicycle and can manage this.",
+      "No loss of muscle strength; can still climb routes as before.",
+      "No muscle burning or shortness of breath with exertion.",
+      "Reports more muscle pain than normal.",
+      "Reports more back pain than normal.",
+      "Reports quite pronounced morning stiffness.",
+      "Worried about possible rheumatism after googling and talking to chat.",
+      "Requests blood tests to see whether something is wrong.",
+      "Father has longstanding back trouble, not specifically small joints.",
+      "No joint pain in hands or feet in past months.",
+      "No snoring.",
+      "Wakes with a start about once weekly and does something unusual; wife reports this; longstanding, not new.",
+      "No respiratory symptoms.",
+      "Hay fever controlled with pills and eye drops.",
+      "No palpitations.",
+      "No chest pain.",
+      "Appetite good.",
+      "Weight stable at 72 kg.",
+      "Stools usual, daily, several times per day, sometimes four times per day, smooth.",
+      "Urination fine.",
+      "No other symptoms noted."
+    ],
+    "Objective": [],
+    "Assessment": [
+      "No clear cause identified for fatigue lasting approximately 2 months.",
+      "Working diagnosis: unexplained fatigue, possibly associated with shallow sleep; no clear trigger or acute onset.",
+      "Differential diagnosis includes anemia, thyroid dysfunction, and inflammatory/rheumatic disease.",
+      "Rheumatism considered unlikely if inflammatory markers are completely normal.",
+      "No gross abnormalities on physical examination to explain the fatigue."
+    ],
+    "Plan": [
+      "Order blood tests to check for anaemia, thyroid dysfunction, and inflammatory factors.",
+      "Blood test form to be sent to the patient's inbox.",
+      "Patient to arrange blood draw at Atal Medial.",
+      "Patient to call the GP the day after the blood test to schedule a telephone appointment to review results and determine further steps."
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 8928,
+    "output_tokens": 2356,
+    "reasoning_tokens": 1827,
+    "cost_usd": 0.005505599999999999
+  },
+  "finish_reason": "stop",
+  "latency_s": 27.01,
+  "request_hashes": [
+    "89fc6b9590b30fe1fe0d8e24764d0ac43268680df2db6e1cb4bca85be9efcf4a",
+    "43ce7ad59c2caba0697b05282fe3a04a48b95aa45546d46da5bc447f91d8c5ca",
+    "b021c8d42e8b4e388604cdc1d664f22f7c82fc658ca7e75b6d65a4ba8567e7e0"
+  ]
+}

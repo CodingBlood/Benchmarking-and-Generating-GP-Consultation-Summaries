@@ -1,0 +1,65 @@
+{
+  "case": "Burnout",
+  "language": "en",
+  "model": "anthropic/claude-haiku-5.5",
+  "provider": "Anthropic",
+  "variant": "v5",
+  "prompt_version": "v5@e5b57dd8",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": "medium"
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Stress symptoms: muscle tension and stiffness, rapid breathing, palpitations at work; attributes to busy job as newly qualified doctor in internal medicine, understaffing, long days.",
+      "Symptoms for several months, gradually worsening; daily for last two weeks.",
+      "Palpitations occur spontaneously, especially when resting (e.g. in bath, evening); lasts about half an hour, resolves spontaneously.",
+      "No chest pain, no irregular heartbeat, no dizziness or light-headedness, no exertional symptoms.",
+      "Breathlessness at times; notices fast breathing at rest and at work.",
+      "Sleep: falls asleep with difficulty due to worry about next day; sleeps about 6 hours; wakes at 06:15 for work; reduced coffee intake.",
+      "Works full-time (38-hour contract), often longer days.",
+      "Good support from housemates, doctor friends and colleagues; talks about stress.",
+      "Feels guilt about leaving colleagues with work and difficulty saying no.",
+      "No abdominal symptoms.",
+      "Wants to rule out a somatic cause such as anaemia; open to talking to practice nurse."
+    ],
+    "Objective": [
+      "Blood pressure 120/60 mmHg.",
+      "Heart rate about 65 bpm.",
+      "Oxygen saturation 98%.",
+      "Respiratory rate 14/min.",
+      "Lungs: good breath sounds in all fields, no added sounds.",
+      "Heart: normal heart sounds, no murmurs.",
+      "Physical examination completely normal."
+    ],
+    "Assessment": [
+      "Stress-related symptoms, possibly overstrain from work; clinician considers borderline burnout",
+      "Somatic causes not yet excluded; normal physical examination, blood tests planned (Hb, thyroid, liver and kidney function) to rule out anaemia and other causes"
+    ],
+    "Plan": [
+      "Blood tests: Hb, thyroid function, liver function, kidney function.",
+      "Blood test results within two working days; call practice or view online portal.",
+      "Make appointment with mental health practice nurse today at front desk, while awaiting blood tests.",
+      "Advised building regular relaxation moments into life several times weekly.",
+      "Maintain regularity: keep going to work, get up in the morning, go to bed on time.",
+      "Consider occupational health physician appointment for tips and contract/roster adjustments.",
+      "Return to GP if questions, worsening symptoms or ongoing worry."
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 43401,
+    "output_tokens": 1995,
+    "reasoning_tokens": 1148,
+    "cost_usd": 0.0053376
+  },
+  "finish_reason": "stop",
+  "latency_s": 14.53,
+  "request_hashes": [
+    "77b3998c471a64f359b44b6f24d1c6d7e1400e5222afeef1d70c12728870078f",
+    "5be6c260cd835dc091677e2b5859d49b0b77649c1baf1128ec42ada508e13d88",
+    "820b5f528cc13059b1191a23262989e917f9f54425e4929b8314d22aa5b336a4",
+    "6335d4003b814dbb94d1f317adabe38e0af991576931f41bf9be613b38afd830"
+  ]
+}

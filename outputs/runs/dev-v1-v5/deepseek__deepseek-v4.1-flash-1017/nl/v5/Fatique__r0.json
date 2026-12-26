@@ -1,0 +1,61 @@
+{
+  "case": "Fatique",
+  "language": "nl",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "Google",
+  "variant": "v5",
+  "prompt_version": "v5@e5b57dd8",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": "medium",
+    "seed": 0
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Sinds 2 maanden onverklaard moe, hele dag; slaapt veel, wordt moe wakker, mogelijk oppervlakkig.",
+      "Geen duidelijke uitlokker; niet ziekgemeld, maar eind dag uitgeput; weekenden rust.",
+      "Klimt 2-3x/week zonder krachtverlies; fietst normaal, geen benauwdheid.",
+      "Meer spierpijn en rugpijn; ochtendstijfheid; geen gewrichtspijn afgelopen maanden.",
+      "Vader rugklachten; geen kleine gewrichtsklachten hand/voet gemeld.",
+      "Geen snurken; schrikt 1x/week wakker, al levenslang.",
+      "Geen hartkloppingen of pijn op de borst; eetlust goed; gewicht stabiel 72 kg; defecatie 3-4x/dag soepel; mictie normaal.",
+      "Hooikoorts onder controle met medicatie.",
+      "Hulpvraag: bloedonderzoek; mogelijk reuma, wil ernstigs uitsluiten."
+    ],
+    "Objective": [
+      "Bloeddruk 110/60 mmHg.",
+      "Pols 40/min.",
+      "Longen schoon.",
+      "Rug: pijn onderin paraspinaal; geen pijn bij bekkencompressie; geen links-rechtsverschil.",
+      "Nek en schouders vrij.",
+      "Buik: levendige peristaltiek, soepel, geen pijn.",
+      "Geen grove afwijkingen bij lichamelijk onderzoek."
+    ],
+    "Assessment": [
+      "Oorzaak onduidelijk; hoofdsymptoom aanhoudende vermoeidheid.",
+      "Bloedonderzoek om bloedarmoede, schildklierafwijking en ontsteking uit te sluiten.",
+      "Bij normale ontstekingswaarden reuma onwaarschijnlijk."
+    ],
+    "Plan": [
+      "Bloedonderzoek: controle op bloedarmoede, schildklierfunctie en ontstekingsfactoren.",
+      "Formulier voor bloedprikken komt in inbox; niet zelf een afspraak maken bij Atal Medial.",
+      "Dag na prikken zijn uitslagen bekend; de dag erna bellen voor een telefonische afspraak."
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 33756,
+    "output_tokens": 7951,
+    "reasoning_tokens": 7364,
+    "cost_usd": 0.019667999999999998
+  },
+  "finish_reason": "stop",
+  "latency_s": 80.42999999999999,
+  "request_hashes": [
+    "aafcad17f778d1ded08c31d5599f632b184fc974a517315d72d773f53bc9c59c",
+    "3bcf0573ed13a2f7760023c307e09ec4c78b056471a9d5d0a5dc28c22774fe01",
+    "b314ab6c21ffc9ebcf08cfc047612fc9d645c34d54e13d8d492fdf969e165a31",
+    "6e9be350df2cb32e7de47fc77472dee711f1eb9747494c46996851ef31a2d732"
+  ]
+}

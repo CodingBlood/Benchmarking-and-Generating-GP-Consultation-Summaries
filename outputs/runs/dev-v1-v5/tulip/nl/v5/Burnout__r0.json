@@ -1,0 +1,62 @@
+{
+  "case": "Burnout",
+  "language": "nl",
+  "model": "chat",
+  "provider": "tulip",
+  "variant": "v5",
+  "prompt_version": "v5@e5b57dd8",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": null,
+    "temperature": 1.0,
+    "seed": 0
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Sinds enkele maanden geleidelijk toenemende spanningsklachten, laatste twee weken dagelijks.",
+      "Klachten: hartkloppingen (regelmatig maar versneld, voelbaar in hals), snel ademen en gevoel van benauwdheid, stijve spieren, vermoeidheid.",
+      "Triggers: rustmomenten (bijv. bad), onzekerheid en hoge werkdruk (internist in opleiding).",
+      "Slaapklachten: moeite met inslapen door piekeren over werk, gemiddeld 6 uur slaap per nacht.",
+      "Geen pijn op de borst, geen onregelmatig hartritme, geen duizeligheid.",
+      "Geen klachten bij fysieke inspanning.",
+      "Goed sociaal steunsysteem van medische collega's en vrienden.",
+      "Hulpvraag: uitsluiten somatische oorzaak (bijv. anemie) en vraag om professionele ondersteuning."
+    ],
+    "Objective": [
+      "Bloeddruk: 120/60 mmHg.",
+      "Hartslag: 65 bpm.",
+      "Saturatie: 98%.",
+      "Ademfreqentie: 14 per minuut.",
+      "Longen: goed ademgeruis over alle velden, geen bijgeluiden.",
+      "Hart: normale harttonen, geen souffles."
+    ],
+    "Assessment": [
+      "Vermoedelijk overspannen door werkdruk (randje burn-out).",
+      "Somatische oorzaken zoals anemie moeten via bloedonderzoek worden uitgesloten."
+    ],
+    "Plan": [
+      "Bloedonderzoek: Hb, schildklierwaarden, leverfunctie en nierfunctie.",
+      "Uitslagen binnen twee werkdagen via praktijk of online portaal.",
+      "Afspraak maken bij praktijkondersteuner GGZ.",
+      "Advies actief ontspanningsmomenten inbouwen en regelmaat behouden.",
+      "Advies contact opnemen met bedrijfsarts/arbodienst voor rooster en rust.",
+      "Bij toename klachten of zorgen opnieuw contact opnemen."
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 33601,
+    "output_tokens": 529,
+    "reasoning_tokens": 0,
+    "cost_usd": 0
+  },
+  "finish_reason": "stop",
+  "latency_s": 56.53,
+  "request_hashes": [
+    "52ba16508ec2b132c8b48874dbe620e23cefcae828425ddcf74577fb2dcf977a",
+    "32b4a418d791a30f3ce2c1c48b6beb902a218ce964160171349651daab7140c0",
+    "9a00bbd2fea56dd810fe94c548bbd415c0f0c3adc95b434f47bd5c27c446cc05",
+    "8eab4f1084a87d0bf2bd9e283928d1c5788be1115483cf9af9b60faecef89b02"
+  ]
+}

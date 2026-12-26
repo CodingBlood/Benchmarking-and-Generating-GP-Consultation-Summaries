@@ -1,0 +1,84 @@
+{
+  "case": "Burnout",
+  "language": "en",
+  "model": "anthropic/claude-haiku-5.5",
+  "provider": "Anthropic",
+  "variant": "v3",
+  "prompt_version": "v3@01dbcde5",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": "medium"
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Presents with stress symptoms; attributes them to a very busy job as a newly qualified doctor working in internal medicine with understaffing, extra shifts and long days",
+      "Reports marked muscle tension and stiffness throughout the body",
+      "Reports episodes of fast breathing and heart pounding (palpitations) that bothered the patient; patient links them to work pressure",
+      "Feels unsure whether things are being missed at work; finds work tough and it bothers the patient; does not want to work in hospital long term, aims to become a GP",
+      "Inner struggle and restlessness when asked to help out on wards; heart rate speeds up and wants to say no but feels obliged to work together",
+      "Tends to be avoidant and often does what others want; reports no physical symptoms from this pattern",
+      "Feelings of guilt about leaving colleagues with work when unable to say no",
+      "Reduced coffee intake, which helps palpitations; laughing with colleagues helps relax",
+      "Palpitations occur spontaneously, including at rest (e.g. in the bath or in the evening), not on exertion",
+      "Palpitations last about half an hour and then resolve spontaneously; no action needed",
+      "Heartbeat felt as fast and noticeable, felt in the neck, sometimes audible; not irregular",
+      "Denies chest pain",
+      "Denies dizziness or light-headedness",
+      "Intermittent breathlessness, sometimes at rest or at work toilet, noticing fast breathing unconsciously",
+      "Symptoms gradually worsening; present intermittently for a few months, now almost daily over the last two weeks",
+      "Symptoms interfere with daily life and cause frustration",
+      "Sleep: difficulty falling asleep due to rumination about next day's shifts and uncertainty; once asleep sleeps through; goes to bed between 22:00 and 22:30; wakes at about 06:15; sleeps about 6 hours, sometimes awake until about midnight; sleeps longer on non-working days",
+      "Works full-time (38-hour contract) with often longer days",
+      "Worried about the job ending and about own health persisting; feels the decision to continue is right",
+      "Denies abdominal symptoms",
+      "Has housemates who are doctors and many doctor friends; talks about stress with them and feels supported",
+      "Patient asks whether there is a somatic cause, such as anaemia, and whether it can be ruled out; asks whether to talk to a professional such as the practice nurse",
+      "Patient asks what to take into account when returning to work the next day"
+    ],
+    "Objective": [
+      "Blood pressure 120/60 mmHg",
+      "Heart rate approximately 65 beats per minute",
+      "Oxygen saturation 98%",
+      "Respiratory rate 14 per minute, breathing calm at time of consultation",
+      "Lung auscultation: good breath sounds over all lung fields, no added sounds, no abnormalities",
+      "Cardiac auscultation: normal heart sounds, no murmurs, no abnormalities",
+      "Abdominal examination not performed",
+      "Physical examination completely normal",
+      "Blood tests planned: Hb, thyroid levels, liver function and kidney function; results expected within two working days"
+    ],
+    "Assessment": [
+      "Stress symptoms attributed by patient to very busy job as newly qualified doctor in internal medicine (understaffing, extra shifts, long days)",
+      "Clinician's working impression: overstrain due to work, with symptoms (palpitations, fast breathing, muscle tension) consistent with stress; borderline burnout mentioned by clinician in advice",
+      "Somatic causes not yet excluded at time of consultation; physical examination completely normal and blood tests planned (Hb, thyroid, liver and kidney function) to rule out somatic causes including anaemia",
+      "Palpitations and fast breathing: episodic, spontaneous at rest, not exertional, no chest pain, no dizziness, regular rhythm, not irregular",
+      "Sleep difficulty due to rumination about next day's shifts and uncertainty; no physical symptoms from avoidant pattern",
+      "Symptoms gradually worsening, now almost daily over last two weeks, interfering with daily life",
+      "Good social support from housemates and doctor friends"
+    ],
+    "Plan": [
+      "Blood tests: Hb, thyroid levels, liver function and kidney function",
+      "Blood test results expected within two working days; patient may call the practice or view results online via the portal",
+      "Make appointment with mental health practice nurse, may be arranged today at front desk while awaiting blood tests",
+      "Return to GP if questions remain after practice nurse consultation, symptoms worsen, or patient remains worried",
+      "Build regular moments of relaxation into life several times a week, doing activities that give energy",
+      "Maintain regularity: continue going to work, get up in the morning, go to bed on time in the evening",
+      "Consider occupational health physician appointment for further advice and review of contract or rosters to allow more rest",
+      "Return to GP for further worries or questions"
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 19222,
+    "output_tokens": 1570,
+    "reasoning_tokens": 0,
+    "cost_usd": 0.0027072
+  },
+  "finish_reason": "stop",
+  "latency_s": 10.83,
+  "request_hashes": [
+    "6e9f8c8f1f394b36d7557d589fa7bc32e38f3487ba836dbadd70c6ed1f9b06d0",
+    "a878aa5f12f870757621405f411a3bebe2dac655c4db6ae1ddc9bb4b78b57be9",
+    "57f103cdc19f4232d3e4bef301b699e2b039ca35097cbdfe34de3b4a68fd6035"
+  ]
+}

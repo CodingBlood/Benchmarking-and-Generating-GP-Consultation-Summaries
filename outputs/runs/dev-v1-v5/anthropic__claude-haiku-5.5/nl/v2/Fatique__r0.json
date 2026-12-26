@@ -1,0 +1,56 @@
+{
+  "case": "Fatique",
+  "language": "nl",
+  "model": "anthropic/claude-haiku-5.5",
+  "provider": "Anthropic",
+  "variant": "v2",
+  "prompt_version": "v2@df185ef9",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": "medium"
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Al ongeveer twee maanden voortdurende vermoeidheid, dag en nacht, met veel slapen; wordt moe wakker.",
+      "Onduidelijk of ontstaan in één keer of geleidelijk; geen duidelijke aanleiding, geen recente ziekte.",
+      "Slaap mogelijk oppervlakkig; wordt ongeveer één keer per week wakker geschrikt, al sinds jaar en dag; snurkt niet, volgens vrouw soms vreemd gedrag bij wakker schrikken.",
+      "Werk: overweegt vaak ziekmelding, niet gedaan; eind van de dag erg moe; weekend vooral rust.",
+      "Sport (klimmen 2-3x per week) lukt; fietst zonder elektrische ondersteuning; geen verzuring of benauwdheid, geen krachtsverlies.",
+      "Meer spierpijn en meer rugpijn dan normaal; ochtendstijfheid.",
+      "Geen gewrichtsklachten, geen familieanamnese van gewrichtsziekten; vader heeft rugklachten.",
+      "Ontkent pijn op de borst, onregelmatige hartslag, duizeligheid, benauwdheid, luchtwegklachten; eetlust goed; gewicht stabiel 72 kg; ontlasting dagelijks 3-4x per dag, soepel; plassen normaal.",
+      "Hulpvraag: bang voor reuma en wil bloedonderzoek."
+    ],
+    "Objective": [
+      "Bloeddruk: 110/60 mmHg.",
+      "Hartslag: 40/min, uitgesproken door arts.",
+      "Longen: helder, netjes.",
+      "Rug: geen drukpijn op wervels, geen pijn bij bekkencompressie, geen links-rechts verschil.",
+      "Nek: volledig beweeglijk, geen extra pijn; schouders vrij.",
+      "Buik: levendige peristaltiek, wisselende geluiden bij kloppen, zacht bij palpatie, geen scherpe pijn.",
+      "Geen grove afwijkingen bij onderzoek."
+    ],
+    "Assessment": [
+      "Vermoeidheid, oorzaak nog onbekend; reuma acuut niet waarschijnlijk, bloedarmoede en schildklierafwijking nog uitsluiten."
+    ],
+    "Plan": [
+      "Bloedonderzoek: bloedarmoede, schildklierfunctie, ontstekingswaarden.",
+      "Uitslag de dag na prikken; patiënt wordt de dag erna gebeld.",
+      "Telefonische afspraak plannen om uitslagen te bespreken en verdere stappen te bepalen.",
+      "Formulier komt in inbox; patiënt maakt zelf geen afspraak bij Atal Medial."
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 7415,
+    "output_tokens": 1998,
+    "reasoning_tokens": 1071,
+    "cost_usd": 0.0017405
+  },
+  "finish_reason": "stop",
+  "latency_s": 11.18,
+  "request_hashes": [
+    "c5b5ce6750e38496e62fb0d6ed1303c2b4bdd3437dd45147e1eff3bb4132a5b4"
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "case": "Fatique",
+  "language": "nl",
+  "model": "chat",
+  "provider": "tulip",
+  "variant": "v5",
+  "prompt_version": "v5@e5b57dd8",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": null,
+    "temperature": 1.0,
+    "seed": 0
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Sinds 2 maanden extreme vermoeidheid, ook na veel slapen.",
+      "Slaap mogelijk oppervlakkig, schrikt circa 1x per week wakker.",
+      "Geen duidelijke aanleiding of acute onset.",
+      "Werk gaat moeizaam, maar nog niet ziekgemeld.",
+      "Sporten (klimmen 2-3x per week) en fietsen lukt nog goed; geen afname spierkracht.",
+      "Klaagt over meer spierpijn dan normaal en pijn in de rug.",
+      "Ochtendstijfheid aanwezig.",
+      "Geen gewrichtsklachten aan handen of voeten; geen familiale belasting voor reuma.",
+      "Geen snurken, geen luchtwegklachten, geen hartkloppingen of pijn op de borst.",
+      "Hooikoorts onder controle met medicatie.",
+      "Eetlust en gewicht (72 kg) stabiel.",
+      "Ontlasting dagelijks (3-4x per dag), soepel.",
+      "Hulpvraag: Oorzaak van vermoeidheid en spierpijn, vermoeden reuma."
+    ],
+    "Objective": [
+      "Bloeddruk: 110/60 mmHg.",
+      "Hartslag: 40-60 bpm.",
+      "Longen: geen bijzonderheden.",
+      "Rug: lichte pijn bij druk onderin naast het midden; geen botpijn bij druk op bekken; geen links-rechts verschil bij palpatie rugspieren.",
+      "Nek: volledige beweeglijkheid, geen pijn.",
+      "Schouders: geen afwijkingen.",
+      "Buik: levendige peristaltiek, geen pijn bij palpatie."
+    ],
+    "Assessment": [
+      "Onbekende oorzaak vermoeidheid",
+      "Fysieke conditie is goed, waardoor hart- en longproblemen onwaarschijnlijk zijn.",
+      "Reuma wordt als onwaarschijnlijk beschouwd wegens ontbreken van gewrichtsklachten en familiale belasting.",
+      "Bloedarmoede, schildklierafwijkingen of ontstekingswaarden moeten worden uitgesloten via bloedonderzoek."
+    ],
+    "Plan": [
+      "Bloedonderzoek naar bloedarmoede, schildklierwaarden en ontstekingsfactoren.",
+      "Formulier voor bloedafname via inbox naar patiënt.",
+      "Patiënt maakt zelf afspraak bij Atal Medial.",
+      "Telefonisch contact opnemen dag na de uitslagen voor bespreking."
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 32800,
+    "output_tokens": 629,
+    "reasoning_tokens": 0,
+    "cost_usd": 0
+  },
+  "finish_reason": "stop",
+  "latency_s": 53.13,
+  "request_hashes": [
+    "1b7fb290eb1902559b0c95e4f4428e12a4c4b466281b1db6e545c5853463ae4f",
+    "8f2e4ba6189d8837438fb5a7b46b174a2e54a5fcfbf9f65be8c3d6d81c07b8e1",
+    "b983e1fa56dafaaae28313a4799617ca7d5d0feb57340d793d34b1496f16a020",
+    "9f7c1337b112d37f20ca7eee1ff2105d59a84a4112e24d4af97c704ff29786d8"
+  ]
+}
