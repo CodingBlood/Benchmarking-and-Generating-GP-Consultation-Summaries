@@ -1,0 +1,60 @@
+{
+  "case": "Sore Throat",
+  "language": "nl",
+  "model": "chat",
+  "provider": "tulip",
+  "variant": "v5",
+  "prompt_version": "v5@e5b57dd8",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": null,
+    "temperature": 1.0,
+    "seed": 0
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Sinds 3 dagen hevige keelpijn, pijnlijk met slikken.",
+      "Vanochtend koorts, vorige week begin met hoesten (nu verdwenen).",
+      "Gebruik van paracetamol en ibuprofen.",
+      "Geen benauwdheid, geen verkoudheid.",
+      "Kan nog wel drinken.",
+      "Voorgeschiedenis: keelontsteking enkele jaren geleden (destijds eenmaal antibiotica als kind).",
+      "Hulpvraag: Vermoeden van abces, verzoek om antibiotica."
+    ],
+    "Objective": [
+      "Temperatuur: 38,3 °C.",
+      "Saturatie: 98%",
+      "Oren: linker trommelvlies luchthoudend, geen ontsteking; rechter gehoorgang licht rood, verder rustig.",
+      "Hals: kleine submandibulaire lymfeklieren, niet pathologisch.",
+      "Keel: uvula mediaan, rode farynxboog, beiderzijds vergrote tonsillen (niet kissing) met beslag, geen abces.",
+      "Longen: vesiculair ademgeruis, geen bijgeluiden."
+    ],
+    "Assessment": [
+      "Keelontsteking, vermoedelijk viraal",
+      "Geen aanwijzingen voor een abces"
+    ],
+    "Plan": [
+      "Afwachten en uitzieken, geen antibiotica.",
+      "Paracetamol maximaal 4 maal daags 1000 mg.",
+      "Indien onvoldoende effect: ibuprofen maximaal 3 maal daags 400 mg.",
+      "Advies: goed blijven drinken, koude drankjes of waterijsjes tegen de pijn.",
+      "Bij verergering, benauwdheid of moeite met slikken direct contact opnemen."
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 31256,
+    "output_tokens": 475,
+    "reasoning_tokens": 0,
+    "cost_usd": 0
+  },
+  "finish_reason": "stop",
+  "latency_s": 55.65,
+  "request_hashes": [
+    "183752c219df18fa8d2ff560f77715c922fa51b9994693a15cfff9d152fbf612",
+    "503de07c06b6b44c82229b6a3abfd27e7e9e72ce5e163adcfda273caaf0606f0",
+    "7dd097afe2c1ce8b82f2207fc596109ecb26c26ed668d3a6380bc28a3c9d2677",
+    "86f99e4e08c3fae56ef22b6d75b92d119c6a8b0f5e84152d37dd44c1de510788"
+  ]
+}

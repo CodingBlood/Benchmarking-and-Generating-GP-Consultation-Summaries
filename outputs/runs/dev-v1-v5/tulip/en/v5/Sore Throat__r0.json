@@ -1,0 +1,60 @@
+{
+  "case": "Sore Throat",
+  "language": "en",
+  "model": "chat",
+  "provider": "tulip",
+  "variant": "v5",
+  "prompt_version": "v5@e5b57dd8",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": null,
+    "temperature": 1.0,
+    "seed": 0
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Sore throat for 3 days, described as unbearable with painful swallowing.",
+      "Fever reported this morning.",
+      "Mild cough reported last week, now resolved.",
+      "No shortness of breath, no nasal congestion.",
+      "Able to drink fluids.",
+      "Current medications: paracetamol and ibuprofen.",
+      "Medical history: throat infection as a child treated with antibiotics.",
+      "Patient's concern: possible abscess and request for antibiotics."
+    ],
+    "Objective": [
+      "Temperature: 38.3°C.",
+      "Saturation: 98%.",
+      "Ears: air-containing tympanic membranes; slight redness in right ear canal; no signs of inflammation.",
+      "Neck: small non-pathological submandibular lymph nodes.",
+      "Throat: midline uvula, red pharyngeal arch, enlarged tonsils (not kissing), bilateral exudate; no signs of abscess.",
+      "Lungs: vesicular breath sounds, no added sounds."
+    ],
+    "Assessment": [
+      "Throat infection, most likely viral",
+      "Abscess ruled out based on physical examination"
+    ],
+    "Plan": [
+      "Paracetamol 1000 mg 4 times daily.",
+      "Ibuprofen 400 mg 3 times daily if paracetamol is insufficient.",
+      "Advice: increase fluid intake, use cold drinks or ice lollies for pain relief.",
+      "Return to GP if symptoms worsen, shortness of breath develops, or inability to swallow properly."
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 28648,
+    "output_tokens": 366,
+    "reasoning_tokens": 0,
+    "cost_usd": 0
+  },
+  "finish_reason": "stop",
+  "latency_s": 45.23,
+  "request_hashes": [
+    "c2013d32cc99d7d5a01a93515724c59ba7ac42a662a7396cccab81860efb2aa1",
+    "33811e0919cc87342fb110b54be08ab40be56739cdf1b941355eb4fd791b5976",
+    "93a5e9c742eeb5bcf95c25707843ff3282ae43ad5071a511db172031f1542c47",
+    "ddc50e4996a4060803a96cb2ea48a428d838faffd400c17d28c49fd58657a45b"
+  ]
+}

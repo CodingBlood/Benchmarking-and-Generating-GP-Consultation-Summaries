@@ -1,0 +1,19 @@
+{
+  "run_id": "dev-v1-v5",
+  "started": "2026-12-26T18:29:51+00:00",
+  "git_commit": "4f36e4c-dirty",
+  "variant": "v2",
+  "prompt_version": "v2@df185ef9",
+  "models": [
+    "deepseek/deepseek-v4.1-flash-1017",
+    "anthropic/claude-haiku-5.5",
+    "tulip"
+  ],
+  "cases": [
+    "Sore Throat",
+    "Burnout",
+    "Fatique"
+  ],
+  "lang": "en",
+  "repeats": 1
+}

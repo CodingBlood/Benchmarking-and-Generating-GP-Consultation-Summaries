@@ -1,0 +1,60 @@
+{
+  "case": "Burnout",
+  "language": "en",
+  "model": "anthropic/claude-haiku-5.5",
+  "provider": "Anthropic",
+  "variant": "v1",
+  "prompt_version": "v1@d2fa92f4",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": "medium"
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Newly qualified doctor working in internal medicine; very busy job with understaffing, frequent extra shifts and long days (full-time, 38-hour contract).",
+      "Reports muscle tension and stiffness, episodes of rapid breathing and heart pounding (palpitations) that she links to work stress.",
+      "Palpitations occur spontaneously, often at rest (e.g. in the bath or in the evening), not on exertion; episodes last about half an hour and resolve spontaneously.",
+      "Episodes of fast breathing with breathlessness, sometimes unconsciously at work (e.g. on the toilet).",
+      "Denies chest pain, irregular heartbeat, dizziness or light-headedness, and abdominal symptoms.",
+      "Symptoms gradually worsening over months, now almost daily over the last two weeks; limits daily functioning.",
+      "Sleep onset difficulty due to rumination about next day's work and uncertainty; sleeps about six hours, sometimes awake until midnight; sleeps longer on non-work days.",
+      "Reduced coffee intake helps palpitations; laughing with colleagues helps.",
+      "Tends to be avoidant and to say yes to colleagues' requests, with guilt about leaving colleagues with work.",
+      "Good support from housemates, doctor friends and colleagues; talks openly about it.",
+      "Concern: whether a somatic cause (e.g. anaemia) can be excluded; whether to talk to a professional."
+    ],
+    "Objective": [
+      "Blood pressure 120/60 mmHg.",
+      "Heart rate around 65 per minute, regular rhythm.",
+      "Oxygen saturation 98%; respiratory rate 14 per minute.",
+      "Lung auscultation: no abnormalities, good breath sounds over all lung fields, no added sounds.",
+      "Heart auscultation: normal heart sounds, no murmurs.",
+      "Abdominal examination skipped as patient reported no abdominal symptoms.",
+      "Physical examination completely normal."
+    ],
+    "Assessment": [
+      "Work-related overstrain with borderline burnout; physical symptoms (palpitations, rapid breathing) likely caused by work stress.",
+      "Somatic causes such as anaemia, thyroid and liver/kidney disease to be excluded by blood tests."
+    ],
+    "Plan": [
+      "Blood tests: Hb, thyroid levels, liver function and kidney function; results within two working days via phone or patient portal.",
+      "Make appointment with mental health practice nurse today, without waiting for blood results.",
+      "Return to GP if questions remain, symptoms worsen, or still worried.",
+      "Build regular relaxation moments into the week, keep regular daily routine, go to bed on time.",
+      "Consider appointment with occupational health physician for advice on contract or rosters."
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 5906,
+    "output_tokens": 883,
+    "reasoning_tokens": 0,
+    "cost_usd": 0.0010321
+  },
+  "finish_reason": "stop",
+  "latency_s": 5.74,
+  "request_hashes": [
+    "e5fa6b9842ac4dc77aff796861a1c036dc2868cf0ea52cd7bfa04c7323b5818f"
+  ]
+}

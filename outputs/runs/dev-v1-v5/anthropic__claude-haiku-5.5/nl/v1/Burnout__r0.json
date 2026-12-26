@@ -1,0 +1,58 @@
+{
+  "case": "Burnout",
+  "language": "nl",
+  "model": "anthropic/claude-haiku-5.5",
+  "provider": "Anthropic",
+  "variant": "v1",
+  "prompt_version": "v1@d2fa92f4",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": "medium"
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Spanningsklachten door drukke baan als net afgestudeerd arts op interne geneeskunde; onderbezetting, extra diensten, lange dagen",
+      "Spierspanning, soms snel ademen en voelbare sneller kloppende hartslag, bijna dagelijks de afgelopen twee weken, eerder af en toe, al enkele maanden",
+      "Hartkloppingen spontaan, ook bij rust (bad, avond), duur ongeveer een half uur, vanzelf wegtrekkend",
+      "Geen pijn op de borst, geen onregelmatige hartslag, geen duizeligheid of licht in het hoofd, geen klachten bij inspanning, geen buikklachten",
+      "Benauwd gevoel bij snel ademen; ademhaling soms onbewust, ook op werk",
+      "Inslaapproblemen door piekeren over werk en onzekerheid; slaapt ongeveer zes uur; werkt full-time 38-urig contract",
+      "Vermindert koffie bij hartkloppingen; wil somatische oorzaak zoals bloedarmoede uitsluiten en praten met praktijkondersteuner",
+      "Sociaal steunsysteem via huisgenoten en vrienden die arts zijn; schuldgevoel bij moeilijk nee zeggen"
+    ],
+    "Objective": [
+      "Bloeddruk 120/60 mmHg",
+      "Hartslag ongeveer 65 per minuut, rustig",
+      "Saturatie 98%",
+      "Ademhalingsfrequentie 14 per minuut",
+      "Longen: goed ademgeruis over alle longvelden, geen bijgeluiden",
+      "Hart: normale harttonen, geen souffles",
+      "Lichamelijk onderzoek volledig goed; buikonderzoek overgeslagen"
+    ],
+    "Assessment": [
+      "Overspannenheid door werk (werkgerelateerde spanning) met hartkloppingen en snel ademen",
+      "Somatische oorzaak nog niet uitgesloten; bloedarmoede als vraag, bloedonderzoek ingepland"
+    ],
+    "Plan": [
+      "Bloedonderzoek: Hb, schildklierwaarden, leverfunctie en nierfunctie",
+      "Afspraak maken bij praktijkondersteuner geestelijke gezondheidszorg, vandaag via de balie",
+      "Uitslag binnen twee werkdagen; bellen naar praktijk of inzien via portaal",
+      "Actief ontspanningsmomenten inbouwen, meerdere keren per week; regelmaat in dagritme en op tijd naar bed",
+      "Eventueel afspraak met arbo-arts over rooster en contract",
+      "Opnieuw contact opnemen bij toenemende klachten of zorgen"
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 8197,
+    "output_tokens": 905,
+    "reasoning_tokens": 0,
+    "cost_usd": 0.0012722
+  },
+  "finish_reason": "stop",
+  "latency_s": 5.04,
+  "request_hashes": [
+    "0eed49c0613537164b82196a0135acfd5294a9c0221a32be1a22ba6640319b67"
+  ]
+}

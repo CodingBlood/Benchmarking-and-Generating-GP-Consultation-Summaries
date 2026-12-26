@@ -1,0 +1,60 @@
+{
+  "case": "Fatique",
+  "language": "en",
+  "model": "anthropic/claude-haiku-5.5",
+  "provider": "Anthropic",
+  "variant": "v1",
+  "prompt_version": "v1@d2fa92f4",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": "medium"
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Fatigue for about two months, feels tired all day despite sleeping a lot, wakes up tired",
+      "No clear preceding illness or stressful life event; onset unclear whether sudden or gradual",
+      "Has not called in sick from work but considered it several times; very tired after work, does little else, rests on weekends",
+      "Still able to climb 2-3 times per week and cycles everywhere (non-electric); no muscle burning or breathlessness with activity",
+      "Reports more muscle pain and back pain than normal; morning stiffness",
+      "Father has back trouble; no family history of joint problems in hands or feet stated; no joint pain noticed in past months",
+      "Possibly sleeping shallowly; denies snoring; wife reports he wakes with a start about once a week, lifelong",
+      "Denies respiratory symptoms; hay fever controlled with recent medication",
+      "Denies palpitations and chest pain",
+      "Appetite good; weight stable at 72 kg; daily bowel movements, 3-4 times per day, as usual; urination normal",
+      "Patient requests blood test and is concerned about possible rheumatism after online searching"
+    ],
+    "Objective": [
+      "Blood pressure 110/60 mmHg",
+      "Heart rate 40 bpm, consistent with athletic fitness",
+      "Heart and lung auscultation normal",
+      "Spinal palpation: mild tenderness at lower spine next to midline; pelvic compression non-painful; no left-right difference; back muscle massage painless",
+      "Neck movement full and painless; shoulders normal",
+      "Abdomen: lively bowel sounds, tympanic percussion, soft, mild discomfort without pain on palpation",
+      "No gross abnormalities on examination"
+    ],
+    "Assessment": [
+      "Fatigue of two months' duration without clear trigger; no gross abnormalities on examination",
+      "Working diagnosis: fatigue, cause unclear",
+      "Rheumatic disease considered unlikely if inflammatory markers normal; anaemia and thyroid dysfunction to be excluded"
+    ],
+    "Plan": [
+      "Blood tests: anaemia screen, thyroid function, inflammatory markers",
+      "Patient to attend blood test; GP will review results the day after the test",
+      "Patient to call GP the day after blood test to schedule telephone consultation to discuss results and next steps",
+      "Patient will not book appointment independently; invitation form to be sent via inbox"
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 4564,
+    "output_tokens": 754,
+    "reasoning_tokens": 0,
+    "cost_usd": 0.0008334
+  },
+  "finish_reason": "stop",
+  "latency_s": 5.62,
+  "request_hashes": [
+    "e387afebc4d93a757a004cb91bd8ab254c0ce9e2369b6f2525850114980353a1"
+  ]
+}

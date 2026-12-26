@@ -1,0 +1,59 @@
+{
+  "case": "Sore Throat",
+  "language": "nl",
+  "model": "anthropic/claude-haiku-5.5",
+  "provider": "Anthropic",
+  "variant": "v4",
+  "prompt_version": "v4@0b53cb7f",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": "medium"
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Keelpijn sinds drie dagen, vanochtend ook een beetje koorts.",
+      "Vorige week niet helemaal fit; begon met hoesten, dat nu weg is.",
+      "Slikken zeer pijnlijk, drinken lukt wel.",
+      "Paracetamol en ibuprofen genomen; vanochtend twee paracetamol ingenomen.",
+      "Geen benauwdheid, geen snotterige neus.",
+      "Vriendinnetje met abces; denkt misschien antibiotica nodig te hebben en vraagt of zij een abces heeft.",
+      "Eerder keelontsteking, enkele jaren geleden; als kind één keer antibiotica gehad."
+    ],
+    "Objective": [
+      "Temperatuur 38,3 graden, gemeten om ongeveer 15:00; morgens genomen paracetamol al uitgewerkt.",
+      "Saturatie 98%.",
+      "Linker oor: luchthoudend trommelvlies, geen tekenen van ontsteking.",
+      "Rechter oor: lichte roodheid gehoorgang, verder rustig.",
+      "Submandibulair enkele kleine lymfeklieren, niet pathologisch.",
+      "Keel: uvula mediaan, roodheid farynx, tonsillen iets vergroot, niet kissing, beslag beiderzijds.",
+      "Longen: vesiculair ademgeruis, geen bijgeluiden."
+    ],
+    "Assessment": [
+      "Keelontsteking, meest waarschijnlijk viraal.",
+      "Geen abces."
+    ],
+    "Plan": [
+      "Geen antibiotica geïndiceerd; uitleg dat antibiotica mogelijk een halve dag eerder effect geeft en verder geen andere invloed op het ziektebeloop heeft.",
+      "Paracetamol vier maal daags duizend (eenheid niet genoemd in transcript; door clinicus te verifiëren).",
+      "Bij onvoldoende effect ibuprofen drie keer per dag, eventueel tablet van vierhonderd.",
+      "Goed blijven drinken; koude drankjes of waterijsjes helpen tegen de pijn.",
+      "Herstel door uitzieken.",
+      "Contact opnemen bij sterk verslechteren, benauwdheid of slikproblemen."
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 15407,
+    "output_tokens": 5603,
+    "reasoning_tokens": 3661,
+    "cost_usd": 0.0043422
+  },
+  "finish_reason": "stop",
+  "latency_s": 25.36,
+  "request_hashes": [
+    "f2c1b0e5c2868479e06e2fbb313396f36281a679f4377129f4f171e9f9ca6a85",
+    "e388b7417b095884fa0619f68ee9ca12a8c85668c8dc44e447a5cae4d4d2e3a7",
+    "5042bb9718f17ec21b67d6e7d5a329fe536156cbe179d7a308d826175bef9aa1"
+  ]
+}

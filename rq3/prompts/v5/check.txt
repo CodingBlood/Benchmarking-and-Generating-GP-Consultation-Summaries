@@ -1,0 +1,16 @@
+Final check: compare the finished SOAP note below with the transcript and return only the corrections it needs. Every statement has an ID (S1, O1, A1, P1, ...). Statements you do not mention stay exactly as they are.
+
+- "Replace": corrected versions of statements that get something wrong (a number, dose, side, negation, degree of certainty, or a word that is not in {language}). Write the ID, a colon and the full corrected statement, e.g. "O2: <corrected statement>".
+- "Remove": only the IDs of statements that are not supported by the transcript, repeat another statement, or are in the wrong section. Never remove the diagnosis or the main symptom from the Assessment.
+- "Add": at most 3 clinically important facts that are stated in the transcript and missing from the whole note: a symptom or its duration, a relevant negative, an exam finding, the diagnosis, a test, a medication or dose, a referral, or when to contact the GP again. Write the section letter, a colon and the statement, in the same short style, e.g. "P: <missing statement>".
+
+Do not reword statements that are already correct and do not add background details or explanations. Most notes need few corrections or none: use an empty array for every key without corrections.
+
+Transcript:
+{transcript}
+
+SOAP note:
+{note_lines}
+
+Return ONLY a JSON object with exactly the keys "Replace", "Remove" and "Add", each mapping to an array of strings.
+Write all statements in {language}.

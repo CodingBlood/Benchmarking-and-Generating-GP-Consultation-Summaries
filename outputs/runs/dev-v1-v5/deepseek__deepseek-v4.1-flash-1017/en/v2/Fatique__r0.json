@@ -1,0 +1,63 @@
+{
+  "case": "Fatique",
+  "language": "en",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "Google",
+  "variant": "v2",
+  "prompt_version": "v2@df185ef9",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": "medium",
+    "seed": 0
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Tired all day for maybe two months; sleeps a lot but wakes up tired.",
+      "Sleeps well, maybe sometimes more shallowly; no clear trigger or preceding illness.",
+      "Not sure whether onset was gradual or sudden.",
+      "Has not called in sick, but has considered it; very tired at end of day and rests on weekends.",
+      "Exercise is fine: climbs 2–3 times per week, no loss of muscle strength, cycles everywhere non-electric.",
+      "No muscle burning or shortness of breath with exercise.",
+      "A bit more muscle pain and more back pain than normal.",
+      "Morning stiffness quite a lot; worries about rheumatism after googling.",
+      "No joint pain in hands or feet in past months; father has back trouble, not small joints.",
+      "No snoring; wakes with a start about once weekly, lifelong.",
+      "No respiratory symptoms; hay fever controlled with pills and eye drops.",
+      "No palpitations or chest pain.",
+      "Appetite fine; weight stable around 72 kg; stools daily 3–4 times, smooth; urination fine.",
+      "Patient's request: blood test to see what is going on."
+    ],
+    "Objective": [
+      "Blood pressure: 110/60 mmHg.",
+      "Heart rate: 60 or lower; values 60, 50, 40 mentioned.",
+      "Lungs sound completely fine.",
+      "Back: tenderness in lower back next to midline on pressure; no pain on pelvic pressure; no left-right difference.",
+      "Neck movement and shoulders free, no extra pain.",
+      "Abdomen: soft, lively peristalsis, varying tympanic sounds; discomfort but no pain on palpation."
+    ],
+    "Assessment": [
+      "Fatigue for 2 months, no clear cause identified.",
+      "Rheumatism considered; no clear indications, and unlikely if inflammatory markers are normal.",
+      "Anaemia and thyroid dysfunction to be excluded."
+    ],
+    "Plan": [
+      "Blood test for anaemia, thyroid function, and inflammatory markers.",
+      "Form sent to inbox; blood test at Atal Medial, no self-appointment.",
+      "Results available the day after the blood test; call the day after to arrange a phone appointment.",
+      "Discuss results and further policy by phone."
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 3553,
+    "output_tokens": 1622,
+    "reasoning_tokens": 1128,
+    "cost_usd": 0.0030123
+  },
+  "finish_reason": "stop",
+  "latency_s": 10.08,
+  "request_hashes": [
+    "ddbdd817b402ba599590adecfb4fac4d3885ed192828988ed18fa87db1d67083"
+  ]
+}

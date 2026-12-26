@@ -1,0 +1,51 @@
+{
+  "case": "Burnout",
+  "language": "en",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "Google",
+  "variant": "v1",
+  "prompt_version": "v1@d2fa92f4",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": "medium",
+    "seed": 0
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Stress symptoms: muscle stiffness, palpitations, fast breathing; intermittent months, almost daily last 2 weeks.",
+      "Palpitations at rest (bath/bed), ~30 min, spontaneous resolution, not exertional; no chest pain, irregular heartbeat, dizziness or light-headedness.",
+      "Fast breathing/breathlessness sometimes at rest; difficulty falling asleep from next-day worry; sleeps ~6 h; works full-time 38-h contract.",
+      "Newly qualified internal medicine doctor; understaffing, extra shifts, long days, uncertainty, guilt; good support.",
+      "Requests somatic work-up (e.g. anaemia) and professional discussion."
+    ],
+    "Objective": [
+      "BP 120/60; HR ~65/min; SpO2 98%; RR 14/min.",
+      "Heart/lung auscultation normal: normal heart sounds, no murmurs; good breath sounds, no added sounds.",
+      "Abdominal examination not performed."
+    ],
+    "Assessment": [
+      "Overstrained due to work, possible borderline burnout; physical examination completely normal."
+    ],
+    "Plan": [
+      "Blood tests: Hb, thyroid, liver and kidney function.",
+      "Results within 2 working days; call practice or view portal.",
+      "Book mental health practice nurse today at front desk; no need to await blood tests.",
+      "Advise relaxation/energy-giving moments and regular sleep/wake routine.",
+      "Consider occupational health physician for roster/contract adjustments.",
+      "Return if worsening symptoms or persistent worry."
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 3914,
+    "output_tokens": 2057,
+    "reasoning_tokens": 1726,
+    "cost_usd": 0.0036426
+  },
+  "finish_reason": "stop",
+  "latency_s": 14.82,
+  "request_hashes": [
+    "aa050334a648afaf22fb4448718c555a17eb0fd52b03a60605b96c505d1d912e"
+  ]
+}

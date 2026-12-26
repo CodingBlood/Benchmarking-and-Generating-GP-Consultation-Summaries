@@ -1,0 +1,55 @@
+{
+  "case": "Sore Throat",
+  "language": "nl",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "Google",
+  "variant": "v1",
+  "prompt_version": "v1@d2fa92f4",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": "medium",
+    "seed": 0
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Drie dagen keelpijn; vanochtend ook een beetje koorts.",
+      "Vorige week al niet helemaal fit, begon met wat hoesten; hoesten is nu weg.",
+      "Pijn bij slikken; drinken lukt wel maar doet veel pijn.",
+      "Geen benauwdheid en geen snotterige neus.",
+      "Gebruikt al paracetamol en heeft ook ibuprofen genomen; vanochtend 2 paracetamol ingenomen.",
+      "Eerder keelontsteking gehad, jaren geleden; als kind antibiotica hiervoor gehad.",
+      "Vriendin had een abces; patiënt vraagt zich af of zij ook een abces heeft en of antibiotica nodig is."
+    ],
+    "Objective": [
+      "Linkeroor: luchthoudend trommelvlies, geen tekenen van ontsteking.",
+      "Rechteroor: ietsjes roodheid in de gehoorgang, verder rustig, geen tekenen van ontsteking.",
+      "Hals: enkele kleine submandibulaire lymfeklieren, niet pathologisch.",
+      "Temperatuur 38,3°C.",
+      "Keel: uvula mediaan, iets rode farynxboog, vergrote tonsillen, niet kissing, beslag beiderzijds; geen verdenking op abces.",
+      "Longen: vesiculair ademgeruis, geen bijgeluiden.",
+      "Saturatie 98%."
+    ],
+    "Assessment": [],
+    "Plan": [
+      "Geen antibiotica; uitgelegd dat dit bij een keelontsteking het ziektebeloop nauwelijks verkort.",
+      "Paracetamol 4 maal daags 1000 mg blijven gebruiken.",
+      "Bij onvoldoende pijnstilling ibuprofen 3 keer per dag 400 mg erbij.",
+      "Goed blijven drinken; koude drankjes of waterijsjes kunnen tegen de pijn helpen.",
+      "Uitzieken.",
+      "Opnieuw contact opnemen bij veel zieker worden, benauwdheid of als goed slikken niet meer lukt."
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 2374,
+    "output_tokens": 1015,
+    "reasoning_tokens": 531,
+    "cost_usd": 0.0019302
+  },
+  "finish_reason": "stop",
+  "latency_s": 25.92,
+  "request_hashes": [
+    "81f5e4d390b9bbda0e167683d25fb4d7f942890b9d449e2fb787339adad932f8"
+  ]
+}

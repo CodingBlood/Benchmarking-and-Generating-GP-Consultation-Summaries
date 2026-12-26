@@ -1,0 +1,58 @@
+{
+  "case": "Sore Throat",
+  "language": "en",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "Google",
+  "variant": "v2",
+  "prompt_version": "v2@df185ef9",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": "medium",
+    "seed": 0
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Sore throat for 3 days, unbearable, with pain on swallowing.",
+      "Fever this morning; took two paracetamol this morning.",
+      "Cough last week, now resolved; felt unwell last week.",
+      "Already using paracetamol and ibuprofen.",
+      "No shortness of breath; able to swallow/drink but with severe pain.",
+      "No snotty nose.",
+      "Friend had similar illness with an abscess; patient worries about abscess and requests antibiotics.",
+      "Previous throat infection years ago; antibiotics once as a child."
+    ],
+    "Objective": [
+      "Temperature 38.3°C.",
+      "Left ear: air-containing tympanic membrane, no signs of inflammation.",
+      "Right ear: slight redness in ear canal, otherwise unremarkable, no signs of inflammation.",
+      "Neck: few small submandibular lymph nodes, not pathological.",
+      "Throat: uvula midline, somewhat red pharyngeal arch, somewhat enlarged tonsils not kissing, bilateral exudate; no suspicion of abscess.",
+      "Lungs: vesicular breath sounds, no added sounds.",
+      "Saturation 98%."
+    ],
+    "Assessment": [
+      "Throat infection, most likely viral.",
+      "No signs of abscess; antibiotics not indicated."
+    ],
+    "Plan": [
+      "Continue paracetamol 1000 mg four times daily.",
+      "If insufficient, add ibuprofen 400 mg three times daily.",
+      "Keep drinking plenty; cold drinks or ice lollies may help pain.",
+      "Let illness run its course; antibiotics would only possibly shorten symptoms by half a day and not change course.",
+      "Contact GP again if much sicker, short of breath, or unable to swallow properly."
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 2795,
+    "output_tokens": 1386,
+    "reasoning_tokens": 1019,
+    "cost_usd": 0.0025017
+  },
+  "finish_reason": "stop",
+  "latency_s": 9.48,
+  "request_hashes": [
+    "7c7f8dcd3699331e4385158b489bfd8e406cc61367e9a5cc9e0a6f885c3db7fb"
+  ]
+}

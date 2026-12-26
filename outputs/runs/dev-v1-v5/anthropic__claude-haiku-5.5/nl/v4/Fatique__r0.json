@@ -1,0 +1,58 @@
+{
+  "case": "Fatique",
+  "language": "nl",
+  "model": "anthropic/claude-haiku-5.5",
+  "provider": "Anthropic",
+  "variant": "v4",
+  "prompt_version": "v4@0b53cb7f",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": "medium"
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Al ongeveer twee maanden voortdurende vermoeidheid, dag en nacht, met veel slapen; wordt moe wakker; onduidelijk of geleidelijk ontstaan, geen duidelijke aanleiding, geen recente ziekte.",
+      "Slaap mogelijk oppervlakkig; wakker geschrikt ongeveer één keer per week, al het hele leven; snurkt niet, vrouw ziet soms vreemd gedrag bij wakker schrikken.",
+      "Werk: heeft een aantal keer overwogen zich ziek te melden, niet gedaan; eind van de dag erg moe; weekend vooral uitrusten.",
+      "Sport: klimmen 2-3x per week lukt, geen krachtsverlies; fietst niet elektrisch, geen verzuring of benauwdheid.",
+      "Meer spierpijn en meer rugpijn dan normaal; ochtendstijfheid genoemd in online informatie, reactie onduidelijk.",
+      "Geen gewrichtsklachten; vader heeft altijd rugklachten; geen familieanamnese van gewrichtsziekten bekend.",
+      "Ontkent pijn op de borst, hartkloppingen, benauwdheid en luchtwegklachten; hooikoorts wordt behandeld met pilletjes en oogdruppels, werkt goed, allergieën onder controle.",
+      "Eetlust goed; gewicht stabiel 72 kg; ontlasting dagelijks 3-4x per dag, soepel; plassen normaal.",
+      "Hulpvraag: vraagt zich af of het reuma is en wil bloedonderzoek."
+    ],
+    "Objective": [
+      "Bloeddruk 110/60 mmHg.",
+      "Hartslag 40/min, door arts genoemd; arts noemt dit typisch bij sportieve mensen en een goed teken.",
+      "Longen klinken helemaal netjes.",
+      "Rug: geen drukpijn op wervels; pijn onderin, naast het midden, bij drukken op de wervels; geen pijn bij bekkencompressie; geen links-rechts verschil.",
+      "Nek: goed heen en weer te bewegen, geen extra pijn; schouders vrij.",
+      "Buik: levendige peristaltiek, wisselende geluiden bij kloppen, een beetje ongemakkelijk bij palpatie maar pijnloos, geen scherpe pijn.",
+      "Geen grove afwijkingen bij onderzoek."
+    ],
+    "Assessment": [
+      "Vermoeidheid, oorzaak nog onbekend; ernstige oorzaken nog niet uit te sluiten.",
+      "Reuma niet meteen het eerste waar arts aan denkt; reuma totaal onwaarschijnlijk alleen als ontstekingswaarden perfect zijn; bloedarmoede en schildklierafwijking nog uitsluiten."
+    ],
+    "Plan": [
+      "Bloedonderzoek: bloedarmoede, schildklierfunctie, ontstekingswaarden.",
+      "Uitslag de dag na het prikken; patiënt belt arts de dag erna voor telefonische afspraak om uitslagen en verdere stappen te bespreken.",
+      "Formulier komt in inbox; patiënt maakt zelf geen afspraak bij Atal Medial."
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 21791,
+    "output_tokens": 7812,
+    "reasoning_tokens": 4690,
+    "cost_usd": 0.0060851
+  },
+  "finish_reason": "stop",
+  "latency_s": 36.71,
+  "request_hashes": [
+    "c5b5ce6750e38496e62fb0d6ed1303c2b4bdd3437dd45147e1eff3bb4132a5b4",
+    "9c52020554aa67dd867ce2a8a3b5f03c0c7f5d1e414ab66907198fec72cfbb09",
+    "33786a30656a52e4f7aae230ce51605de281cfb27978d3fdfcbfe46b23c072a8"
+  ]
+}

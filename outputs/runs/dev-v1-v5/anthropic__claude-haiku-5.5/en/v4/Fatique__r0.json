@@ -1,0 +1,62 @@
+{
+  "case": "Fatique",
+  "language": "en",
+  "model": "anthropic/claude-haiku-5.5",
+  "provider": "Anthropic",
+  "variant": "v4",
+  "prompt_version": "v4@0b53cb7f",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": "medium"
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Extreme fatigue for about 2 months; tired all day, sleeps a lot, wakes up tired.",
+      "No clear trigger or recent illness; onset unclear whether sudden or gradual.",
+      "Generally sleeps well, occasionally more shallow sleep.",
+      "Has thought of calling in sick a number of times but has not; very tired at end of day and 'doesn't do anything anymore'; work 'going by the skin of your teeth, not wholeheartedly'; rests at weekends.",
+      "Still climbs 2-3 times a week; not lacking muscle strength, no sudden loss of climbing ability; occasionally feels less strength when very tired.",
+      "Cycles everywhere (not electric); no breathlessness or muscle burn.",
+      "More muscle pain and back pain than normal; morning stiffness, described as 'very quite' marked.",
+      "No known family history of rheumatism; father has back trouble; no joint pain noticed.",
+      "Denies snoring; wakes with a start about once a week, lifelong; wife reports he sometimes does something odd when waking.",
+      "No respiratory symptoms; hay fever controlled with medication.",
+      "No palpitations or chest pain; appetite good; weight stable at 72 kg; urination fine.",
+      "Stools daily, several times a day (sometimes four), smooth; as used to.",
+      "Patient wonders about rheumatism or a bodily cause; wants blood test."
+    ],
+    "Objective": [
+      "Blood pressure 110/60 mmHg.",
+      "Heart rate 40/min; clinician sees this in sporty people and considers it a good sign.",
+      "Lungs sound completely fine.",
+      "Back: a bit tender low down next to midline; no pain on pelvic compression; no left-right difference; long back muscle massage painless; neck movement painless; shoulders free.",
+      "Abdomen: lively peristalsis, varying percussion sounds, soft; a bit uncomfortable but no pain on palpation.",
+      "No gross abnormalities on examination."
+    ],
+    "Assessment": [
+      "Fatigue of 2 months with unclear cause; clinician finds sudden tiredness strange and cannot yet rule out something serious.",
+      "Rheumatism considered totally unlikely if inflammatory markers are completely normal; joint involvement not first thought.",
+      "Anaemia to be excluded; thyroid to be checked as thyroid problems can cause these symptoms (no diagnosis made)."
+    ],
+    "Plan": [
+      "Blood test: anaemia check, thyroid function, inflammatory markers.",
+      "Results available the day after the blood test; patient to call the GP the day after to schedule a phone appointment.",
+      "Practice will send a form via inbox; patient not to book an appointment independently."
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 16512,
+    "output_tokens": 6397,
+    "reasoning_tokens": 4009,
+    "cost_usd": 0.0048497
+  },
+  "finish_reason": "stop",
+  "latency_s": 28.23,
+  "request_hashes": [
+    "41163b942ba1807de825144f1fb79702c9f6a3d1ab5b9653757f38d64af3d6f7",
+    "5f29ed8dbbb3f4dc14ecdb4a9f5d190a1bc927ff06a4f190f6b5199e27c30bf3",
+    "fe8d73bad5c405919524f657d607e562f3df33b07bd4a81a80dc1f048636b0a7"
+  ]
+}

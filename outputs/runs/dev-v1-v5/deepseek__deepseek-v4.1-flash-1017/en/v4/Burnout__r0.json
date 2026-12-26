@@ -1,0 +1,57 @@
+{
+  "case": "Burnout",
+  "language": "en",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "Google",
+  "variant": "v4",
+  "prompt_version": "v4@0b53cb7f",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": "medium",
+    "seed": 0
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Stress: muscle stiffness, fast breathing, palpitations for months, almost daily last 2 weeks.",
+      "Palpitations at rest (bath/bed), non-exertional, regular, noticeable in neck, ~30 min, resolve spontaneously.",
+      "Fast breathing at rest/work/toilet; sometimes breathless.",
+      "Handover request to cover ill colleague/extra shift triggers heart-rate speeding/restlessness.",
+      "No chest pain, irregular heartbeat, dizziness or light-headedness.",
+      "Sleep-onset difficulty from next-day worries; sleeps ~6 h; longer non-working days but still tired.",
+      "Full-time 38-h contract, long days, understaffing, extra shifts; difficulty saying no with guilt.",
+      "Lives with doctor housemates; supportive friends/colleagues, talks openly; less coffee, laughing/relaxing help palpitations.",
+      "No abdominal symptoms.",
+      "Requests somatic cause (e.g. anaemia) ruled out; practice nurse discussion."
+    ],
+    "Objective": [
+      "BP 120/60 mmHg; HR ~65/min; O2 98%; RR 14/min; heart normal sounds, no murmurs; lungs good breath sounds all fields, no added sounds.",
+      "Abdominal exam deferred; physical exam normal."
+    ],
+    "Assessment": [
+      "Likely work overload/borderline burnout; rule out somatic causes."
+    ],
+    "Plan": [
+      "Bloods: Hb, thyroid, liver, kidney function.",
+      "Results in 2 working days; call/portal.",
+      "Book mental health practice nurse today.",
+      "Advice: relaxation/energy activities weekly; maintain regularity, work wake/bed times.",
+      "Consider occupational health for roster/contract adjustments.",
+      "Return if questions, worsening or persistent worry."
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 13088,
+    "output_tokens": 11472,
+    "reasoning_tokens": 10536,
+    "cost_usd": 0.0176928
+  },
+  "finish_reason": "stop",
+  "latency_s": 81.16,
+  "request_hashes": [
+    "dfe828695aa790bc8f3d18092874a712eba474b1b78056aa6000efba7a012be4",
+    "b6f970d5aeb374a5a6487fc969d7809493927fb976c920dbbba51d8d12d55240",
+    "621a939cb53374b5896e7555c924430492a0bc417318614e91e519d4ec33469c"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "case": "Burnout",
+  "language": "nl",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "Google",
+  "variant": "v5",
+  "prompt_version": "v5@e5b57dd8",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": "medium",
+    "seed": 0
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Klachten sinds enkele maanden, laatste 2 weken bijna dagelijks.",
+      "Spanning in lichaam en stijve spieren.",
+      "Hartkloppingen vooral in rust (bad, bed), niet bij inspanning; geen pijn op borst, niet onregelmatig, geen duizeligheid.",
+      "Snel ademen met benauwd gevoel, ook in rust en op werk.",
+      "Duurt soms een half uur, trekt spontaan weg.",
+      "Inslapen moeilijk door piekeren over werk/onzekerheid; slaapt ongeveer 6 uur.",
+      "Drukke fulltime baan (38 uur) als arts interne geneeskunde; moeite met nee zeggen, schuldgevoel naar collega's.",
+      "Geen buikklachten.",
+      "Hulpvraag: somatische oorzaak uitsluiten en gesprek met POH-GGZ."
+    ],
+    "Objective": [
+      "Bloeddruk 120/60 mmHg; pols 65/min; saturatie 98%; ademfrequentie 14/min.",
+      "Longen: goed ademgeruis over alle longvelden, geen bijgeluiden.",
+      "Hart: normale harttonen, geen souffles.",
+      "Buikonderzoek overgeslagen."
+    ],
+    "Assessment": [
+      "Mogelijk overspannen door werk, randje burn-out.",
+      "Somatische oorzaken (anemie, schildklier, lever/nier) nog uitsluiten via bloedonderzoek."
+    ],
+    "Plan": [
+      "Bloedonderzoek: Hb, schildklier-, lever- en nierfunctie.",
+      "Afspraak POH-GGZ maken, kan vandaag aan de balie.",
+      "Uitslag bloed binnen 2 werkdagen; praktijk bellen of online portaal bekijken.",
+      "Advies actieve ontspanning, regelmaat en overweeg arbo-arts.",
+      "Bij vragen, toename klachten of zorgen opnieuw contact opnemen."
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 34891,
+    "output_tokens": 5815,
+    "reasoning_tokens": 5335,
+    "cost_usd": 0.0174453
+  },
+  "finish_reason": "stop",
+  "latency_s": 62.839999999999996,
+  "request_hashes": [
+    "697bf677bfe081f4f115ee88af6036327f0145b0d1f2f0a640616f8f5c51e257",
+    "fd7142d7cdc4b01b4dbcc753cb081abb6c23bdf5842260db2b0ab9d29a33532a",
+    "40c560720eae3a0db85d1d4e73aff6410415019abdc93d85dc306440a462f80a",
+    "f1798e8c77883b6537144bdfec389490008f9bcd2fea2b19ea01ee9135b73e42"
+  ]
+}

@@ -1,0 +1,7 @@
+
+Examples:
+Below are other consultations: each transcript is followed by the section(s) a GP wrote for it. Use them to see which details from a conversation end up in the note, which are left out, and how short the phrases are.
+- They are about different patients. Never copy findings, values, diagnoses or advice from them.
+- All rules above still apply. In particular, include the clinician's diagnostic reasoning in the Assessment, even where an example gives only a diagnosis.
+
+{examples}

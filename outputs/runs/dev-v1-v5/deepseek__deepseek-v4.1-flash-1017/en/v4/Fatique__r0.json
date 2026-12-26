@@ -1,0 +1,57 @@
+{
+  "case": "Fatique",
+  "language": "en",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "Google",
+  "variant": "v4",
+  "prompt_version": "v4@0b53cb7f",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": "medium",
+    "seed": 0
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Tired all day ~2mo; sleeps lot, wakes tired; sleeps well/shallow sometimes; no trigger/illness; onset unclear.",
+      "No sick leave though considered; very tired end day, rests weekends; work by skin teeth, not wholehearted.",
+      "Exercise fine: climbs 2–3×/wk, no strength loss, cycles non-electric; no muscle burning/SOB.",
+      "More muscle/back pain; morning stiffness marked; googled, wondered rheumatism.",
+      "No hand/foot joint pain past months; father back trouble, not small joints.",
+      "No snoring; wakes with start ~weekly lifelong; hay fever controlled pills/eye drops; no respiratory symptoms/palpitations/chest pain.",
+      "Appetite fine; weight stable ~72kg; stools daily 3–4 smooth; urination fine; denied other symptoms.",
+      "Agreed blood test after clinician proposed."
+    ],
+    "Objective": [
+      "BP 110/60; HR 60/lower (60/50/40), normal sporty/good sign.",
+      "Lungs normal.",
+      "Back: vertebral pressure generally not painful; lower back next midline tender; no pelvic pain; no left-right difference.",
+      "Neck/shoulders free/no extra pain.",
+      "Abdomen soft, lively peristalsis, varying tympanic; discomfort, no pain palpation.",
+      "Exam no gross abnormalities."
+    ],
+    "Assessment": [
+      "Fatigue 2 months, no clear cause.",
+      "Rheumatism considered; no clear indications; unlikely if inflammatory markers normal.",
+      "Anaemia/thyroid to exclude."
+    ],
+    "Plan": [
+      "Bloods anaemia/thyroid/inflammatory; form inbox, Atal Medial, no self-appointment.",
+      "Results next day; call day after for phone appointment; discuss results/further policy by phone."
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 10140,
+    "output_tokens": 13726,
+    "reasoning_tokens": 12683,
+    "cost_usd": 0.0195132
+  },
+  "finish_reason": "stop",
+  "latency_s": 106.74000000000001,
+  "request_hashes": [
+    "ddbdd817b402ba599590adecfb4fac4d3885ed192828988ed18fa87db1d67083",
+    "ef536cd8ba06024d27b7123cba1235069b3766928c2b9a40d1b65e65c5c9e595",
+    "8045e2424acb0b5fc1e5542ffcbd382575ee2f6ebd0846ba725914d6f4a3777f"
+  ]
+}

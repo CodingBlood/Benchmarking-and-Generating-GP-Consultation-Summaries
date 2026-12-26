@@ -1,0 +1,57 @@
+{
+  "case": "Fatique",
+  "language": "en",
+  "model": "chat",
+  "provider": "tulip",
+  "variant": "v2",
+  "prompt_version": "v2@df185ef9",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": null,
+    "temperature": 1.0,
+    "seed": 0
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Extreme fatigue and excessive sleep for 2 months.",
+      "Waking up tired.",
+      "Work performance is declining, though not yet called in sick.",
+      "Reports morning stiffness and increased muscle pain, particularly in the back.",
+      "Continues climbing 2-3 times per week and cycling; no decline in physical fitness or muscle strength.",
+      "Patient expresses concern regarding possible rheumatism based on self-research.",
+      "Family history: Father has back trouble.",
+      "Negative findings: No snoring, no respiratory symptoms, no palpitations, no chest pain, no weight loss, and no joint pain in hands or feet.",
+      "Current medication: Hay fever pills and eye drops (well-controlled)."
+    ],
+    "Objective": [
+      "Blood pressure: 110/60 mmHg.",
+      "Heart rate: 40-60 bpm.",
+      "Lungs: sounds completely fine.",
+      "Back: tenderness on palpation at the bottom next to the middle; no pain on pelvis palpation; no left-right differences.",
+      "Neck: full range of motion, no extra pain.",
+      "Shoulders: free.",
+      "Abdomen: lively peristalsis, soft, no sharp pain on palpation."
+    ],
+    "Assessment": [
+      "Fatigue of unknown origin",
+      "Differential diagnosis includes anemia, thyroid dysfunction, or inflammatory processes (rheumatism)"
+    ],
+    "Plan": [
+      "Blood tests for anemia, thyroid values, and inflammatory markers.",
+      "Patient to call the GP the day after the blood test to schedule a follow-up phone appointment for results."
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 3829,
+    "output_tokens": 365,
+    "reasoning_tokens": 0,
+    "cost_usd": 0
+  },
+  "finish_reason": "stop",
+  "latency_s": 13.23,
+  "request_hashes": [
+    "8fcfbbfada19555edc1dfe6b964737beb7fac102f31a87790b16983f5ffa4a14"
+  ]
+}

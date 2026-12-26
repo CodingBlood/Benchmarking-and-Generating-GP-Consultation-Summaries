@@ -1,0 +1,57 @@
+{
+  "case": "Sore Throat",
+  "language": "en",
+  "model": "chat",
+  "provider": "tulip",
+  "variant": "v2",
+  "prompt_version": "v2@df185ef9",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": null,
+    "temperature": 1.0,
+    "seed": 0
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Sore throat for 3 days, described as unbearable, with painful swallowing.",
+      "Fever reported this morning.",
+      "Coughing last week, now resolved.",
+      "Currently taking paracetamol and ibuprofen.",
+      "No shortness of breath, no nasal congestion.",
+      "Able to drink fluids.",
+      "History of throat infection as a child treated with antibiotics.",
+      "Patient's concern: Possible abscess and request for antibiotics."
+    ],
+    "Objective": [
+      "Temperature: 38.3 °C.",
+      "Saturation: 98%.",
+      "Left ear: Air-containing tympanic membrane, no inflammation.",
+      "Right ear: Mild redness in ear canal, otherwise unremarkable.",
+      "Neck: Small submandibular lymph nodes, not pathological.",
+      "Throat: Midline uvula, red pharyngeal arch, enlarged tonsils (not kissing), bilateral exudate.",
+      "Lungs: Vesicular breath sounds, no added sounds."
+    ],
+    "Assessment": [
+      "Throat infection, most likely viral."
+    ],
+    "Plan": [
+      "Continue paracetamol: 1000 mg 4 times daily.",
+      "Add ibuprofen if needed: 400 mg 3 times daily.",
+      "Advice: Increase fluid intake, use cold drinks or ice lollies for pain relief.",
+      "Return to GP if symptoms worsen, shortness of breath develops, or inability to swallow."
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 2970,
+    "output_tokens": 331,
+    "reasoning_tokens": 0,
+    "cost_usd": 0
+  },
+  "finish_reason": "stop",
+  "latency_s": 12.21,
+  "request_hashes": [
+    "9bcac21935a4c1f1f056b554cdae45799df92a23a1ddab8f5bf49f6a2ff8ddc1"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "case": "Burnout",
+  "language": "en",
+  "model": "chat",
+  "provider": "tulip",
+  "variant": "v1",
+  "prompt_version": "v1@d2fa92f4",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": null,
+    "temperature": 1.0,
+    "seed": 0
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Newly qualified internal medicine doctor reporting stress symptoms for several months, worsening in the last two weeks.",
+      "Complaints of muscle tension, palpitations, and fast breathing, occurring almost daily.",
+      "Symptoms often occur spontaneously during moments of rest (e.g., in the bath) or unconsciously at work.",
+      "Reports difficulty falling asleep due to ruminating about work and uncertainty regarding the next day.",
+      "Average sleep duration is 6 hours.",
+      "Patient reports feeling overstrained due to hospital understaffing and difficulty saying no to extra shifts.",
+      "Denies chest pain, irregular heartbeat, dizziness, light-headedness, or abdominal symptoms.",
+      "Palpitations are not triggered by exertion.",
+      "Patient requests to rule out somatic causes such as anaemia."
+    ],
+    "Objective": [
+      "Blood pressure: 120/60 mmHg",
+      "Heart rate: 65 bpm",
+      "Oxygen saturation: 98%",
+      "Respiratory rate: 14 breaths/min",
+      "Lungs: Normal breath sounds, no added sounds",
+      "Heart: Normal heart sounds, no murmurs"
+    ],
+    "Assessment": [
+      "Overstrained due to work, borderline burnout."
+    ],
+    "Plan": [
+      "Blood tests: Hb, thyroid levels, liver function, and kidney function to rule out somatic causes.",
+      "Blood results available within two working days via phone or online portal.",
+      "Appointment with mental health practice nurse to be scheduled today.",
+      "Advice to actively build moments of relaxation and maintain regularity in daily routine.",
+      "Recommended consultation with hospital occupational health physician regarding workload and rosters.",
+      "Return to GP if symptoms worsen or further concerns arise."
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 4106,
+    "output_tokens": 397,
+    "reasoning_tokens": 0,
+    "cost_usd": 0
+  },
+  "finish_reason": "stop",
+  "latency_s": 16.04,
+  "request_hashes": [
+    "3863a6e3336d25a9bf9c559d2dcc952e262e45aa5c560080e0d6d3fc3019103e"
+  ]
+}

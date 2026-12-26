@@ -1,0 +1,60 @@
+{
+  "case": "Burnout",
+  "language": "nl",
+  "model": "chat",
+  "provider": "tulip",
+  "variant": "v1",
+  "prompt_version": "v1@d2fa92f4",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": null,
+    "temperature": 1.0,
+    "seed": 0
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Patiënt is een recent afgestudeerde arts in interne geneeskunde.",
+      "Klachten: spanning in het lichaam, stijve spieren, hartkloppingen en perioden van snel ademen/benauwdheid.",
+      "Verloop: Klachten al enkele maanden aanwezig, sinds twee weken bijna dagelijks.",
+      "Triggers: Hoge werkdruk, onderbezetting, onzekerheid over werkprestaties en moeite met 'nee' zeggen.",
+      "Hartkloppingen treden vaak spontaan op tijdens rustmomenten (bijv. in bad), geen pijn op de borst, geen onregelmatig ritme.",
+      "Slaapklachten: Moeite met inslapen door piekeren over de volgende werkdag, gemiddeld 6 uur slaap per nacht.",
+      "Ontkenning van duizeligheid of licht gevoel in het hoofd.",
+      "Patiënt heeft een goed sociaal steunsysteem van medisch collega's en vrienden.",
+      "Verzoek patiënt: Uitsluiten van somatische oorzaken (bijv. anemie) en advies over professionele hulp."
+    ],
+    "Objective": [
+      "Bloeddruk: 120/60 mmHg.",
+      "Hartslag: 65 slagen per minuut.",
+      "Zuurstofsaturatie: 98%.",
+      "Ademfrequentie: 14 per minuut.",
+      "Longen: Goed ademgeruis over alle longvelden, geen bijgeluiden.",
+      "Hart: Normale harttonen, geen souffles."
+    ],
+    "Assessment": [
+      "Mogelijke overspanning/randje burn-out door werkdruk.",
+      "Somatische oorzaken (zoals anemie of schildklierproblematiek) nog uit te sluiten."
+    ],
+    "Plan": [
+      "Bloedonderzoek: Hb, schildklierwaarden, leverfunctie en nierfunctie.",
+      "Uitslagen binnen twee werkdagen via portaal of telefoon.",
+      "Verwijzing naar praktijkondersteuner GGZ (POH-GGZ) voor gesprekken, afspraak vandaag regelen.",
+      "Advies: Actief ontspanningsmomenten inbouwen, regelmaat in dagritme behouden.",
+      "Advies: Contact opnemen met arbodienst voor tips en roosterbespreking.",
+      "Return: Bij toename klachten of aanhoudende zorgen."
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 4508,
+    "output_tokens": 580,
+    "reasoning_tokens": 0,
+    "cost_usd": 0
+  },
+  "finish_reason": "stop",
+  "latency_s": 26.01,
+  "request_hashes": [
+    "8c66f4f5ac65f536b5f96e53f8f788ed72ea5f0504471f37fbea28e113020afb"
+  ]
+}

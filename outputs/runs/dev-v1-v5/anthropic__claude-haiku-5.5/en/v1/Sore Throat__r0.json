@@ -1,0 +1,60 @@
+{
+  "case": "Sore Throat",
+  "language": "en",
+  "model": "anthropic/claude-haiku-5.5",
+  "provider": "Anthropic",
+  "variant": "v1",
+  "prompt_version": "v1@d2fa92f4",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": "medium"
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Sore throat for 3 days, painful swallowing, unbearable; fever this morning",
+      "Took 2 paracetamol this morning; taking paracetamol and ibuprofen",
+      "Cough last week, now resolved",
+      "No shortness of breath; no coryza",
+      "Able to swallow and drink",
+      "No sick contacts; friend had abscess; patient concerned about abscess and requests antibiotics",
+      "Previous throat infection years ago; antibiotics once as a child"
+    ],
+    "Objective": [
+      "Temperature 38.3 degrees Celsius at 15:00, paracetamol effect expected worn off",
+      "Left ear: air-containing tympanic membrane, no inflammation",
+      "Right ear canal: mild redness, otherwise unremarkable",
+      "Small submandibular lymph nodes, not pathological",
+      "Uvula midline; pharyngeal arch red",
+      "Tonsils enlarged, not kissing; bilateral exudate",
+      "No suspicion of abscess",
+      "Lungs: vesicular breath sounds, no added sounds",
+      "SpO2 98%"
+    ],
+    "Assessment": [
+      "Throat infection, most likely viral",
+      "No abscess; no signs of concern at present"
+    ],
+    "Plan": [
+      "No antibiotics; antibiotics would shorten symptoms by about half a day only",
+      "Paracetamol 1000 four times a day",
+      "Ibuprofen three times a day, possibly 400 if paracetamol insufficient",
+      "Drink plenty of fluids",
+      "Cold drinks or ice lollies for pain",
+      "Let illness run its course",
+      "Contact GP if more unwell, short of breath, or unable to swallow properly"
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 3521,
+    "output_tokens": 1177,
+    "reasoning_tokens": 663,
+    "cost_usd": 0.0009406
+  },
+  "finish_reason": "stop",
+  "latency_s": 6.02,
+  "request_hashes": [
+    "b87ce4bde2eb9538ba02f6ae117f6aaf95d90eddb5b137a0554588bb43506ccf"
+  ]
+}

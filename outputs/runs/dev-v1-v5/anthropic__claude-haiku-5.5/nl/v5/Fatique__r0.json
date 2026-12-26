@@ -1,0 +1,64 @@
+{
+  "case": "Fatique",
+  "language": "nl",
+  "model": "anthropic/claude-haiku-5.5",
+  "provider": "Anthropic",
+  "variant": "v5",
+  "prompt_version": "v5@e5b57dd8",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": "medium"
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Sinds ca. 2 maanden moe, slaapt veel maar wordt moe wakker.",
+      "Onduidelijk of plotseling of geleidelijk ontstaan, geen duidelijke aanleiding, geen recente ziekte.",
+      "Mogelijk wat oppervlakkiger slapen.",
+      "Werk met moeite gedaan, overweegt ziekmelding maar niet gedaan; na werk en in weekend vooral uitrusten.",
+      "Klimt 2-3x per week, geen verminderde spierkracht, geen verzuring of kortademigheid bij fietsen.",
+      "Meer spierpijn en rugpijn dan normaal.",
+      "Ochtendstijfheid.",
+      "Vader heeft altijd rugklachten; geen reuma in de familie.",
+      "Geen gewrichtsklachten de afgelopen maanden.",
+      "Geen snurken, wakker schrikken ca. 1x per week, al lifelong.",
+      "Geen luchtwegklachten; hooikoortsmedicatie werkt goed.",
+      "Geen hartkloppingen, geen pijn op de borst.",
+      "Goede eetlust, gewicht stabiel ca. 72 kg.",
+      "Ontlasting dagelijks 3-4x per dag, soepel; plassen goed.",
+      "Geen andere klachten.",
+      "Hulpvraag: vermoeidheid, vraag naar reuma en bloedonderzoek."
+    ],
+    "Objective": [
+      "Bloeddruk 110/60 mmHg.",
+      "Hartslag ca. 40/min, sportief.",
+      "Longen klinken netjes.",
+      "Rug: drukpijn onderin naast de wervelkolom; geen pijn bij bekkendruk, geen links-rechts verschil, nek vrij, schouders vrij.",
+      "Buik: levendige peristaltiek, wisselende klopgeluiden, geen pijn bij palpatie.",
+      "Geen grove afwijkingen bij lichamelijk onderzoek."
+    ],
+    "Assessment": [
+      "Vermoeidheid, oorzaak onbekend; somatische oorzaak en reuma nog niet uitgesloten; bloedonderzoek (hemoglobine, schildklier, ontstekingsfactoren)."
+    ],
+    "Plan": [
+      "Bloedonderzoek: hb, schildklierwaarden, ontstekingsfactoren.",
+      "Bloedprikken, uitslag na 1 dag; GP belt patiënt de dag erna voor telefonische afspraak.",
+      "Formulier voor bloedonderzoek via inbox; patiënt maakt zelf geen afspraak."
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 57623,
+    "output_tokens": 4539,
+    "reasoning_tokens": 3381,
+    "cost_usd": 0.0080318
+  },
+  "finish_reason": "stop",
+  "latency_s": 22.009999999999998,
+  "request_hashes": [
+    "d2da644c334756616e89789c888586cb177444ac96310471d68035f0fb304d98",
+    "e8f92ea7d9fe651dd0bd3b67cfb5d64c1b48bad9b4ac921187d3a7e7ae8792da",
+    "fd2225fbe995b20167fe41d2a6e4e054d41dcabcc289af2ad5d015d448887b7f",
+    "fef3f4fd0faf2e191016b7564b269a583fb048024197711f4aa19ad76cc2a66b"
+  ]
+}

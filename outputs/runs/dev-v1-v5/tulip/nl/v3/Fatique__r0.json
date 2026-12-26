@@ -1,0 +1,71 @@
+{
+  "case": "Fatique",
+  "language": "nl",
+  "model": "chat",
+  "provider": "tulip",
+  "variant": "v3",
+  "prompt_version": "v3@01dbcde5",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": null,
+    "temperature": 1.0,
+    "seed": 0
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Klachten: extreme vermoeidheid sinds ongeveer twee maanden.",
+      "Patiënt geeft aan de hele dag moe te zijn, veel te slapen en moe wakker te worden.",
+      "Slaapkwaliteit: mogelijk oppervlakkig slapen.",
+      "Course: Geen duidelijke aanleiding of acuut begin bekend.",
+      "Impact: Werk gaat met moeite, maar niet ziekgemeld.",
+      "Weekenden worden volledig gebruikt om uit te rusten.",
+      "Fysieke activiteit: Blijft klimmen (2-3 keer per week) en fietsen; merkt geen afname in spierkracht of conditie.",
+      "Bijkomende klachten: Meer spierpijn dan normaal, met name in de rug.",
+      "Patiënt rapporteert ochtendstijfheid.",
+      "Familiegeschiedenis: Vader heeft last van de rug; geen familiegeschiedenis van gewrichtsklachten.",
+      "Negatieven: Geen pijn in kleine gewrichten (handen/voeten), geen snurken, geen luchtwegklachten, geen allergieën (hooikoorts is onder controle met medicatie), geen hartkloppingen, geen pijn op de borst.",
+      "Slaap: Soms één keer per week wakker schrikken (levenslang aanwezig).",
+      "Voeding/Gewicht: Eetlust goed, gewicht stabiel op 72 kg.",
+      "Ontlasting: Dagelijks, meerdere keren per dag, soepel.",
+      "Mictie: Normaal.",
+      "Zorg: Patiënt vraagt naar mogelijkheid van reuma."
+    ],
+    "Objective": [
+      "Bloeddruk: 110/60 mmHg.",
+      "Hartslag: 40-60 bpm.",
+      "Longen: Klinken netjes.",
+      "Rug: Pijn bij druk onderin, naast het midden; geen pijn bij druk op bekken.",
+      "Lange rugspieren: Massage voelt prettig; geen links-rechts verschil zichtbaar.",
+      "Nek: Volledig beweeglijk, geen extra pijn.",
+      "Schouders: Vrij.",
+      "Buik: Levendige peristaltiek, klopgeluid normaal, palpatie soepel en geen scherpe pijn."
+    ],
+    "Assessment": [
+      "Extreme vermoeidheid sinds twee maanden van onbekende oorzaak.",
+      "Geen fysieke aanwijzingen voor hart- of longproblematiek, gezien behouden conditie bij sporten.",
+      "Reuma wordt op basis van huidige bevindingen (geen gewrichtsklachten) als onwaarschijnlijk beschouwd, maar wordt uitgesloten via ontstekingswaarden in het bloed.",
+      "Differentiaaldiagnose om via bloedonderzoek te onderzoeken: bloedarmoede, schildklierfunctiestoornis, of ontstekingsprocessen."
+    ],
+    "Plan": [
+      "Bloedonderzoek aanvragen voor controle van bloedarmoede, schildklierfunctie en ontstekingswaarden.",
+      "Formulier voor bloedafname via inbox versturen.",
+      "Patiënt zelf afspraak maken bij Atal Medial.",
+      "Patiënt wordt verzocht de dag na de prik contact op te nemen voor het inplannen van een telefonische afspraak voor de uitslagen."
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 10679,
+    "output_tokens": 780,
+    "reasoning_tokens": 0,
+    "cost_usd": 0
+  },
+  "finish_reason": "stop",
+  "latency_s": 39.849999999999994,
+  "request_hashes": [
+    "d3530cf73f243ddb92a386b8980cd4033b941a5337aca108dcf8236e0e4ff8ba",
+    "59edc9514405bcf0c5da48f4b7a449613f5422f65353841c9eab7ad64ccf1736",
+    "4b5e8ea4da3bc3d7c6a0ba3e507e7f192b5ded5713f8e8f3b7cbd87ececfc83d"
+  ]
+}

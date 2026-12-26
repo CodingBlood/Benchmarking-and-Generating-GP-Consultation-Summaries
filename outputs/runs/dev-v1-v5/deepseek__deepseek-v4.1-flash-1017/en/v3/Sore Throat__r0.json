@@ -1,0 +1,70 @@
+{
+  "case": "Sore Throat",
+  "language": "en",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "Google",
+  "variant": "v3",
+  "prompt_version": "v3@01dbcde5",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": "medium",
+    "seed": 0
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Sore throat for 3 days.",
+      "Fever this morning.",
+      "Illness started with coughing last week; was not completely fit last week.",
+      "Cough has now resolved.",
+      "Sore throat is unbearable; pain on swallowing.",
+      "Able to swallow and drink, but with severe pain.",
+      "No shortness of breath.",
+      "No nasal congestion.",
+      "No known ill contacts; friend had similar illness with abscess.",
+      "Concern about possible abscess and request for antibiotics.",
+      "Currently taking paracetamol and has taken ibuprofen.",
+      "Took two paracetamol this morning.",
+      "History of throat infection years ago; received antibiotics once as a child."
+    ],
+    "Objective": [
+      "Temperature 38.3 °C.",
+      "Left tympanic membrane air-containing; no signs of inflammation.",
+      "Right ear canal slightly red; otherwise unremarkable; no signs of inflammation.",
+      "Small submandibular lymph nodes palpable; not pathological.",
+      "Uvula midline.",
+      "Pharyngeal arch somewhat red.",
+      "Tonsils somewhat enlarged; not kissing.",
+      "Bilateral tonsillar exudate.",
+      "No suspicion of abscess on throat examination.",
+      "Lung auscultation: vesicular breath sounds; no added sounds.",
+      "Oxygen saturation 98%."
+    ],
+    "Assessment": [
+      "Throat infection, most likely viral.",
+      "No suspicion of abscess on examination."
+    ],
+    "Plan": [
+      "Continue paracetamol at 1000 mg four times daily.",
+      "If pain is insufficiently controlled, add ibuprofen 400 mg three times daily.",
+      "Drink plenty of fluids.",
+      "Cold drinks or ice lollies may help with pain.",
+      "Allow the illness to run its course; antibiotics are not indicated.",
+      "Contact the GP again if significantly more unwell, short of breath, or unable to swallow properly."
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 6467,
+    "output_tokens": 1682,
+    "reasoning_tokens": 1276,
+    "cost_usd": 0.0039585
+  },
+  "finish_reason": "stop",
+  "latency_s": 15.83,
+  "request_hashes": [
+    "57a0e7bfb5778692993fc6abb4cdb8175f1155060f79ef623423474eb5ed5fd2",
+    "68e5e2924dfb7509f15db9aa9dae82d814136b91a8fcb424f2c1d0d1d706de6d",
+    "4e165db32bb57c36cb9c9742c104ca6baeefee4d48d8fdcb0d885acec8122e62"
+  ]
+}
