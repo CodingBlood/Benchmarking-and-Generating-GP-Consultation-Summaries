@@ -1,0 +1,61 @@
+{
+  "case": "Fatique",
+  "language": "nl",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "Google",
+  "variant": "v2",
+  "prompt_version": "v2@df185ef9",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": "medium",
+    "seed": 0
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Misschien al 2 maanden erg moe; hele dag moe, slaapt veel en wordt moe wakker.",
+      "Geen duidelijke aanleiding of ziek geweest; slaap mogelijk oppervlakkig; ontstaan niet duidelijk acuut of geleidelijk.",
+      "Niet ziekgemeld; werk gaat met hangen en wurgen, 's avonds en in weekend alleen uitrusten/bijslapen.",
+      "Klimt 2-3x/week zonder krachtverlies of minder routes; fietsen (niet elektrisch) lukt zonder verzuring of buiten adem.",
+      "Meer spierpijn en rugpijn dan normaal.",
+      "Hulpvraag: lichamelijke oorzaak?",
+      "Denkt na googelen/chat mogelijk aan reuma wegens ochtendstijfheid.",
+      "Vader rugklachten, niet specifiek kleine gewrichten hand/voet; zelf geen gewrichtspijn afgelopen maanden.",
+      "Snurkt niet; schrikt circa 1x/week wakker met iets geks, al levenslang.",
+      "Hooikoorts onder controle met pillen en oogdruppels.",
+      "Geen hartkloppingen of pijn op de borst; eetlust goed, gewicht stabiel 72 kg.",
+      "Ontlasting dagelijks meerdere keren, soms 4x/dag, soepel; plassen goed."
+    ],
+    "Objective": [
+      "Bloeddruk: 110/60 mmHg.",
+      "Hartslag: 60 of lager (60, 50, 40 genoemd).",
+      "Longen: netjes, geen bijgeluiden.",
+      "Rug: drukpijn onderin naast midden; geen pijn bij bekkencompressie, geen links-rechts verschil, nekmobiliteit goed zonder extra pijn, schouders vrij.",
+      "Buik: levendige peristaltiek en wisselende darmgeluiden; palpatie soepel, beetje ongemakkelijk maar geen pijn, ook geen scherpe pijn.",
+      "Geen grove afwijkingen bij lichamelijk onderzoek."
+    ],
+    "Assessment": [
+      "Vermoeidheid sinds 2 maanden, oorzaak onduidelijk; geen duidelijke cardiale of pulmonale oorzaak.",
+      "Geen grove afwijkingen bij lichamelijk onderzoek.",
+      "Differentiaal: bloedarmoede, schildklierafwijking, ontsteking/reuma; reuma onwaarschijnlijk bij normale ontstekingswaarden."
+    ],
+    "Plan": [
+      "Bloedonderzoek: bloedarmoede, schildklier en ontstekingsfactoren.",
+      "Bij volledig normale ontstekingsstoffen is reuma totaal onwaarschijnlijk.",
+      "Formulier voor bloedprikken in inbox; niet zelf afspraak maken bij Atal Medial.",
+      "Dag na prikken uitslagen; dag erna bellen voor telefonische afspraak over uitslag en vervolg."
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 4266,
+    "output_tokens": 3487,
+    "reasoning_tokens": 2786,
+    "cost_usd": 0.0054642
+  },
+  "finish_reason": "stop",
+  "latency_s": 42.21,
+  "request_hashes": [
+    "6bb59bc23f9acd8f6e10511fc74bbbd6c6d971ba73f3b9e7dd701c42bea8e52d"
+  ]
+}

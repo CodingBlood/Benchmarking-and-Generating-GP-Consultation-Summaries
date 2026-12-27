@@ -1,0 +1,13 @@
+Step 3 of 3: Write ONLY the Plan section for the consultation transcript below. The other sections are already written.
+
+- Plan (at most 60 words): Follow-up steps discussed, including diagnostic tests/labs, prescribed or advised medications with exact dose and frequency, self-care/lifestyle advice, referrals, when and how results are given, and return/safety-netting instructions (when to contact the GP again).
+- Include only what the clinician advised or agreed with the patient. Do not repeat statements from the other sections.
+
+Transcript:
+{transcript}
+
+Subjective, Objective and Assessment already written:
+{note_json}
+
+Return ONLY a JSON object with exactly the key "Plan" mapping to an array of strings.
+Write the note in {language}, the language of the transcript above.

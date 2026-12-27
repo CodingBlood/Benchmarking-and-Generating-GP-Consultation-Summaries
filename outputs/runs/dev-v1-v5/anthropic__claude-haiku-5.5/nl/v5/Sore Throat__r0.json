@@ -1,0 +1,56 @@
+{
+  "case": "Sore Throat",
+  "language": "nl",
+  "model": "anthropic/claude-haiku-5.5",
+  "provider": "Anthropic",
+  "variant": "v5",
+  "prompt_version": "v5@e5b57dd8",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": "medium"
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Sinds 3 dagen keelpijn, pijnlijk bij slikken, drinken lukt wel.",
+      "Vanochtend koortsgevoel; zelf gemeten temperatuur niet vermeld door patiënt.",
+      "Hoesten en niet fit vorige week, hoesten nu weg.",
+      "Paracetamol en ibuprofen ingenomen, vanochtend 2x paracetamol.",
+      "Geen benauwdheid, geen verkoudheid met snotneus.",
+      "Vriendin met abces; patiënt vreest abces en vraagt om antibiotica.",
+      "Eerder keelontsteking gehad, als kind antibiotica."
+    ],
+    "Objective": [
+      "Oren: links luchthoudend trommelvlies; rechts lichte roodheid gehoorgang, verder geen ontstekingstekenen.",
+      "Hals: enkele kleine submandibulaire lymfeklieren, niet pathologisch.",
+      "Temperatuur 38,3 °C.",
+      "Keel: uvula mediaan, roodheid farynxboog, vergrote tonsillen niet kissing, beslag beiderzijds, geen abces verdacht.",
+      "Longen: vesiculair ademgeruis, geen bijgeluiden.",
+      "Saturatie 98%."
+    ],
+    "Assessment": [
+      "Keelontsteking, waarschijnlijk viraal; abces niet gezien en niet verdacht, daarom geen antibiotica geïndiceerd."
+    ],
+    "Plan": [
+      "Geen antibiotica geïndiceerd, uitzieken.",
+      "Paracetamol 1000 mg viermaal daags; ibuprofen 400 mg driemaal daags indien onvoldoende effect.",
+      "Voldoende drinken; koude drankjes of waterijsjes voor pijnverlichting.",
+      "Opnieuw contact opnemen bij toenemende ziekte, benauwdheid of slikproblemen."
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 55113,
+    "output_tokens": 2683,
+    "reasoning_tokens": 1987,
+    "cost_usd": 0.0068528
+  },
+  "finish_reason": "stop",
+  "latency_s": 19.759999999999998,
+  "request_hashes": [
+    "92aafc363d08f46368e235c81c3ed34137b3b8d3e04fe34eb909481949fed09c",
+    "5979480c2215cdf89a1d4acdf2410688087555098bbf2727fbb733d9d222f733",
+    "691d8344fdab9da66b7b0312ee1d454362a32bba380ce893e4c9efc1d8880ac5",
+    "91e3226893e8fc844fbd8a4d5e7c0b1d191ec9dffcaae0843b1f20d296bbed02"
+  ]
+}

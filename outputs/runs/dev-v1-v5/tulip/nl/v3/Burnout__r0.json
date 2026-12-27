@@ -1,0 +1,67 @@
+{
+  "case": "Burnout",
+  "language": "nl",
+  "model": "chat",
+  "provider": "tulip",
+  "variant": "v3",
+  "prompt_version": "v3@01dbcde5",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": null,
+    "temperature": 1.0,
+    "seed": 0
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Patiënt is een onlangs afgestudeerd arts (interne geneeskunde) met klachten van spanning in het lichaam.",
+      "Klachten: stijve spieren, hartkloppingen en perioden van snelle ademhaling/benauwdheid.",
+      "Hartkloppingen treden vaak spontaan op tijdens rustmomenten (bijv. in bad) of 's avonds bij het naar bed gaan.",
+      "Snel ademen komt voor tijdens rustmomenten en onbewust tijdens werk (bijv. op het toilet).",
+      "Klachten zijn geleidelijk verergerd over enkele maanden, met een toename in frequentie (bijna dagelijks) de laatste twee weken.",
+      "Duur van een episode: circa een half uur, trekt spontaan weg.",
+      "Slaapklachten: moeite met inslapen door piekeren over de volgende werkdag en onzekerheid over werk.",
+      "Slaapduur: gemiddeld 6 uur per nacht.",
+      "Op vrije dagen: verhoogde vermoeidheid en langere slaapduur.",
+      "Context: ervaart hoge werkdruk, onderbezetting op afdeling, lange dagen en moeite met het stellen van grenzen (nee zeggen).",
+      "Ontkent: pijn op de borst, onregelmatig hartritme, duizeligheid of licht gevoel in het hoofd.",
+      "Ontkent: buikklachten.",
+      "Heeft een goed steunsysteem van huisgenoten en vrienden (mede-artsen).",
+      "Vraag patiënt: uitsluiten van somatische oorzaken (noemt specifiek bloedarmoede) en overweging gesprekken met praktijkondersteuner."
+    ],
+    "Objective": [
+      "Bloeddruk: 120/60 mmHg.",
+      "Hartslag: 65 slagen per minuut.",
+      "Zuurstofverzadiging: 98%.",
+      "Ademfrequentie: 14 per minuut.",
+      "Longauscultatie: geen bijzonderheden, goed ademgeruis over alle longvelden, geen bijgeluiden.",
+      "Hartauscultatie: normale harttonen, geen bijzonderheden, geen souffles."
+    ],
+    "Assessment": [
+      "Vermoedelijk overspannen vanwege werk (randje burn-out).",
+      "Somatische oorzaken, waaronder anemie, dienen uitgesloten te worden."
+    ],
+    "Plan": [
+      "Bloedonderzoek aanvragen: Hb, schildklierwaarden, leverfunctie en nierfunctie om somatische oorzaken uit te sluiten.",
+      "Resultaten bloedonderzoek binnen twee werkdagen via portaal of telefonisch.",
+      "Verwijzing naar praktijkondersteuner GGZ voor gesprekken; patiënt maakt vandaag afspraak aan de balie.",
+      "Advies: actief ontspanningsmomenten inbouwen en regelmaat in dagritme behouden.",
+      "Advies: contact opnemen met bedrijfsarts/arbodienst voor tips en beoordeling rooster/werkdruk.",
+      "Return/safety-netting: opnieuw contact opnemen bij toename van klachten of aanhoudende zorgen."
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 14164,
+    "output_tokens": 759,
+    "reasoning_tokens": 0,
+    "cost_usd": 0
+  },
+  "finish_reason": "stop",
+  "latency_s": 39.92,
+  "request_hashes": [
+    "ae791526b0e8f27d3525cf87ce0ea98afd8a77d1b0092346695a05408f43e998",
+    "5cffb397b54afe280dab9192dce1bd148a5af2c8a9ae80f38bf8b082a7aba7be",
+    "c54ffbc3d83f94bb7388f2924bb24a5a43a12287182da26c81bef2663f6a3c13"
+  ]
+}

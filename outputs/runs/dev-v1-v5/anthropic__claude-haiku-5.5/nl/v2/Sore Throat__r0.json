@@ -1,0 +1,57 @@
+{
+  "case": "Sore Throat",
+  "language": "nl",
+  "model": "anthropic/claude-haiku-5.5",
+  "provider": "Anthropic",
+  "variant": "v2",
+  "prompt_version": "v2@df185ef9",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": "medium"
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Keelpijn sinds 3 dagen, vanochtend ook koorts.",
+      "Hoesten vorige week, nu weg.",
+      "Slikken zeer pijnlijk, drinken lukt.",
+      "Paracetamol en ibuprofen genomen; vanochtend twee paracetamol.",
+      "Geen benauwdheid, geen verkoudheid met snotneus.",
+      "Vriendin met abces; patiënt vreest abces en vraagt om antibiotica.",
+      "Eerder keelontsteking, jaren geleden; als kind antibiotica gehad."
+    ],
+    "Objective": [
+      "Temperatuur 38,3 graden.",
+      "Saturatie 98%.",
+      "Linker oor: luchthoudend trommelvlies, geen ontsteking.",
+      "Rechter oor: lichte roodheid gehoorgang.",
+      "Submandibulair enkele kleine lymfeklieren, niet pathologisch.",
+      "Keel: mediane uvula, roodheid farynx, vergrote tonsillen niet kissing, beslag beiderzijds, geen verdenking op abces.",
+      "Longen: vesiculair ademgeruis, geen bijgeluiden."
+    ],
+    "Assessment": [
+      "Keelontsteking, meest waarschijnlijk viraal.",
+      "Geen abces."
+    ],
+    "Plan": [
+      "Geen antibiotica geïndiceerd; uitleg dat antibiotica slechts een halve dag sneller effect geeft.",
+      "Paracetamol vier maal daags duizend.",
+      "Bij onvoldoende effect ibuprofen drie keer per dag, eventueel tablet van vierhonderd.",
+      "Voldoende drinken; koude drankjes of waterijsjes tegen pijn.",
+      "Herstel door uitzieken.",
+      "Contact opnemen bij sterk verslechteren, benauwdheid of slikproblemen."
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 5692,
+    "output_tokens": 1285,
+    "reasoning_tokens": 677,
+    "cost_usd": 0.0012117
+  },
+  "finish_reason": "stop",
+  "latency_s": 6.84,
+  "request_hashes": [
+    "f2c1b0e5c2868479e06e2fbb313396f36281a679f4377129f4f171e9f9ca6a85"
+  ]
+}

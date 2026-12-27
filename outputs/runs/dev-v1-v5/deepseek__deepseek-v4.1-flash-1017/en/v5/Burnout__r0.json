@@ -1,0 +1,57 @@
+{
+  "case": "Burnout",
+  "language": "en",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "Google",
+  "variant": "v5",
+  "prompt_version": "v5@e5b57dd8",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": "medium",
+    "seed": 0
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Stress symptoms: muscle stiffness, fast breathing, palpitations; almost daily, worse past 2 weeks, intermittent for months.",
+      "Palpitations at rest (bath/bed), not exertional, regular; no chest pain, dizziness, or light-headedness; last about 30 minutes, resolve spontaneously.",
+      "Fast breathing can feel breathless at rest; no abdominal symptoms.",
+      "Difficulty falling asleep due to rumination; sleeps about 6 hours, longer on days off.",
+      "Full-time internal medicine job, understaffing, extra shifts, long days; guilt about saying no.",
+      "Wonders whether somatic cause (e.g. anaemia) could underlie symptoms; open to practice nurse discussion."
+    ],
+    "Objective": [
+      "Blood pressure 120/60 mmHg; heart rate about 65/min; oxygen saturation 98%; respiratory rate 14/min, breathing calmly.",
+      "Heart: normal heart sounds, no murmurs.",
+      "Lungs: good breath sounds over all lung fields, no added sounds.",
+      "Physical examination completely normal."
+    ],
+    "Assessment": [
+      "Work-related overstrain/borderline burnout; physical exam normal.",
+      "Somatic causes (e.g. anaemia, thyroid) not yet ruled out; blood tests planned, though likely normal."
+    ],
+    "Plan": [
+      "Blood tests: Hb, thyroid, liver and kidney function.",
+      "Results within two working days; call practice or view portal.",
+      "Make appointment with mental health practice nurse today; do not wait for blood tests.",
+      "Advice: build regular relaxation/energy-giving activities; maintain regular sleep and daily routine.",
+      "Consider occupational health appointment for work adjustments.",
+      "Return if symptoms worsen or concerns persist."
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 28878,
+    "output_tokens": 7245,
+    "reasoning_tokens": 6856,
+    "cost_usd": 0.0173574
+  },
+  "finish_reason": "stop",
+  "latency_s": 65.02,
+  "request_hashes": [
+    "21e34a505697e782331087f0ed20b9abef5ff1f9451b0f53c344b9c0c096a766",
+    "c36e054f0f6d6624f2635c23393dbc0ff0673caf6917ca89332e6c922004041b",
+    "50d2342b2c10e58bf7471a08c5ba2dca8af2f15ab0098740b52ec2abc1f9f1a2",
+    "85181c5256ef070ac3c18effe3167b0444495efb000ff5b09b64f1754be85307"
+  ]
+}

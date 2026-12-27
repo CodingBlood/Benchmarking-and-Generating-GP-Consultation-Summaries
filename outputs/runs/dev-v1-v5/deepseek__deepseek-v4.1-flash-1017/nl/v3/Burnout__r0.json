@@ -1,0 +1,73 @@
+{
+  "case": "Burnout",
+  "language": "nl",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "Google",
+  "variant": "v3",
+  "prompt_version": "v3@01dbcde5",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": "medium",
+    "seed": 0
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Klachten van spanning in het lichaam, stijve spieren, snel ademen en voelbare hartkloppingen.",
+      "Drukke baan als arts interne geneeskunde met fulltime 38-urig contract, lange dagen, onderbezetting en frequente verzoeken voor extra diensten.",
+      "Onzekerheid over werk en moeite met nee zeggen; schuldgevoel naar collega's bij nee zeggen.",
+      "Hartkloppingen treden vaak spontaan op tijdens rustmomenten, bijvoorbeeld in bad of bij naar bed gaan; geen klachten bij inspanning.",
+      "Hartslag wordt als regelmatig ervaren, niet onregelmatig; soms voelbaar in de hals en soms hoorbaar.",
+      "Geen pijn op de borst.",
+      "Geen duizeligheid of licht in het hoofd.",
+      "Snel ademen kan benauwd aanvoelen, ook op rustmomenten en op de wc op werk.",
+      "Klachten bestaan al maanden en zijn de laatste twee weken bijna dagelijks toegenomen.",
+      "Een episode duurt soms ongeveer een half uur en trekt vaak spontaan weg.",
+      "Inslapen moeizaam door piekeren over de volgende werkdag; doorslapen gaat goed; slaapt naar eigen schatting ongeveer 6 uur; soms tot twaalf uur wakker.",
+      "Bedtijd tussen 22:00 en 22:30; opstaan rond 06:15.",
+      "Op niet-werkdagen meer moe en lang slapen; valt dan sneller in slaap.",
+      "Vermoeidheid.",
+      "Geen buikklachten.",
+      "Vraagt zich af of een somatische oorzaak, bijvoorbeeld bloedarmoede, kan worden uitgesloten.",
+      "Vraagt of een gesprek met de praktijkondersteuner verstandig is.",
+      "Goed steunsysteem: woont met huisgenoten die arts zijn, veel vrienden en collega's in het vak, en kan erover praten."
+    ],
+    "Objective": [
+      "Bloeddruk 120/60 mmHg.",
+      "Hartslag circa 65/min.",
+      "Zuurstofsaturatie 98%.",
+      "Ademfrequentie 14/min bij rustig adempatroon.",
+      "Longauscultatie: goed ademgeruis over alle longvelden, geen bijgeluiden.",
+      "Hartauscultatie: normale harttonen, geen souffles.",
+      "Buikonderzoek overgeslagen omdat patiënt geen buikklachten aangeeft.",
+      "Lichamelijk onderzoek volledig goed."
+    ],
+    "Assessment": [
+      "Mogelijk overspannen door werk, in een periode van overbelasting met randje burn-out als werkhypothese.",
+      "Somatische oorzaken, waaronder anemie en schildklier-, lever- of nierfunctiestoornissen, dienen via bloedonderzoek te worden uitgesloten; lichamelijk onderzoek was volledig goed."
+    ],
+    "Plan": [
+      "Bloedonderzoek aanvragen: Hb, schildklierwaarden, leverfunctie en nierfunctie om somatische oorzaken uit te sluiten.",
+      "Vandaag aan de balie een afspraak maken bij de praktijkondersteuner geestelijke gezondheidszorg; hierop hoeft niet te worden gewacht tot de bloeduitslag bekend is.",
+      "Bloeduitslag is binnen twee werkdagen beschikbaar; patiënt kan de praktijk bellen of de uitslag online in het portaal bekijken.",
+      "Advies: actieve ontspanningsmomenten inbouwen, een paar keer per week dingen doen waar energie uit gehaald wordt.",
+      "Advies: regelmaat houden met op tijd opstaan en op tijd naar bed gaan.",
+      "Advies: bij aanwezigheid van een arbodienst in het ziekenhuis een afspraak maken met de arboarts voor tips en mogelijk aanpassing van contract of roosters.",
+      "Terugkomen op het spreekuur bij vragen, toename van klachten of aanhoudende zorgen."
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 14983,
+    "output_tokens": 2657,
+    "reasoning_tokens": 1753,
+    "cost_usd": 0.0076833000000000005
+  },
+  "finish_reason": "stop",
+  "latency_s": 42.51,
+  "request_hashes": [
+    "da1cda07504c60bdb92a394a65a25a4e59d5211d2ae6f5cdeb829c99d90271ae",
+    "9e55a3b161698add20fb2206f34b9ef63541335263016921f9881c4d9868f53f",
+    "d7a725ef4c8b46c08037d9b65d97802050b59eaef8bb245ba61680a2adf5d1a8"
+  ]
+}

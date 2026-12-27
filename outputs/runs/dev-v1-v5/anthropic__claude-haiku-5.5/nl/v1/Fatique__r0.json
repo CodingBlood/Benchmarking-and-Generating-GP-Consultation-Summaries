@@ -1,0 +1,59 @@
+{
+  "case": "Fatique",
+  "language": "nl",
+  "model": "anthropic/claude-haiku-5.5",
+  "provider": "Anthropic",
+  "variant": "v1",
+  "prompt_version": "v1@d2fa92f4",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": "medium"
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Ervaart dagelijkse vermoeidheid en veel slapen, wordt moe wakker, al ongeveer twee maanden",
+      "Geleidelijk ontstaan, geen duidelijke aanleiding, niet ziek geweest",
+      "Slaapt mogelijk oppervlakkig; wekt ongeveer één keer per week schrikkend op, snurkt niet",
+      "Werk lukt met moeite; overweegt zich ziek te melden maar heeft dit niet gedaan; in weekend vooral rusten",
+      "Klimt twee of drie keer per week, fietst niet elektrisch; geen verzuring of benauwdheid",
+      "Meer spierpijn en rugpijn dan normaal; ochtendstijfheid; zoekt online naar reuma",
+      "Geen familieanamnese van reuma; vader heeft chronische rugklachten",
+      "Geen gewrichtsklachten de afgelopen maanden; geen luchtwegklachten; hooikoortsmedicatie werkt goed",
+      "Geen hartkloppingen, geen pijn op de borst; eetlust goed; gewicht stabiel rond 72 kg",
+      "Ontlasting dagelijks, meerdere keren per dag, soepel; plassen gaat goed",
+      "Verzoek om onderzoek naar oorzaak van vermoeidheid"
+    ],
+    "Objective": [
+      "Bloeddruk 110/60 mmHg",
+      "Hartslag 60 of lager, circa 40 volgens arts, passend bij sportief persoon",
+      "Longen klinken netjes; hart onderzocht",
+      "Rug: pijn bij druk laag lumbaal naast de middellijn; geen pijn bij zijdelingse bekkendruk; geen links-rechts verschil; langere rugspieren masseren zonder pijn",
+      "Nek vrij beweeglijk zonder extra pijn; schouders vrij",
+      "Buik: levendige peristaltiek, wisselend percussiegeluid, geen pijn bij palpatie, geen scherpe pijn",
+      "Geen grove afwijkingen bij onderzoek"
+    ],
+    "Assessment": [
+      "Vermoeidheid van twee maanden zonder duidelijke oorzaak; oorzaak nog niet duidelijk",
+      "Reumatische aandoening wordt overwogen maar als onwaarschijnlijk ingeschat bij normale ontstekingswaarden"
+    ],
+    "Plan": [
+      "Bloedonderzoek: bloedarmoede, schildklierfunctie en ontstekingsfactoren",
+      "Prikken de dag na het bloedonderzoek; uitslagen de volgende dag",
+      "Patiënt belt de dag na prikken voor telefonische afspraak om uitslagen te bespreken en verder beleid te bepalen",
+      "Formulier via inbox; zelf geen afspraak maken"
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 6001,
+    "output_tokens": 937,
+    "reasoning_tokens": 0,
+    "cost_usd": 0.0010686
+  },
+  "finish_reason": "stop",
+  "latency_s": 5.29,
+  "request_hashes": [
+    "c8cfe2129c841942c6217d2084ddf723b9f487618ec11593710d44412c7e8f0d"
+  ]
+}

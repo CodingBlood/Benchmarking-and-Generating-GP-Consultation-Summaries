@@ -1,0 +1,60 @@
+{
+  "case": "Fatique",
+  "language": "en",
+  "model": "anthropic/claude-haiku-5.5",
+  "provider": "Anthropic",
+  "variant": "v5",
+  "prompt_version": "v5@e5b57dd8",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": "medium"
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Fatigue for about 2 months, tired all day, sleeping a lot but waking tired.",
+      "No preceding illness or life stressor identified; onset unclear, possibly gradual.",
+      "Has not called in sick from work, but feels very tired at end of day; rests at weekends.",
+      "Able to climb 2-3 times a week without loss of strength; cycles everywhere (non-electric) without breathlessness or muscle burning.",
+      "Increased muscle pain and back pain, more than normal; morning stiffness.",
+      "Possibly sleeps shallowly; wakes with a start about once a week, lifelong; denies snoring.",
+      "No respiratory symptoms; hay fever managed with medication.",
+      "No palpitations or chest pain; appetite good; weight stable at 72 kg.",
+      "Bowels: daily, several times a day, as usual; urination normal.",
+      "Father has back problems; no family joint problems reported; no personal joint pain noticed.",
+      "Patient's concern: fears something physical is causing symptoms, possibly rheumatism; requests blood test."
+    ],
+    "Objective": [
+      "BP 110/60 mmHg; heart rate 40 per minute, seen in sporty people.",
+      "Lungs sound completely fine.",
+      "Back: mild tenderness lower spine next to the midline; no pain on pelvic compression; no left-right difference; neck mobile without pain; shoulders free.",
+      "Abdomen: lively bowel sounds, varying tympanic sounds, soft, mild discomfort without pain on palpation; no gross abnormalities."
+    ],
+    "Assessment": [
+      "Fatigue for about 2 months, working diagnosis not yet established; anaemia, thyroid disorder and inflammatory/rheumatic cause to be excluded",
+      "Rheumatism considered totally unlikely if inflammatory markers are normal",
+      "Sleep-related cause considered, but no snoring reported",
+      "Cardiac and respiratory causes considered unlikely given fitness and normal examination"
+    ],
+    "Plan": [
+      "Blood tests: haemoglobin, thyroid function, inflammatory markers.",
+      "Results expected the day after blood test; patient to call GP the day after blood test for phone appointment.",
+      "Patient to call practice to schedule phone appointment; form to be sent to inbox, no self-booking needed."
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 42274,
+    "output_tokens": 3014,
+    "reasoning_tokens": 2142,
+    "cost_usd": 0.0057344
+  },
+  "finish_reason": "stop",
+  "latency_s": 18.6,
+  "request_hashes": [
+    "b35a45934bae9371902c7fc7610bec72a732ba5ffc5d4f9fac8816f5bf6c2d5a",
+    "7e2bafa8b4629b6ccc41188c69d701d4624c926ca3086c0fc041762091546635",
+    "e3e60e3024113cc9b71fe6862e194934e304edea7aa1357fbb9437c5edbd6229",
+    "3b089bb3b4d6830524b66ffde93811c756591a3550a855284b0b88435a277e66"
+  ]
+}

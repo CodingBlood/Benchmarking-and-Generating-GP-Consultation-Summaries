@@ -1,0 +1,53 @@
+{
+  "case": "Fatique",
+  "language": "en",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "Google",
+  "variant": "v1",
+  "prompt_version": "v1@d2fa92f4",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": "medium",
+    "seed": 0
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Fatigue all day for about 2 months; wakes tired despite sleeping a lot.",
+      "Sleep possibly shallower; no clear trigger; onset gradual/uncertain.",
+      "Still working, no sick leave; very tired by end of day; rests weekends.",
+      "Climbs 2-3 times/week and cycles everywhere non-electric; exercise capacity not clearly declined; no muscle weakness or dyspnea; more muscle/back pain.",
+      "Morning stiffness; worried about rheumatism; asks whether blood can show it.",
+      "No snoring; wakes with a start about weekly lifelong; no current respiratory symptoms/allergies; hay fever controlled.",
+      "No palpitations/chest pain; appetite good; weight stable 72 kg; stools daily smooth 3-4 times/day; urination fine.",
+      "No hand/foot joint pain; father has back trouble, not small-joint problems."
+    ],
+    "Objective": [
+      "BP 110/60; heart rate 60 or lower (40 noted, athletic).",
+      "Lungs clear.",
+      "Back: lower paravertebral tenderness; no pelvic compression pain; no left-right difference; neck/shoulders free.",
+      "Abdomen soft, lively peristalsis and varying percussion sounds; discomfort but no pain; no gross abnormalities."
+    ],
+    "Assessment": [
+      "Unexplained fatigue for 2 months without clear trigger; no gross abnormalities on examination.",
+      "Anemia, thyroid dysfunction, and inflammatory causes to be checked; rheumatism unlikely if inflammatory markers normal."
+    ],
+    "Plan": [
+      "Blood test for anemia, thyroid, and inflammatory factors.",
+      "Form to inbox; no self-booking at Atal Medial.",
+      "Results the day after blood test; call next day to arrange phone appointment."
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 2851,
+    "output_tokens": 2755,
+    "reasoning_tokens": 2369,
+    "cost_usd": 0.0041613
+  },
+  "finish_reason": "stop",
+  "latency_s": 16.13,
+  "request_hashes": [
+    "df7025960fb98161bb97ad3c7ccbdb52bc7d61568b5df16685a25d23d5296c41"
+  ]
+}

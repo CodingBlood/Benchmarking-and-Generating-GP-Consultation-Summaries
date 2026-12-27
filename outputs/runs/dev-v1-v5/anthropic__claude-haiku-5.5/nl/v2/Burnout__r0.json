@@ -1,0 +1,63 @@
+{
+  "case": "Burnout",
+  "language": "nl",
+  "model": "anthropic/claude-haiku-5.5",
+  "provider": "Anthropic",
+  "variant": "v2",
+  "prompt_version": "v2@df185ef9",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": "medium"
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Spanningsklachten door drukke baan als net afgestudeerd arts op interne geneeskunde; veel onderbezetting en extra diensten.",
+      "Spierspanning, snelle ademhaling en voelbare, snelle hartkloppingen, die vaak spontaan optreden, bijvoorbeeld in bad of bij rustmomenten.",
+      "Klachten duren ongeveer een half uur en trekken spontaan weg; geen inspanningsgebonden klachten.",
+      "Al maanden af en toe klachten, de laatste twee weken bijna dagelijks en toenemend.",
+      "Benauwdheid op momenten van snel ademen; ook op het werk.",
+      "Ontkent pijn op de borst, onregelmatige hartslag, duizeligheid, licht in het hoofd en buikklachten.",
+      "Slaapklachten: moeite met inslapen door piekeren over werk en onzekerheid; slaapt ongeveer zes uur per nacht.",
+      "Minder koffie drinken helpt; ontspanning met collega's helpt.",
+      "Schuldgevoel en moeite met nee zeggen op werk.",
+      "Sociaal steunsysteem via huisgenoten en vrienden die ook arts zijn.",
+      "Hulpvraag: somatische oorzaak uitsluiten en advies over begeleiding door praktijkondersteuner."
+    ],
+    "Objective": [
+      "Bloeddruk 120/60 mmHg.",
+      "Hartfrequentie rond 65 per minuut.",
+      "Saturatie 98%.",
+      "Ademhalingsfrequentie 14 per minuut.",
+      "Longen: goed vesiculair ademgeruis over alle longvelden, geen bijgeluiden.",
+      "Hart: normale harttonen, geen bijzonderheden, geen souffles.",
+      "Lichamelijk onderzoek volledig goed.",
+      "Buikonderzoek overgeslagen."
+    ],
+    "Assessment": [
+      "Mogelijk overspannenheid door werk, met randje burn-out.",
+      "Somatische oorzaak niet aannemelijk; bloedonderzoek ter uitsluiting van onder andere anemie."
+    ],
+    "Plan": [
+      "Bloedonderzoek: Hb, schildklierwaarden, leverfunctie en nierfunctie.",
+      "Uitslag binnen twee werkdagen; bellen naar de praktijk of kijken in het portaal.",
+      "Afspraak maken bij praktijkondersteuner geestelijke gezondheidszorg, vandaag via de balie.",
+      "Actief ontspanningsmomenten inbouwen, meerdere keren per week.",
+      "Regelmaat in leven aanhouden, op tijd naar bed gaan.",
+      "Eventueel afspraak met arbo-arts voor tips en roosteraanpassing.",
+      "Opnieuw contact opnemen bij toename van klachten of zorgen."
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 9534,
+    "output_tokens": 945,
+    "reasoning_tokens": 0,
+    "cost_usd": 0.0014259
+  },
+  "finish_reason": "stop",
+  "latency_s": 5.78,
+  "request_hashes": [
+    "a60ecef62cfff2476e561e2179e82510b047a94ed9294f41903c3507c71323cb"
+  ]
+}

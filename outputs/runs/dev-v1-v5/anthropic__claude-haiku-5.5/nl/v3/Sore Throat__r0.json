@@ -1,0 +1,66 @@
+{
+  "case": "Sore Throat",
+  "language": "nl",
+  "model": "anthropic/claude-haiku-5.5",
+  "provider": "Anthropic",
+  "variant": "v3",
+  "prompt_version": "v3@01dbcde5",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": "medium"
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Drie dagen keelpijn met koorts; vanochtend ook een beetje koorts",
+      "Begin met hoesten, vorige week niet helemaal fit; hoesten nu weer weg",
+      "Keelpijn nu de voornaamste klacht; slikken doet veel pijn, drinken lukt wel",
+      "Pijnstilling: paracetamol en ibuprofen ingenomen",
+      "Geen benauwdheid",
+      "Geen verkoudheid of snotterige neus",
+      "Vanochtend twee paracetamol ingenomen",
+      "Contact met vriendinnetje met abces; patiënt vraagt zich af of zij een abces heeft en denkt dat antibiotica nodig zijn",
+      "Eerder keelontsteking gehad, enkele jaren geleden; als kind eenmaal antibiotica gekregen",
+      "Verwacht antibiotica te krijgen om sneller van klachten af te zijn"
+    ],
+    "Objective": [
+      "Oren links: luchthoudend trommelvlies, geen tekenen van ontsteking",
+      "Oor rechts: lichte roodheid in de gehoorgang, verder rustig, geen tekenen van ontsteking",
+      "Hals: enkele kleine submandibulaire lymfeklieren, niet pathologisch",
+      "Temperatuur 38,3 graden Celsius",
+      "Keel: uvula mediaan, roodheid farynxboog, lichtvergrote tonsillen, niet kissing, beiderzijds beslag",
+      "Geen verdenking op abces",
+      "Longauscultatie: vesiculair ademgeruis, geen bijgeluiden",
+      "Saturatie 98 procent"
+    ],
+    "Assessment": [
+      "Keelontsteking (faryngitis/tonsillitis) met koorts; klinisch beeld past bij keelontsteking",
+      "Abces uitgesloten: geen verdenking op abces bij onderzoek",
+      "Meest waarschijnlijk viraal; antibiotica niet geïndiceerd",
+      "Antibiotica geeft naar verwachting hooguit een halve dag eerder verbetering van klachten, zonder significant effect op het ziektebeloop",
+      "Geen aanwijzingen voor otitis media bij onderzoek van de oren; lichte roodheid gehoorgang rechts zonder tekenen van ontsteking",
+      "Geen aanwijzingen voor luchtweginfectie: longauscultatie zonder bijgeluiden, saturatie 98 procent, geen benauwdheid"
+    ],
+    "Plan": [
+      "Geen antibiotica geïndiceerd; uitzieken en symptomatische behandeling",
+      "Paracetamol 1000 mg viermaal daags; bij onvoldoende effect ibuprofen 400 mg driemaal daags erbij",
+      "Voldoende blijven drinken",
+      "Koude dranken of waterijsjes voor de pijn",
+      "Contact opnemen met de huisarts bij sterk toenemende ziekte, benauwdheid of het niet meer kunnen slikken"
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 13174,
+    "output_tokens": 995,
+    "reasoning_tokens": 0,
+    "cost_usd": 0.0018149
+  },
+  "finish_reason": "stop",
+  "latency_s": 8.09,
+  "request_hashes": [
+    "eee014e754bb80ce141baed6842f64a322518a0970e7f12bbc3b4dca36b3c65f",
+    "7924b88beff6ecc4617c7c3f69e1af7c9acd0062dcae58974400e32ba4616cfe",
+    "9234caee5bc52d45e8c35cdbbbc092229f84dabbc5e37b358209fd8f64245150"
+  ]
+}

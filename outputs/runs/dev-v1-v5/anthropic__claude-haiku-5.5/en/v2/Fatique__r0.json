@@ -1,0 +1,58 @@
+{
+  "case": "Fatique",
+  "language": "en",
+  "model": "anthropic/claude-haiku-5.5",
+  "provider": "Anthropic",
+  "variant": "v2",
+  "prompt_version": "v2@df185ef9",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": "medium"
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Extreme fatigue for about 2 months, tired all day and sleeps a lot, wakes up tired.",
+      "No clear trigger, no recent illness; onset unclear whether sudden or gradual.",
+      "Sleeps well at times, possibly more shallow sleep.",
+      "Has thought of calling in sick but has not done so; rests at weekends.",
+      "Exercise still possible: climbs 2-3 times a week; cycles everywhere, no breathlessness or muscle burn.",
+      "Increased muscle pain and back pain, more than normal; morning stiffness.",
+      "No known family history of rheumatism; father has back trouble; no joint pain noticed.",
+      "Denies snoring; wakes with a start about once a week, lifelong.",
+      "No respiratory symptoms or active allergy complaints (hay fever controlled with medication).",
+      "No palpitations or chest pain; appetite good; weight stable at 72 kg; bowel and urinary habits as usual.",
+      "Patient's concern: possible rheumatism or bodily cause; patient wants blood test."
+    ],
+    "Objective": [
+      "Blood pressure 110/60 mmHg.",
+      "Heart rate 40/min, consistent with sporty person.",
+      "Lungs sound completely fine.",
+      "Back: mild tenderness low down next to midline; no pain on pelvic compression; no left-right difference; neck movement painless; shoulders free.",
+      "Abdomen: lively peristalsis, varying percussion sounds, soft, mild discomfort without pain on palpation.",
+      "No gross abnormalities on examination."
+    ],
+    "Assessment": [
+      "Fatigue of 2 months, cause unclear; rheumatism considered unlikely if inflammatory markers normal.",
+      "Anaemia and thyroid dysfunction to be excluded."
+    ],
+    "Plan": [
+      "Blood test: anaemia check, thyroid function, inflammatory markers.",
+      "Results available the day after the blood test.",
+      "Patient to call the GP the day after the blood test to schedule a phone appointment.",
+      "Practice will send a form via inbox; patient not to book an appointment independently."
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 5757,
+    "output_tokens": 664,
+    "reasoning_tokens": 0,
+    "cost_usd": 0.0009077
+  },
+  "finish_reason": "stop",
+  "latency_s": 3.91,
+  "request_hashes": [
+    "41163b942ba1807de825144f1fb79702c9f6a3d1ab5b9653757f38d64af3d6f7"
+  ]
+}

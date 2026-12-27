@@ -1,0 +1,72 @@
+{
+  "case": "Fatique",
+  "language": "en",
+  "model": "anthropic/claude-haiku-5.5",
+  "provider": "Anthropic",
+  "variant": "v3",
+  "prompt_version": "v3@01dbcde5",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": "medium"
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Fatigue for approximately two months: tired all day, sleeps a lot, wakes up tired",
+      "Onset gradual or unclear; no preceding illness or clear trigger identified by patient",
+      "Thought several times about calling in sick from work but has not called in sick; at end of workday very tired and does little else; weekends mainly resting and catching up on sleep",
+      "Continues climbing 2-3 times per week; cycles everywhere (non-electric bicycle); no muscle burning or breathlessness with exercise; reports no noticeable decline in fitness",
+      "Reports more muscle pain than normal and back pain more than normal",
+      "Reports morning stiffness",
+      "Sleeping possibly shallowly; wakes up with a start about once a week, lifelong; does not snore per patient; wife reports occasional episodes",
+      "Father has back problems; no known family history of joint problems specifically in small joints of hands or feet",
+      "Patient denies joint pain in recent months",
+      "Patient denies respiratory symptoms; hay fever managed with recently prescribed antihistamine tablets and eye drops, working well",
+      "Denies palpitations and chest pain",
+      "Appetite good; weight stable at 72 kg per home scale checks",
+      "Bowel habit as usual: daily, 3-4 times per day, smooth stools",
+      "Urination normal",
+      "Patient self-searched online and consulted a chatbot, wondering about rheumatism"
+    ],
+    "Objective": [
+      "Blood pressure 110/60 mmHg",
+      "Heart rate approximately 40 bpm",
+      "Heart and lung auscultation: lungs sound completely normal",
+      "Back examination: mild tenderness at lower spine next to midline; no pain on lateral pelvic compression; no left-right difference; neck movement painless; shoulders unrestricted",
+      "Abdomen: lively bowel sounds; varying tympanic sounds on percussion; soft on palpation with mild discomfort but no pain or sharp pain",
+      "No gross abnormalities on examination",
+      "Blood tests planned: anaemia check, thyroid function, inflammatory markers",
+      "Patient to call the day after blood test for results; phone appointment to be scheduled"
+    ],
+    "Assessment": [
+      "Fatigue for approximately two months, gradual or unclear onset, without preceding illness or clear trigger; clinician has no clear diagnosis yet",
+      "Clinician considers anaemia, thyroid dysfunction and inflammatory cause as possibilities to be checked with blood tests",
+      "Clinician finds rheumatism totally unlikely if inflammatory markers are completely normal; rheumatism is not the first consideration given no joint pain and no family history of small joint problems",
+      "Clinician considers possible sleep disturbance (shallow sleep, occasional waking with a start) as a possible contributor, not yet confirmed; no snoring reported",
+      "Heart and lung causes considered; no respiratory symptoms, palpitations or chest pain, lungs normal, and physical fitness not declined",
+      "Heart rate of approximately 40 bpm interpreted by clinician as likely consistent with sporty individual and considered a good sign",
+      "Muscle pain and back pain above normal with mild lower spine tenderness; no evidence of gross abnormality on examination; cause not yet determined",
+      "Working diagnosis: fatigue of unclear cause, pending blood test results"
+    ],
+    "Plan": [
+      "Blood tests: anaemia check, thyroid function, inflammatory markers",
+      "Patient to have blood test taken; GP will have results the day after the blood test",
+      "Patient to call GP the day after blood test to schedule phone appointment to review results and plan next steps",
+      "GP to send form via inbox for appointment booking; patient not to book appointment independently"
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 14586,
+    "output_tokens": 1194,
+    "reasoning_tokens": 0,
+    "cost_usd": 0.0020556
+  },
+  "finish_reason": "stop",
+  "latency_s": 8.56,
+  "request_hashes": [
+    "72aa72e4c305bf224924ba95f3725b15d99df06ea6966d94a8ab06bfdb367c32",
+    "f5b508de5782d622719a9750fc653a28097c45c433722b5e6eb04c54e72bda7c",
+    "e9cd392cf42514949ccaf90f875b661ac66289ec83636b575b090685b50cca93"
+  ]
+}

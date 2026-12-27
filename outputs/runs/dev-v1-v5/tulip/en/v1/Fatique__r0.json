@@ -1,0 +1,60 @@
+{
+  "case": "Fatique",
+  "language": "en",
+  "model": "chat",
+  "provider": "tulip",
+  "variant": "v1",
+  "prompt_version": "v1@d2fa92f4",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": null,
+    "temperature": 1.0,
+    "seed": 0
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Patient reports feeling incredibly tired for approximately two months",
+      "Complains of sleeping a lot and waking up tired",
+      "Reports possible shallow sleep",
+      "Fatigue affects work performance but has not called in sick",
+      "Reports increased muscle pain and back pain",
+      "Reports morning stiffness",
+      "Denies decline in physical fitness; continues climbing 2-3 times per week and cycling",
+      "Denies joint pain in hands or feet",
+      "Denies snoring, respiratory symptoms, palpitations, or chest pain",
+      "Appetite and weight (72 kg) are stable",
+      "Bowel movements are daily (up to 4 times/day) and smooth",
+      "Family history of father having back trouble"
+    ],
+    "Objective": [
+      "Blood pressure: 110/60 mmHg",
+      "Heart rate: 40-60 bpm",
+      "Lungs: Sound completely fine",
+      "Back examination: Tenderness noted at the bottom next to the middle; no pain on pelvic pressure from the side",
+      "Neck mobility: Normal, no extra pain",
+      "Shoulders: Free",
+      "Abdomen: Lively peristalsis, soft, no sharp pain on palpation"
+    ],
+    "Assessment": [
+      "Tiredness and muscle pain of unknown origin",
+      "Differential diagnosis includes anaemia, thyroid dysfunction, or inflammatory conditions/rheumatism"
+    ],
+    "Plan": [
+      "Blood tests to check for anaemia, thyroid function, and inflammatory markers",
+      "Patient to call the clinic the day after the blood test to schedule a follow-up phone appointment for results"
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 3063,
+    "output_tokens": 385,
+    "reasoning_tokens": 0,
+    "cost_usd": 0
+  },
+  "finish_reason": "stop",
+  "latency_s": 13.98,
+  "request_hashes": [
+    "acdec37a50e17b7c8e6e672977cea1064381b7be8248bd3e56ea39ebb21c3b48"
+  ]
+}

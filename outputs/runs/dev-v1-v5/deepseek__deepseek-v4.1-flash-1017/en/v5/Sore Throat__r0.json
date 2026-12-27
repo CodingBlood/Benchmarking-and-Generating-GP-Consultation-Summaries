@@ -1,0 +1,60 @@
+{
+  "case": "Sore Throat",
+  "language": "en",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "Google",
+  "variant": "v5",
+  "prompt_version": "v5@e5b57dd8",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": "medium",
+    "seed": 0
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Sore throat for 3 days, with fever this morning.",
+      "Started with cough last week when not fully fit; cough has now resolved.",
+      "Severe pain on swallowing; able to drink.",
+      "No shortness of breath, no nasal congestion.",
+      "Taking paracetamol and ibuprofen.",
+      "Prior throat infection years ago; antibiotics once as a child.",
+      "Friend had similar illness with abscess.",
+      "Concern: could this be an abscess; patient asks whether antibiotics are needed.",
+      "Took two paracetamol this morning."
+    ],
+    "Objective": [
+      "Temperature 38.3 °C.",
+      "Ears: left air-containing tympanic membrane; right slight canal redness, otherwise unremarkable; no inflammation.",
+      "Small submandibular lymph nodes, not pathological.",
+      "Throat: uvula midline, red pharyngeal arch, enlarged tonsils not kissing, bilateral exudate; no suspicion of abscess.",
+      "Lungs: vesicular breath sounds, no added sounds.",
+      "Saturation 98%."
+    ],
+    "Assessment": [
+      "Throat infection, most likely viral based on symptoms; no suspicion of abscess; no concerning signs."
+    ],
+    "Plan": [
+      "No antibiotics indicated; likely viral throat infection.",
+      "Continue paracetamol 1000 mg four times daily.",
+      "Add ibuprofen 400 mg three times daily if pain relief insufficient.",
+      "Keep drinking plenty; cold drinks or ice lollies can help pain.",
+      "Contact GP if much sicker, short of breath, or unable to swallow properly."
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 27024,
+    "output_tokens": 4368,
+    "reasoning_tokens": 3999,
+    "cost_usd": 0.013348800000000001
+  },
+  "finish_reason": "stop",
+  "latency_s": 39.239999999999995,
+  "request_hashes": [
+    "5b33a6fd91c049d6d9de27efdf6f6a13128f149feef49fece8a2ad3123e6e9c8",
+    "a7f74ba707094c9982c21529e15bb38ec2f96ab6a380f1bc347a209b35874cba",
+    "7b318528c08ac8751161eb986a63fc1fd8fabe72b05edaa8cfc30080b102010d",
+    "635c1dd8ae68393c99cb14d49f68161242a7ede7b61f50110a3e235471086ab4"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "case": "Fatique",
+  "language": "en",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "Google",
+  "variant": "v5",
+  "prompt_version": "v5@e5b57dd8",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": "medium",
+    "seed": 0
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Tiredness all day for about 2 months, waking tired despite sleeping a lot; possibly shallower sleep; no clear trigger/acute onset.",
+      "Working but considered calling in sick; very tired at end of day, rests weekends.",
+      "Climbing 2-3x/week and cycling unchanged; more muscle/back pain than normal; morning stiffness; no joint pain.",
+      "No snoring; wakes with a start about weekly, lifelong; no palpitations/chest pain.",
+      "Appetite normal, weight stable 72 kg, stools daily several times, urination normal; hay fever controlled.",
+      "Worries about rheumatism/somatic cause; requests blood tests.",
+      "No muscle weakness; no exertional dyspnea or muscle burning.",
+      "Family history: father with back problems, no small-joint disease."
+    ],
+    "Objective": [
+      "Blood pressure: 110/60 mmHg.",
+      "Heart rate: 40 bpm.",
+      "Lungs: clear.",
+      "Back: tenderness lower back next to midline; no pelvic pain; no left-right difference; neck and shoulders free.",
+      "Abdomen: soft, mild discomfort but no pain; lively peristalsis; normal percussion.",
+      "No gross abnormalities on physical examination."
+    ],
+    "Assessment": [
+      "Fatigue of unknown cause; no clear diagnosis.",
+      "Anaemia, thyroid dysfunction and inflammatory/rheumatic disease remain to be ruled out; rheumatism considered unlikely if inflammatory markers normal."
+    ],
+    "Plan": [
+      "Blood tests: anaemia screen, thyroid function, inflammatory markers.",
+      "Results available the day after blood test; call practice to schedule telephone appointment to discuss results and further plan.",
+      "Blood test request form sent to inbox; patient does not make an appointment himself at Atal Medial."
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 27845,
+    "output_tokens": 5435,
+    "reasoning_tokens": 5019,
+    "cost_usd": 0.0148755
+  },
+  "finish_reason": "stop",
+  "latency_s": 48.08,
+  "request_hashes": [
+    "ecf86fdc13812347d39d7482cbcff0a86e0f430d010d893b575b9ec14801f59b",
+    "1a97c9ea9ff54fa8931d1d2d6e4e91395c88ede626511f012351c7309784d662",
+    "96f1659eb26f7e3ece10d5d19ac4147351936629cf89299d1f7f781b42c26470",
+    "44edc079e320ca8576f4171fa24dadbcbdf3a0c06a25988d62826242cb24194b"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "case": "Burnout",
+  "language": "en",
+  "model": "chat",
+  "provider": "tulip",
+  "variant": "v3",
+  "prompt_version": "v3@01dbcde5",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": null,
+    "temperature": 1.0,
+    "seed": 0
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Patient is a newly qualified doctor working in internal medicine reporting stress symptoms.",
+      "Reports body tension, muscle stiffness, and episodes of fast breathing and heart pounding (palpitations).",
+      "Symptoms are correlated with a high workload, understaffing, long shifts, and feelings of uncertainty and guilt regarding saying no to extra work.",
+      "Palpitations occur spontaneously, specifically noted during moments of rest (e.g., taking a bath) or at work (e.g., on the toilet), and can last for about 30 minutes.",
+      "Patient reports that reducing coffee intake helps alleviate palpitations.",
+      "Symptoms have been present for a few months but have increased in frequency to almost daily over the last two weeks.",
+      "Difficulty falling asleep due to worrying and ruminating about the next workday; typically sleeps about 6 hours per night.",
+      "Sleeps longer and falls asleep faster on non-working days, though still feels tired.",
+      "Denies chest pain, irregular heartbeat, dizziness, or light-headedness.",
+      "Denies abdominal symptoms.",
+      "Reports a good support system of housemates and friends who are also doctors.",
+      "Patient's concern is whether there is an underlying somatic cause, specifically mentioning anaemia."
+    ],
+    "Objective": [
+      "Blood pressure: 120/60 mmHg",
+      "Heart rate: 65 bpm",
+      "Oxygen saturation: 98%",
+      "Respiratory rate: 14 breaths per minute",
+      "Lung auscultation: Normal breath sounds over all lung fields; no added sounds.",
+      "Heart auscultation: Normal heart sounds; no murmurs."
+    ],
+    "Assessment": [
+      "Patient is likely overstrained due to work, with symptoms described as borderline burnout.",
+      "Physical examination is normal, making somatic causes less likely.",
+      "Blood tests (Hb, thyroid levels, liver function, and kidney function) are ordered to rule out somatic causes, specifically anaemia as requested by the patient."
+    ],
+    "Plan": [
+      "Blood tests ordered: Hb, thyroid levels, liver function, and kidney function to rule out somatic causes.",
+      "Blood test results expected within two working days via phone call or online portal.",
+      "Patient advised to schedule an appointment with the mental health practice nurse today.",
+      "Advised to actively incorporate relaxation activities into weekly routine (e.g., walks, swimming) to manage borderline burnout.",
+      "Advised to maintain daily regularity with work and sleep schedules.",
+      "Suggested consulting the hospital's occupational health physician regarding rosters and workload adjustments.",
+      "Safety-netting: Return to GP if symptoms worsen or if further concerns arise after speaking with the practice nurse."
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 12676,
+    "output_tokens": 611,
+    "reasoning_tokens": 0,
+    "cost_usd": 0
+  },
+  "finish_reason": "stop",
+  "latency_s": 41.93,
+  "request_hashes": [
+    "c6847d3892e1019116d2b3bd3e0771bfc00e971494678edc8d8644f8141ba48b",
+    "bb3b5977b7a68f7a4699a7643bc42d2c3c2d42df459f16f2c4fb30e334d22510",
+    "375e1793c0b9b8af7970c7abb987f7eb674318c76f23ea3c178f03be5df4a151"
+  ]
+}

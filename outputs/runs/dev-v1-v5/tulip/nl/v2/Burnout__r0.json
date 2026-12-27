@@ -1,0 +1,59 @@
+{
+  "case": "Burnout",
+  "language": "nl",
+  "model": "chat",
+  "provider": "tulip",
+  "variant": "v2",
+  "prompt_version": "v2@df185ef9",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": null,
+    "temperature": 1.0,
+    "seed": 0
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Sinds enkele maanden last van spanningsklachten, verergerd in de laatste twee weken.",
+      "Klachten: hartkloppingen (voelbaar in hals), snel ademen/benauwdheid en stijve spieren.",
+      "Hartkloppingen treden vaak spontaan op tijdens rustmomenten (bijv. in bad).",
+      "Geen pijn op de borst, geen onregelmatig hartritme, geen duizeligheid.",
+      "Geen klachten bij fysieke inspanning.",
+      "Slaapproblemen: moeite met inslapen door piekeren over werk en onzekerheid; slaapt gemiddeld 6 uur per nacht.",
+      "Context: recently afgestudeerd arts in interne geneeskunde; ervaart hoge werkdruk, onderbezetting en moeite met 'nee' zeggen.",
+      "Goed sociaal steunsysteem (huisgenoten en vrienden zijn ook artsen).",
+      "Hulpvraag: uitsluiten somatische oorzaak (bijv. bloedarmoede) en advies over professionele hulp."
+    ],
+    "Objective": [
+      "Bloeddruk: 120/60 mmHg.",
+      "Hartslag: 65 bpm.",
+      "Saturatie: 98%.",
+      "Ademfrequentie: 14 per minuut.",
+      "Longen: vesiculair ademgeruis beiderzijds, geen bijgeluiden.",
+      "Hart: normale harttonen, geen souffles."
+    ],
+    "Assessment": [
+      "Vermoedelijk overspannen/randje burn-out vanwege werkdruk."
+    ],
+    "Plan": [
+      "Bloedonderzoek: Hb, schildklierwaarden, leverfunctie en nierfunctie ter uitsluiting somatische oorzaken.",
+      "Uitslagen binnen twee werkdagen via portaal of telefoon.",
+      "Verwijzing naar praktijkondersteuner GGZ (POH-GGZ) voor gesprekken.",
+      "Advies: actieve ontspanningsmomenten inbouwen, regelmaat bewaren en balans werk-privé bewaken.",
+      "Advies: contact opnemen met bedrijfsarts/arbodienst in het ziekenhuis.",
+      "Return: bij toename klachten of aanhoudende zorgen opnieuw contact opnemen."
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 5362,
+    "output_tokens": 545,
+    "reasoning_tokens": 0,
+    "cost_usd": 0
+  },
+  "finish_reason": "stop",
+  "latency_s": 22.56,
+  "request_hashes": [
+    "aaeb1ce6fdb1cc7af7163656d5a357579e203f746d0f75c6314b28bb10cd4132"
+  ]
+}

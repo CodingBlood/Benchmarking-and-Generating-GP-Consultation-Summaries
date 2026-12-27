@@ -1,0 +1,59 @@
+{
+  "case": "Sore Throat",
+  "language": "en",
+  "model": "anthropic/claude-haiku-5.5",
+  "provider": "Anthropic",
+  "variant": "v4",
+  "prompt_version": "v4@0b53cb7f",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": "medium"
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Sore throat for 3 days with painful swallowing, now unbearable; fever since this morning.",
+      "Cough last week, now resolved.",
+      "Taking paracetamol and ibuprofen; took 2 paracetamol this morning.",
+      "Able to swallow and drink; no shortness of breath; no coldlike symptoms (no runny nose).",
+      "No sick contacts; friend had throat infection with abscess; patient asks about abscess and antibiotics.",
+      "Previous throat infection years ago; antibiotics once as a child."
+    ],
+    "Objective": [
+      "Temperature 38.3 °C; taken about 3 h after 2 paracetamol this morning, which has worn off by now per clinician.",
+      "Left ear: air-containing tympanic membrane, no signs of inflammation.",
+      "Right ear: slight redness of ear canal, otherwise unremarkable.",
+      "Neck: few small submandibular lymph nodes, not pathological.",
+      "Throat: uvula midline, somewhat red pharyngeal arches, somewhat enlarged tonsils not kissing, bilateral exudate, no suspicion of abscess.",
+      "Lungs: vesicular breath sounds, no added sounds.",
+      "Saturation 98%."
+    ],
+    "Assessment": [
+      "Throat infection, most likely viral based on symptoms.",
+      "No suspicion of abscess.",
+      "No concerning signs found; antibiotics not indicated."
+    ],
+    "Plan": [
+      "No antibiotics; matter of letting the illness run its course.",
+      "Antibiotics would only shorten illness by about half a day and would not change the course much.",
+      "Keep taking paracetamol properly; paracetamol 1000 mg four times a day.",
+      "Ibuprofen three times a day, possibly 400 mg, if paracetamol insufficient.",
+      "Drink plenty; cold drinks or ice lollies for pain.",
+      "Contact GP again if becoming much sicker, short of breath, or unable to swallow properly."
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 12878,
+    "output_tokens": 3345,
+    "reasoning_tokens": 1596,
+    "cost_usd": 0.0029603
+  },
+  "finish_reason": "stop",
+  "latency_s": 17.96,
+  "request_hashes": [
+    "90ef7c4cc71ce737d665fddc791b3ee8b4bda14f0e5bd9262df5edc2cf22057d",
+    "1833c88a1262a8b50a31cf9475a5b3760ec9f844535bad88605e10d06ec14c16",
+    "c604b429a383d19b1b253367f7d2029e48548a735b5cf1ee4d9c4b45037a1915"
+  ]
+}

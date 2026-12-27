@@ -1,0 +1,56 @@
+{
+  "case": "Sore Throat",
+  "language": "nl",
+  "model": "chat",
+  "provider": "tulip",
+  "variant": "v2",
+  "prompt_version": "v2@df185ef9",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": null,
+    "temperature": 1.0,
+    "seed": 0
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Sinds drie dagen last van sterke keelpijn, pijnlijk bij slikken.",
+      "Vanochtend koorts.",
+      "Vorige week begin met hoesten, inmiddels over.",
+      "Gebruik van paracetamol en ibuprofen.",
+      "Geen benauwdheid, geen verkoudheid.",
+      "Drinkmogelijkheden blijven behouden.",
+      "Voorgeschiedenis van keelontsteking in de kindertijd (toen behandeld met antibiotica).",
+      "Zorg over mogelijk abces naar aanleiding van situatie vriendin."
+    ],
+    "Objective": [
+      "Temperatuur: 38,3 °C.",
+      "Saturatie: 98%.",
+      "Oren: Linker trommelvlies luchthoudend, geen ontsteking; rechter gehoorgang licht erythemeus, verder rustig.",
+      "Hals: Enkele kleine submandibulaire lymfeklieren, niet pathologisch.",
+      "Keel: Uvula mediaan, farynxboog licht erythemeus, tonsillen vergroot (niet kissing) met beiderzijds beslag, geen abces zichtbaar.",
+      "Longen: Vesiculair ademgeruis, geen bijgeluiden."
+    ],
+    "Assessment": [
+      "Keelontsteking, waarschijnlijk virale etiologie."
+    ],
+    "Plan": [
+      "Geen antibiotica voorgeschreven.",
+      "Medicatie: Paracetamol maximaal 4 maal daags 1000 mg; indien onvoldoende ibuprofen maximaal 3 maal daags 400 mg.",
+      "Advies: Veel drinken, koud drinken of waterijsjes ter pijnstilling, uitzieken.",
+      "Contact opnemen bij toenemende ziekte, benauwdheid of slikproblemen."
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 3209,
+    "output_tokens": 423,
+    "reasoning_tokens": 0,
+    "cost_usd": 0
+  },
+  "finish_reason": "stop",
+  "latency_s": 19.1,
+  "request_hashes": [
+    "eab2a5e2054e394b08ecd3f316c1cb7ebacfb60ab56b7e53edc9a799a6f79ba6"
+  ]
+}

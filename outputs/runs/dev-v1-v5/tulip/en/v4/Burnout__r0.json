@@ -1,0 +1,63 @@
+{
+  "case": "Burnout",
+  "language": "en",
+  "model": "chat",
+  "provider": "tulip",
+  "variant": "v4",
+  "prompt_version": "v4@0b53cb7f",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": null,
+    "temperature": 1.0,
+    "seed": 0
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Reports palpitations and fast breathing for several months, increasing to almost daily over the last two weeks.",
+      "Symptoms occur spontaneously during rest (e.g., taking a bath) or at work (e.g., in the toilet), last approximately 30 minutes, and resolve spontaneously.",
+      "Symptoms do not occur during physical exertion.",
+      "Palpitations are triggered or worsened by coffee.",
+      "Heart pounding felt in the neck; breathing very fast which can feel a bit breathless.",
+      "Reports body tension, stiff muscles, and fatigue.",
+      "No chest pain, irregular heartbeat, dizziness, or light-headedness.",
+      "Difficulty falling asleep due to ruminating and worrying about the next workday; sleeps approximately 6 hours per night.",
+      "Reports high work stress as a newly qualified doctor in internal medicine due to understaffing, long hours, and difficulty saying no to extra shifts with feelings of guilt.",
+      "Patient request: Rule out somatic causes (e.g., anaemia) and advice on professional support."
+    ],
+    "Objective": [
+      "Blood pressure: 120/60 mmHg.",
+      "Heart rate: 65 bpm.",
+      "Oxygen saturation: 98%.",
+      "Respiratory rate: 14 breaths per minute.",
+      "Lungs: Normal breath sounds throughout all fields, no added sounds.",
+      "Heart: Normal heart sounds, no murmurs.",
+      "Abdominal examination: Deferred as patient denied abdominal symptoms."
+    ],
+    "Assessment": [
+      "Overstrained due to work, described as being in a period of overload, borderline burnout"
+    ],
+    "Plan": [
+      "Blood tests: Hb, thyroid levels, liver function, and kidney function.",
+      "Results available within two working days via phone or online portal.",
+      "Referral to mental health practice nurse for support; appointment to be made at front desk today.",
+      "Advice to actively incorporate relaxation moments and maintain regular daily routines.",
+      "Suggestion to consult the hospital's occupational health physician regarding rosters and workload.",
+      "Safety-net: Return to GP if symptoms worsen or worries persist."
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 13768,
+    "output_tokens": 1076,
+    "reasoning_tokens": 0,
+    "cost_usd": 0
+  },
+  "finish_reason": "stop",
+  "latency_s": 58.870000000000005,
+  "request_hashes": [
+    "88958d3d31c2172f37106325aa917f44b5b1d21ad94935e3d6872eaa275ad0a7",
+    "075d6d615cbe4f9707d11e31c43eee93f835ac9fab78dcf8ab810075b0a1b366",
+    "f5696c75faff62ac6f6897d39e0fb7f4dfa49c12840ee7fa0b91fce1024efb1a"
+  ]
+}

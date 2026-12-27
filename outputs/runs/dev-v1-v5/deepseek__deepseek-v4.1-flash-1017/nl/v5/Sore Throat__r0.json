@@ -1,0 +1,59 @@
+{
+  "case": "Sore Throat",
+  "language": "nl",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "Google",
+  "variant": "v5",
+  "prompt_version": "v5@e5b57dd8",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": "medium",
+    "seed": 0
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Al 3 dagen keelpijn, sinds vanochtend koorts.",
+      "Begon vorige week met hoesten en niet fit; hoesten nu weg.",
+      "Pijn bij slikken; drinken lukt wel maar is pijnlijk.",
+      "Geen benauwdheid, geen snotterige neus.",
+      "Gebruikt paracetamol en ibuprofen.",
+      "Zorg: vriendin had abces, vraagt zich af of antibiotica nodig zijn.",
+      "Eerder keelontsteking, jaren geleden; als kind antibiotica gehad.",
+      "Vanochtend 2 paracetamol ingenomen."
+    ],
+    "Objective": [
+      "Temperatuur 38,3 °C.",
+      "Linkeroor: luchthoudend trommelvlies, geen ontsteking; rechteroor: iets roodheid gehoorgang, verder rustig, geen ontsteking.",
+      "Submandibulaire lymfeklieren klein, niet pathologisch.",
+      "Keel: uvula mediaan, iets rode farynxboog, vergrote tonsillen, niet kissing, beslag beiderzijds; geen verdenking op abces.",
+      "Longen: vesiculair ademgeruis, geen bijgeluiden.",
+      "Saturatie 98%."
+    ],
+    "Assessment": [
+      "Keelontsteking, meest waarschijnlijk viraal.",
+      "Geen tekenen van abces."
+    ],
+    "Plan": [
+      "Geen antibiotica geïndiceerd; uitzieken.",
+      "Paracetamol 4 maal daags 1000 mg; ibuprofen eventueel 3 maal daags 400 mg bij onvoldoende pijnstilling.",
+      "Goed blijven drinken; koude drankjes of waterijsjes tegen de pijn.",
+      "Opnieuw contact opnemen bij zieker worden, benauwdheid of niet meer goed kunnen slikken."
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 32528,
+    "output_tokens": 3823,
+    "reasoning_tokens": 3319,
+    "cost_usd": 0.014346000000000001
+  },
+  "finish_reason": "stop",
+  "latency_s": 46.17,
+  "request_hashes": [
+    "bc3a01881588d0184c7fc4ab2700b739b67692ac8ffc202cff20db2e240958fe",
+    "fa2154c903fd5142b8afbc541424e9630259fa86ca16454df7ab924bbdc2d965",
+    "b1efcdc28dfb35931b2afb00d0b1f4decbff8344d0d2e6bb53882d54c98147ca",
+    "d3d072053cf437f946e4a18c1f2eb242cb5fdec38fd46d25ad53f5fe39d0e619"
+  ]
+}

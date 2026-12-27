@@ -1,0 +1,68 @@
+{
+  "case": "Sore Throat",
+  "language": "en",
+  "model": "anthropic/claude-haiku-5.5",
+  "provider": "Anthropic",
+  "variant": "v3",
+  "prompt_version": "v3@01dbcde5",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": "medium"
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Sore throat for three days, with painful swallowing (everything hurts when swallowing), described as unbearable",
+      "Fever this morning",
+      "Coughing started last week; cough has since resolved",
+      "Taking paracetamol and ibuprofen for symptoms",
+      "Took two paracetamol this morning",
+      "Not short of breath",
+      "Able to swallow and drink, though painful",
+      "No runny or blocked nose (no cold symptoms)",
+      "No known sick contacts; friend recently had throat illness with abscess",
+      "Patient concerned about possible abscess and believes antibiotics may be needed",
+      "Previous throat infection several years ago; received antibiotics once as a child"
+    ],
+    "Objective": [
+      "Left ear: air-containing tympanic membrane, no signs of inflammation",
+      "Right ear: slight redness in ear canal, otherwise unremarkable, no signs of inflammation",
+      "Neck palpation: few small submandibular lymph nodes, not pathological",
+      "Temperature 38.3 °C (measured at approximately 15:00, after two paracetamol taken that morning)",
+      "Oropharynx: uvula midline, pharyngeal arches somewhat red, tonsils somewhat enlarged, not kissing, bilateral exudate; no suspicion of abscess",
+      "Lungs: vesicular breath sounds, no added sounds",
+      "Oxygen saturation 98%"
+    ],
+    "Assessment": [
+      "Sore throat with fever, three days duration, with bilateral tonsillar exudate and pharyngeal erythema, consistent with throat infection (pharyngitis/tonsillitis)",
+      "Abscess suspected by patient; clinician finds no suspicion of abscess on examination",
+      "Most likely viral throat infection; antibiotics not indicated",
+      "Recent cough resolved; no coryza; not short of breath; SpO2 98%, lungs clear",
+      "Symptomatic management with paracetamol and ibuprofen; cold drinks or ice lollies for pain"
+    ],
+    "Plan": [
+      "Paracetamol 1000 mg four times daily, continue as needed for pain",
+      "Ibuprofen 400 mg three times daily, add if paracetamol alone is insufficient for pain",
+      "Drink plenty of fluids",
+      "Cold drinks or ice lollies for pain relief",
+      "No antibiotics indicated; allow infection to run its course",
+      "Contact GP again if feeling much sicker",
+      "Contact GP again if becoming short of breath",
+      "Contact GP again if unable to swallow properly"
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 10724,
+    "output_tokens": 798,
+    "reasoning_tokens": 0,
+    "cost_usd": 0.0014713999999999999
+  },
+  "finish_reason": "stop",
+  "latency_s": 7.2299999999999995,
+  "request_hashes": [
+    "d4287849aa15fe0b73818cd290b326910399d09368daa07a960924e5b4341ab6",
+    "4ea1d794bd58627c24ee5c691322b3a34f57174d2f8b4d2df1d85f19e221601e",
+    "1959a02bd5c0d5efae788cf47b725251f4f38ca8a15a9c5e6c19d83bc7bf9d0f"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "case": "Fatique",
+  "language": "nl",
+  "model": "chat",
+  "provider": "tulip",
+  "variant": "v2",
+  "prompt_version": "v2@df185ef9",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": null,
+    "temperature": 1.0,
+    "seed": 0
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Sinds ongeveer twee maanden last van extreme vermoeidheid, ook direct na het ontwaken.",
+      "Slaap mogelijk oppervlakkiger, maar geen duidelijke aanleiding voor klachten.",
+      "Werk gaat moeizaam, maar nog niet ziekgemeld.",
+      "Blijft fysiek actief: klimt 2-3 keer per week en fietst regelmatig; geen afname in spierkracht.",
+      "Klaagt over meer spierpijn dan normaal en pijn in de onderrug.",
+      "Patient rapporteert ochtendstijfheid en vraagt naar reuma.",
+      "Geen koorts, geen gewrichtspijn in kleine gewrichten, geen snurken.",
+      "Soms wakker schrikken (bestaat al heel leven).",
+      "Geen hartkloppingen, geen pijn op de borst, geen luchtwegklachten.",
+      "Eetlust goed, gewicht stabiel (72 kg).",
+      "Ontlasting dagelijks (3-4 keer per dag), soepel."
+    ],
+    "Objective": [
+      "Bloeddruk: 110/60 mmHg.",
+      "Hartslag: 40-60 bpm.",
+      "Longen: geen afwijkingen.",
+      "Rug: pijn bij druk onderin naast het midden; geen pijn bij druk op bekken.",
+      "Lange rugspieren: geen links-rechts verschil.",
+      "Nek/schouders: beweeglijk, geen pijn.",
+      "Buik: levendige peristaltiek, geen pijn bij palpatie."
+    ],
+    "Assessment": [
+      "Onverklaarde vermoeidheid; DD bloedarmoede, schildklierproblematiek of ontstekingsziekte (reuma)."
+    ],
+    "Plan": [
+      "Bloedonderzoek: Hb, schildklierwaarden en ontstekingsfactoren.",
+      "Aanvraagformulier digitaal via inbox naar Atal Medial.",
+      "Patient belt de dag na het prikken voor het inplannen van een telefonische afspraak voor uitslagen."
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 4221,
+    "output_tokens": 492,
+    "reasoning_tokens": 0,
+    "cost_usd": 0
+  },
+  "finish_reason": "stop",
+  "latency_s": 21.07,
+  "request_hashes": [
+    "8a65c43aee52f82a09c0afc1ad94c2ae1352bf7f66a323094e51a0a4929720e9"
+  ]
+}

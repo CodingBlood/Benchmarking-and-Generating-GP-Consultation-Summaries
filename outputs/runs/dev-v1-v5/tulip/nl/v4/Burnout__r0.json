@@ -1,0 +1,63 @@
+{
+  "case": "Burnout",
+  "language": "nl",
+  "model": "chat",
+  "provider": "tulip",
+  "variant": "v4",
+  "prompt_version": "v4@0b53cb7f",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": null,
+    "temperature": 1.0,
+    "seed": 0
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Sinds enkele maanden last van spanningsklachten, verergerd in de laatste twee weken.",
+      "Klachten: hartkloppingen (voelbaar in hals), snel ademen/benauwdheid en stijve spieren.",
+      "Hartkloppingen treden vaak spontaan op tijdens rustmomenten (bijv. in bad); episodes duren circa 30 minuten.",
+      "Triggers: stress tijdens overdracht/ochtenddienst en moeite met 'nee' zeggen tegen extra diensten.",
+      "Vermindering van koffiegebruik helpt hartkloppingen te verminderen.",
+      "Geen pijn op de borst, geen onregelmatig hartritme, geen duizeligheid.",
+      "Geen klachten bij fysieke inspanning.",
+      "Slaapproblemen: moeite met inslapen door piekeren over werk en onzekerheid; slaapt vaak 6 uur per nacht, op vrije dagen meer.",
+      "Context: recent afgestudeerd arts in interne geneeskunde; ervaart hoge werkdruk en onderbezetting; ambitie om huisarts te worden.",
+      "Goed sociaal steunsysteem (huisgenoten en vrienden zijn ook artsen).",
+      "Hulpvraag: uitsluiten somatische oorzaak (bijv. bloedarmoede) en advies over professionele hulp."
+    ],
+    "Objective": [
+      "Bloeddruk: 120/60 mmHg.",
+      "Hartslag: 65 bpm.",
+      "Saturatie: 98%.",
+      "Ademfrequentie: 14 per minuut.",
+      "Hart: normale harttonen, geen souffles; hartkloppingen voelbaar en soms hoorbaar bij de hals.",
+      "Longen: vesiculair ademgeruis beiderzijds, geen bijgeluiden."
+    ],
+    "Assessment": [
+      "Vermoedelijk overspannen/randje burn-out vanwege werkdruk."
+    ],
+    "Plan": [
+      "Bloedonderzoek: Hb, schildklierwaarden, leverfunctie en nierfunctie ter uitsluiting somatische oorzaken.",
+      "Uitslagen binnen twee werkdagen via portaal of telefoon.",
+      "Verwijzing naar POH-GGZ voor gesprekken; afspraak kan vandaag nog worden gemaakt.",
+      "Advies: actieve ontspanningsmomenten inbouwen, regelmaat bewaren en balans werk-privé bewaken.",
+      "Advies: contact opnemen met bedrijfsarts/arbodienst in het ziekenhuis.",
+      "Return: bij toename klachten of aanhoudende zorgen opnieuw contact opnemen."
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 15425,
+    "output_tokens": 1408,
+    "reasoning_tokens": 0,
+    "cost_usd": 0
+  },
+  "finish_reason": "stop",
+  "latency_s": 56.2,
+  "request_hashes": [
+    "aaeb1ce6fdb1cc7af7163656d5a357579e203f746d0f75c6314b28bb10cd4132",
+    "27c5882364755e01ac65f899a7b91cf698c5bf439d45cc88066c381d60f10dde",
+    "12d6ccaa9fa9d43c745f550459f2910bf31ebf2663b1bb35b1f58bd70f82e08b"
+  ]
+}

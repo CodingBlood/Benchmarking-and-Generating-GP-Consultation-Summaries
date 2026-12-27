@@ -1,0 +1,77 @@
+{
+  "case": "Burnout",
+  "language": "nl",
+  "model": "anthropic/claude-haiku-5.5",
+  "provider": "Anthropic",
+  "variant": "v3",
+  "prompt_version": "v3@01dbcde5",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": "medium"
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Spanningsklachten door drukke baan als arts-assistent interne geneeskunde (net afgestudeerd)",
+      "Spierstijfheid en veel spanning in het lichaam",
+      "Episodes van snel ademen met benauwd gevoel en voelbare, snelle hartkloppingen",
+      "Hartkloppingen spontaan, vooral bij rustmomenten zoals in bad en 's avonds bij naar bed gaan; ook bij ochtendoverdracht bij extra diensten (stress/innerlijke strijd om nee te zeggen)",
+      "Klachten duren ongeveer een half uur en trekken vaak spontaan weg zonder behandeling",
+      "Geen klachten bij inspanning",
+      "Geen pijn op de borst",
+      "Geen onregelmatige hartslag; hartslag regelmatig maar snel en voelbaar",
+      "Geen duizeligheid of licht in het hoofd",
+      "Geen buikklachten",
+      "Klachten sinds enkele maanden, geleidelijk erger geworden; sinds afgelopen twee weken bijna dagelijks",
+      "Minder koffie drinken helpt bij hartkloppingen",
+      "Vermijdend gedrag en moeite met nee zeggen, schuldgevoel naar collega's; geen lichamelijke klachten hierdoor",
+      "Inslaapproblemen door piekeren over volgende werkdag en onzekerheid; slaapt ongeveer zes uur per nacht, naar bed tussen tien en half elf, opstaan rond kwart over zes",
+      "Werkt full-time (38-urig contract) met lange diensten en onderbezetting",
+      "Zorgen over eventuele somatische oorzaak zoals bloedarmoede; vraag om uitsluiting somatische oorzaak",
+      "Wil praten met praktijkondersteuner; ondersteund door huisgenoten en vrienden die ook arts zijn",
+      "Vraag naar leefstijladviezen en aandachtspunten voor morgen werkdag"
+    ],
+    "Objective": [
+      "Bloeddruk 120/60 mmHg",
+      "Hartslag rond 65 per minuut, rustig",
+      "Zuurstofsaturatie 98%",
+      "Ademhalingsfrequentie 14 per minuut",
+      "Longauscultatie: goed ademgeruis over alle longvelden, geen bijgeluiden",
+      "Harttonen normaal, geen souffles",
+      "Lichamelijk onderzoek volledig goed",
+      "Buikonderzoek overgeslagen",
+      "Aanvullend bloedonderzoek: Hb, schildklierwaarden, leverfunctie en nierfunctie"
+    ],
+    "Assessment": [
+      "Overspannenheid door werkbelasting als arts-assistent interne geneeskunde met lange diensten, onderbezetting en moeite met nee zeggen",
+      "Klachten van hartkloppingen en snel ademen met benauwd gevoel passen bij stress-gerelateerde klachten; somatische oorzaak nog niet uitgesloten",
+      "Mogelijke somatische oorzaak (bijvoorbeeld bloedarmoede) wordt uitgesloten met aanvullend bloedonderzoek: Hb, schildklierwaarden, leverfunctie en nierfunctie",
+      "Inslaapproblemen door piekeren over werk en onzekerheid; sinds enkele maanden geleidelijk verergerende klachten, bijna dagelijks sinds twee weken",
+      "Risico op burn-out in periode van overbelasting; relevant om actieve ontspanning en regelmaat in te bouwen"
+    ],
+    "Plan": [
+      "Aanvullend bloedonderzoek: Hb, schildklierwaarden, leverfunctie en nierfunctie",
+      "Uitslag bloedonderzoek binnen twee werkdagen; patiënt kan via praktijk of online patiëntenportaal inzien",
+      "Afspraak maken bij praktijkondersteuner GGZ, vandaag via de balie, niet wachten op bloeduitslag",
+      "Actief ontspanningsmomenten inbouwen, enkele keren per week activiteiten die energie geven",
+      "Regelmaat handhaven: op vaste tijd opstaan en op tijd naar bed gaan",
+      "Overweeg afspraak met arbodienst/arbo-arts voor tips over contract en roosters",
+      "Verminderen van koffieconsumptie bij hartkloppingen",
+      "Terugkomen op spreekuur of contact opnemen bij toename van klachten of toenemende zorgen"
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 25791,
+    "output_tokens": 1502,
+    "reasoning_tokens": 0,
+    "cost_usd": 0.0033301
+  },
+  "finish_reason": "stop",
+  "latency_s": 11.21,
+  "request_hashes": [
+    "2fd7944e0d86f50996fd61a82a5818d7829c06dc7960c6831fde9cbde5f79ee5",
+    "236ae91d1144096743c5fd3086d610cda2cd1a47970dce84cc493554576d3456",
+    "bf1228deb1047a96c3c622d821545027fba392da3205b7c943a08c5470f7fd25"
+  ]
+}

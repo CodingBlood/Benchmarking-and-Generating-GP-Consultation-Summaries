@@ -235,8 +235,8 @@ def json_note(model: str, messages: list[dict], repeat: int) -> tuple[dict, list
     return parse_free_text(completions[-1].text), completions
 
 
-def json_keys(model: str, messages: list[dict], keys: list[str], schema_name: str, repeat: int) -> tuple[dict[str, list[str]], list[Completion]]:
-    """Generate a strict-JSON subset of SOAP sections; up to 3 attempts if unparseable."""
+def json_attempts(model: str, messages: list[dict], keys: list[str], schema_name: str, repeat: int) -> tuple[dict[str, list[str]] | None, list[Completion]]:
+    """Generate a strict-JSON object with `keys`; up to 3 attempts, None if none can be parsed."""
     schema = schema_for(keys, name=schema_name)
     completions: list[Completion] = []
     for attempt in range(3):
@@ -246,6 +246,14 @@ def json_keys(model: str, messages: list[dict], keys: list[str], schema_name: st
         parsed = parse_json_keys(c.text, keys)
         if parsed is not None:
             return parsed, completions
+    return None, completions
+
+
+def json_keys(model: str, messages: list[dict], keys: list[str], schema_name: str, repeat: int) -> tuple[dict[str, list[str]], list[Completion]]:
+    """Generate a strict-JSON subset of SOAP sections; falls back to free-text parsing."""
+    parsed, completions = json_attempts(model, messages, keys, schema_name, repeat)
+    if parsed is not None:
+        return parsed, completions
     fb = parse_free_text(completions[-1].text)
     if fb["Unstructured"] and len(keys) == 1:
         return {keys[0]: split_statements(fb["Unstructured"])}, completions
@@ -330,4 +338,80 @@ def v4(model: str, case: str, lang: str, repeat: int = 0) -> tuple[dict, list[Co
     return final_note, completions
 
 
-VARIANTS = {"v0": v0, "v1_text": v1_text, "v1": v1, "v2": v2, "v3": v3, "v4": v4}
+LANGUAGE = {"nl": "Dutch", "en": "English"}
+
+# Reference statements the transcript contradicts (the Fatique patient does report morning
+# stiffness). Left out of v5's examples, where note and transcript are shown together.
+NOT_IN_EXAMPLES = {"No morning stiffness.", "Geen ochtendstijfheid."}
+
+
+def example_consultations(case: str, lang: str, sections: list[str]) -> str:
+    """The dev consultations as transcript -> note pairs, with only `sections` of each note
+    and without `case` itself: 2 examples for a dev case, 3 for a test case."""
+    out = []
+    for i, c in enumerate([c for c in DEV if c != case], 1):
+        ref = load_reference_note(c, lang)
+        note = {s: [x for x in ref[s] if x not in NOT_IN_EXAMPLES] for s in sections}
+        out.append(f"Example {i} transcript:\n{load_transcript(c, lang)}\n\n"
+                   f"Example {i} note:\n{json.dumps(note, ensure_ascii=False, indent=1)}")
+    return "\n\n".join(out)
+
+
+def apply_corrections(note: dict[str, list[str]], fixes: dict[str, list[str]]) -> dict[str, list[str]]:
+    """Apply v5's check: "Replace" ("O2: text") in place, "Remove" ("S3") and at most
+    3 "Add" ("P: text"). Removals that would leave a section empty are ignored."""
+    def labelled(items: list[str]) -> list[tuple[str, str]]:
+        out: list[tuple[str, str]] = []
+        for x in items:
+            m = re.match(r"([SOAP]\d*)\s*:\s*(.+)", x)
+            if m:
+                out.append((m.group(1), m.group(2)))
+            elif out:  # rest of a multi-sentence statement, cut off by split_statements
+                out[-1] = (out[-1][0], f"{out[-1][1]} {x}")
+        return out
+
+    replace = dict(labelled(fixes["Replace"]))
+    remove = set(re.findall(r"\b[SOAP]\d+\b", " ".join(fixes["Remove"])))
+    add = labelled(fixes["Add"])[:3]
+    out = {}
+    for s in SECTIONS:
+        items = {f"{s[0]}{i}": x for i, x in enumerate(note[s], 1)}
+        kept = {k: x for k, x in items.items() if k not in remove} or items
+        out[s] = [replace.get(k, x) for k, x in kept.items()]
+        out[s] += [x for k, x in add if k[0] == s[0] and x not in out[s]]
+    return out
+
+
+def v5(model: str, case: str, lang: str, repeat: int = 0) -> tuple[dict, list[Completion]]:
+    """v3's chain (S+O -> A -> P) with word budgets and full example consultations, then one
+    check that returns only corrections, so correct statements are never rewritten."""
+    transcript = load_transcript(case, lang)
+
+    def prompt(name: str, **values: str) -> str:
+        text = load_prompt("v5", name)
+        for key, value in {"language": LANGUAGE[lang], **values, "transcript": transcript}.items():
+            text = text.replace("{" + key + "}", value)
+        return text
+
+    system = prompt("system.txt")
+    note: dict[str, list[str]] = {}
+    completions: list[Completion] = []
+
+    for step, keys in [("so", ["Subjective", "Objective"]), ("a", ["Assessment"]), ("p", ["Plan"])]:
+        examples = prompt("examples.txt", examples=example_consultations(case, lang, keys))
+        user = prompt(f"step_{step}.txt", note_json=json.dumps(note, ensure_ascii=False, indent=1))
+        messages = [{"role": "system", "content": system + examples}, {"role": "user", "content": user}]
+        part, comps = json_keys(model, messages, keys, f"soap_{step}", repeat)
+        note.update(part)
+        completions.extend(comps)
+
+    note_lines = "\n".join(f"{s[0]}{i}: {x}" for s in SECTIONS for i, x in enumerate(note[s], 1))
+    messages = [{"role": "system", "content": system}, {"role": "user", "content": prompt("check.txt", note_lines=note_lines)}]
+    fixes, comps = json_attempts(model, messages, ["Replace", "Remove", "Add"], "soap_check", repeat)
+    completions.extend(comps)
+    if fixes is not None:  # an unreadable check leaves the note as it was
+        note = apply_corrections(note, fixes)
+    return {**note, "Unstructured": ""}, completions
+
+
+VARIANTS = {"v0": v0, "v1_text": v1_text, "v1": v1, "v2": v2, "v3": v3, "v4": v4, "v5": v5}

@@ -1,0 +1,60 @@
+{
+  "case": "Burnout",
+  "language": "en",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "Google",
+  "variant": "v2",
+  "prompt_version": "v2@df185ef9",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": "medium",
+    "seed": 0
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Stress symptoms with muscle stiffness, fast breathing and palpitations for a few months, almost daily for last 2 weeks.",
+      "Palpitations often at rest, e.g. in bath/bed; not exertional; regular, noticeable in neck; last about 30 min and resolve spontaneously.",
+      "Fast breathing can occur at rest or at work; sometimes feels breathless.",
+      "No chest pain, irregular heartbeat, dizziness or light-headedness.",
+      "Falling asleep sometimes difficult due to worries about next day; sleeps about 6 hours; longer sleep on non-working days but still tired.",
+      "Full-time 38-hour contract with long days, understaffing and extra shifts; finds saying no difficult with guilt.",
+      "No abdominal symptoms.",
+      "Patient request: rule out somatic cause (e.g. anaemia) and consider talking to practice nurse."
+    ],
+    "Objective": [
+      "Blood pressure 120/60 mmHg.",
+      "Heart rate around 65/min.",
+      "Oxygen saturation 98%; respiratory rate 14/min.",
+      "Heart: normal sounds, no murmurs.",
+      "Lungs: good breath sounds over all fields, no added sounds.",
+      "Abdominal examination skipped; no abdominal symptoms.",
+      "Physical examination completely normal."
+    ],
+    "Assessment": [
+      "Symptoms likely due to work-related overload/borderline burnout.",
+      "Somatic causes to be ruled out."
+    ],
+    "Plan": [
+      "Blood tests: Hb, thyroid function, liver function, kidney function.",
+      "Results within 2 working days; call practice or view portal.",
+      "Make appointment with mental health practice nurse today.",
+      "Advice: actively build relaxation and energy-giving activities a few times weekly.",
+      "Advice: maintain regularity, get up for work, go to bed on time.",
+      "Consider occupational health appointment for roster/contract adjustments.",
+      "Return if questions, worsening symptoms or persistent worry."
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 4571,
+    "output_tokens": 1186,
+    "reasoning_tokens": 771,
+    "cost_usd": 0.0027945
+  },
+  "finish_reason": "stop",
+  "latency_s": 7.16,
+  "request_hashes": [
+    "dfe828695aa790bc8f3d18092874a712eba474b1b78056aa6000efba7a012be4"
+  ]
+}

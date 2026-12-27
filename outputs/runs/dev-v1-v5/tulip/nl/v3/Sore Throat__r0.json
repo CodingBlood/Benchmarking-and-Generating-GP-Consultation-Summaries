@@ -1,0 +1,68 @@
+{
+  "case": "Sore Throat",
+  "language": "nl",
+  "model": "chat",
+  "provider": "tulip",
+  "variant": "v3",
+  "prompt_version": "v3@01dbcde5",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": null,
+    "temperature": 1.0,
+    "seed": 0
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Keelpijn sinds 3 dagen",
+      "Koorts vanochtend",
+      "Pijnlijk slikken",
+      "Hoesten vorige week, momenteel gestopt",
+      "Medicatiegebruik: paracetamol en ibuprofen",
+      "Geen benauwdheid",
+      "Geen verkoudheid/snotterige neus",
+      "Voorgeschiedenis van keelontsteking (aantal jaar geleden, eenmaal behandeld met antibiotica als kind)",
+      "Zorg over mogelijk abces naar aanleiding van ziekte bij een vriendin",
+      "Verzoek om antibiotica"
+    ],
+    "Objective": [
+      "Luchthoudend trommelvlies links, geen tekenen van ontsteking",
+      "Ietsjes roodheid in rechtergehoorgang, verder rustig, geen tekenen van ontsteking",
+      "Submandibulaire lymfeklieren: enkele kleine, niet pathologisch",
+      "Temperatuur: 38,3 °C",
+      "Uvula mediaan",
+      "Farynxboog iets rood",
+      "Tonsillen vergroot, niet kissing, beiderzijds beslag",
+      "Geen verdenking op abces",
+      "Auscultatie longen: vesiculair ademgeruis, geen bijgeluiden",
+      "Saturatie: 98%"
+    ],
+    "Assessment": [
+      "Keelontsteking",
+      "Meest waarschijnlijk virale oorsprong",
+      "Geen verdenking op abces"
+    ],
+    "Plan": [
+      "Paracetamol 1000 mg 4 maal daags",
+      "Indien onvoldoende effect: ibuprofen 400 mg 3 maal daags",
+      "Voldoende drinken",
+      "Koude drankjes of waterijsjes tegen de pijn",
+      "Kwestie van uitzieken",
+      "Contact opnemen bij verergering van ziektebeeld, benauwdheid of moeite met slikken"
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 7056,
+    "output_tokens": 482,
+    "reasoning_tokens": 0,
+    "cost_usd": 0
+  },
+  "finish_reason": "stop",
+  "latency_s": 22.36,
+  "request_hashes": [
+    "dc67a141af8a9f74bbe1494517b1ed2e8146d2644d787683b13a1c56bafdb37f",
+    "76727c0f23fa6c64e8c40f20e4fc090ee396fbf9571e6dda759a2c985e48727c",
+    "2cd80dd4b311a4be4619ab8b8b075dad62d6d92f0932fba04ecdae01ed36e589"
+  ]
+}

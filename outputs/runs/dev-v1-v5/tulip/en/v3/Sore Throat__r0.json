@@ -1,0 +1,66 @@
+{
+  "case": "Sore Throat",
+  "language": "en",
+  "model": "chat",
+  "provider": "tulip",
+  "variant": "v3",
+  "prompt_version": "v3@01dbcde5",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": null,
+    "temperature": 1.0,
+    "seed": 0
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Sore throat for 3 days",
+      "Fever started this morning",
+      "Coughing since last week (now resolved)",
+      "Painful swallowing",
+      "Taking paracetamol and ibuprofen",
+      "No shortness of breath",
+      "No snotty nose",
+      "Patient concerns regarding possible abscess due to friend's history",
+      "Previous throat infection as a child treated with antibiotics"
+    ],
+    "Objective": [
+      "Left tympanic membrane: air-containing, no signs of inflammation",
+      "Right ear: slight redness in ear canal, otherwise unremarkable, no signs of inflammation",
+      "Neck: small submandibular lymph nodes, not pathological",
+      "Temperature: 38.3 C",
+      "Uvula: midline",
+      "Pharyngeal arch: somewhat red",
+      "Tonsils: somewhat enlarged, not kissing, bilateral exudate present",
+      "Lungs: vesicular breath sounds, no added sounds",
+      "Oxygen saturation: 98%"
+    ],
+    "Assessment": [
+      "Throat infection",
+      "Most likely viral etiology",
+      "No suspicion of abscess"
+    ],
+    "Plan": [
+      "Continue paracetamol 1000 mg 4 times daily",
+      "Add ibuprofen 400 mg 3 times daily if pain persists",
+      "Increase fluid intake",
+      "Use cold drinks or ice lollies for pain relief",
+      "Allow infection to run its course; no antibiotics indicated",
+      "Return if symptoms worsen, shortness of breath develops, or inability to swallow occurs"
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 6651,
+    "output_tokens": 327,
+    "reasoning_tokens": 0,
+    "cost_usd": 0
+  },
+  "finish_reason": "stop",
+  "latency_s": 19.61,
+  "request_hashes": [
+    "0cd2e3a1239d13db2cc6d3fab18d584bb5a7e9e4cbcd9e53536a8511e0d52619",
+    "645380e8b9703d4bf8e7213fac02906cf17ca91a5d7f7a5d63e66988fabd9b51",
+    "ab8ba0984af1a0eb395519b73e0b60dd7f370996805b8407ecc92cb784e92946"
+  ]
+}

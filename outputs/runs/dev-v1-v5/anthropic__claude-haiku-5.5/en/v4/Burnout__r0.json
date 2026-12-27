@@ -1,0 +1,59 @@
+{
+  "case": "Burnout",
+  "language": "en",
+  "model": "anthropic/claude-haiku-5.5",
+  "provider": "Anthropic",
+  "variant": "v4",
+  "prompt_version": "v4@0b53cb7f",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": "medium"
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Stress symptoms: muscle tension and stiffness; attributes them to a very busy job as a newly qualified internal medicine doctor.",
+      "Palpitations, sometimes spontaneous at rest (e.g. in the evening in the bath), not on exertion; felt in the neck and sometimes heard; last about half an hour and resolve spontaneously without treatment; no chest pain, not irregular, no dizziness or light-headedness.",
+      "Breathlessness at times, including at rest and on the work toilet; notices fast breathing.",
+      "Symptoms present for months, gradually worsening; almost daily for the last two weeks.",
+      "Symptoms limit daily life; keeps awake at night, ruminating about the next day and uncertainty.",
+      "Sleep: goes to bed 22:00-22:30, wakes 06:15, usually about 6 hours; sometimes awake until midnight; sleeps longer on days off.",
+      "Full-time 38-hour contract, long days, understaffing, extra shifts; reduced coffee intake helps; feels guilt about leaving colleagues with work.",
+      "Tendency toward avoidance and saying yes to others; no physical symptoms from this.",
+      "Lives with doctor housemates; good support from friends and colleagues.",
+      "Denies abdominal symptoms.",
+      "Requests: rule out somatic cause, e.g. anaemia; advice on talking to a professional."
+    ],
+    "Objective": [
+      "Blood pressure 120/60 mmHg; heart rate around 65 bpm, regular; oxygen saturation 98%; respiratory rate 14 per minute, calm breathing.",
+      "Heart: normal heart sounds, no murmurs.",
+      "Lungs: no abnormalities, good breath sounds over all fields, no added sounds.",
+      "Physical examination completely normal; abdominal examination skipped."
+    ],
+    "Assessment": [
+      "Stress-related symptoms; may be overstrained because of work; borderline burnout.",
+      "Somatic causes to be excluded; clinician suspects blood tests will not be abnormal."
+    ],
+    "Plan": [
+      "Blood tests: Hb, thyroid function, liver function, kidney function; results within two working days by calling the practice or viewing the online portal.",
+      "Make appointment with mental health practice nurse today, without waiting for blood results.",
+      "Build regular relaxation moments into life several times a week; maintain regularity, get up and go to bed on time.",
+      "If an occupational health service is available at the hospital, consider occupational health physician for tips on contract or rosters.",
+      "Return to GP if questions remain, symptoms worsen, or still worried."
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 20608,
+    "output_tokens": 5878,
+    "reasoning_tokens": 3498,
+    "cost_usd": 0.0049998
+  },
+  "finish_reason": "stop",
+  "latency_s": 27.1,
+  "request_hashes": [
+    "a52b952889a3edba687525c71b54bafb33e2bc930d29d1bdb7203430e75d5fdd",
+    "3ad98146197edb958706198d6fd27591fddf32e212810f71387800dcaa438404",
+    "9c741a76aae32e71deb9ba0c03c9b50068bb04e29a843dab40f0b32a1b770932"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "case": "Fatique",
+  "language": "nl",
+  "model": "chat",
+  "provider": "tulip",
+  "variant": "v4",
+  "prompt_version": "v4@0b53cb7f",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": null,
+    "temperature": 1.0,
+    "seed": 0
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Sinds ongeveer twee maanden last van extreme vermoeidheid, ook direct na het ontwaken.",
+      "Onzeker of ontstaan acuut of geleidelijk was.",
+      "Slaap mogelijk oppervlakkiger, maar geen duidelijke aanleiding voor klachten.",
+      "Werk gaat moeizaam, maar nog niet ziekgemeld.",
+      "Blijft fysiek actief: klimt 2-3 keer per week en fietst regelmatig; geen afname in spierkracht.",
+      "Klaagt over meer spierpijn dan normaal en pijn in de onderrug.",
+      "Patient rapporteert ochtendstijfheid en vraagt naar reuma.",
+      "Geen koorts, geen gewrichtspijn in kleine gewrichten, geen snurken.",
+      "Soms wakker schrikken (bestaat al heel leven).",
+      "Hooikoorts, goed onder controle met tabletten en druppels.",
+      "Familiegeschiedenis: vader heeft rugklachten, geen geschiedenis van gewrichtsproblemen.",
+      "Geen hartkloppingen, geen pijn op de borst, geen luchtwegklachten.",
+      "Eetlust goed, gewicht stabiel (72 kg).",
+      "Ontlasting dagelijks (3-4 keer per dag), soepel."
+    ],
+    "Objective": [
+      "Bloeddruk: 110/60 mmHg.",
+      "Hartslag: waargenomen waarden tussen 40 en 60 bpm.",
+      "Longen: geen afwijkingen.",
+      "Rug: pijn bij druk onderin naast het midden; geen pijn bij druk op bekken.",
+      "Lange rugspieren: geen links-rechts verschil.",
+      "Nek/schouders: beweeglijk, geen pijn.",
+      "Buik: levendige peristaltiek, wisselende geluiden bij percussie, geen pijn bij palpatie."
+    ],
+    "Assessment": [
+      "Onverklaarde vermoeidheid; DD bloedarmoede, schildklierproblematiek of ontstekingsziekte (reuma)."
+    ],
+    "Plan": [
+      "Bloedonderzoek: Hb, schildklierwaarden en ontstekingsfactoren.",
+      "Aanvraagformulier digitaal via inbox naar Atal Medial.",
+      "Patient belt de dag nadat de uitslagen beschikbaar zijn voor het inplannen van een telefonische afspraak."
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 11796,
+    "output_tokens": 1311,
+    "reasoning_tokens": 0,
+    "cost_usd": 0
+  },
+  "finish_reason": "stop",
+  "latency_s": 55.12,
+  "request_hashes": [
+    "8a65c43aee52f82a09c0afc1ad94c2ae1352bf7f66a323094e51a0a4929720e9",
+    "336d931bf620ce6fc4c17e6e19e11d98d115162462ca9348c3e7a742956336bd",
+    "4cd66e8490743f1189388d9e3d368ce7f8fa6922303b7c3cead64f6312f7fe6f"
+  ]
+}

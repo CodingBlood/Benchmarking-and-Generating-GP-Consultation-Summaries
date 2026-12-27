@@ -1,0 +1,61 @@
+{
+  "case": "Fatique",
+  "language": "en",
+  "model": "chat",
+  "provider": "tulip",
+  "variant": "v4",
+  "prompt_version": "v4@0b53cb7f",
+  "repeat": 0,
+  "settings": {
+    "reasoning_effort": null,
+    "temperature": 1.0,
+    "seed": 0
+  },
+  "dropped_params": [],
+  "note": {
+    "Subjective": [
+      "Extreme fatigue and excessive sleep for 2 months, waking up tired.",
+      "Reports possibly shallow sleep and occasional waking with a start (lifelong).",
+      "Work performance declining, though not yet called in sick.",
+      "Reports morning stiffness and increased muscle pain, particularly in the back.",
+      "Continues climbing 2-3 times per week and cycling; no decline in physical fitness or muscle strength.",
+      "Patient expresses concern regarding possible rheumatism based on self-research.",
+      "Family history: Father has back trouble.",
+      "Normal appetite, stable weight (72 kg), and normal bowel habits (daily, sometimes 4x/day, smooth).",
+      "No snoring, respiratory symptoms, palpitations, chest pain, or weight loss.",
+      "Has not noticed joint pain in hands or feet in the past months.",
+      "Current medication: Hay fever pills and eye drops (well-controlled)."
+    ],
+    "Objective": [
+      "Blood pressure: 110/60 mmHg.",
+      "Heart rate: 40-60 bpm.",
+      "Lungs: sounds completely fine.",
+      "Heart: sounds were listened to.",
+      "Back: tenderness on palpation at the bottom next to the middle; no pain on pelvis palpation; no left-right differences.",
+      "Neck: full range of motion, no extra pain.",
+      "Shoulders: free.",
+      "Abdomen: lively peristalsis, varying sounds on percussion, soft, no sharp pain on palpation."
+    ],
+    "Assessment": [
+      "Differential diagnosis for fatigue includes anemia, thyroid dysfunction, or inflammatory processes (rheumatism)."
+    ],
+    "Plan": [
+      "Blood tests for anemia, thyroid values, and inflammatory markers.",
+      "Patient to call the GP the day after the blood test to schedule a follow-up phone appointment for results."
+    ],
+    "Unstructured": ""
+  },
+  "usage": {
+    "input_tokens": 10578,
+    "output_tokens": 958,
+    "reasoning_tokens": 0,
+    "cost_usd": 0
+  },
+  "finish_reason": "stop",
+  "latency_s": 49.14,
+  "request_hashes": [
+    "8fcfbbfada19555edc1dfe6b964737beb7fac102f31a87790b16983f5ffa4a14",
+    "94952738887ac1ce4705d9861688b4b1eda9eee2688474d711f0a8b0d5b8ab4d",
+    "0f92a1a480d7c5723baecc3c1e128a963588894b7f11c7305aee833424389988"
+  ]
+}
