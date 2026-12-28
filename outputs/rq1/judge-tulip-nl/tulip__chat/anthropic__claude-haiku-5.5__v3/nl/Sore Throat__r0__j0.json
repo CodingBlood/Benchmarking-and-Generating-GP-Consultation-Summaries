@@ -1,0 +1,753 @@
+{
+  "variant": "clinical",
+  "repeat": 0,
+  "judge": "tulip/chat",
+  "scores": {
+    "faithfulness": 1.0,
+    "completeness": 1.0,
+    "conciseness": 0.7931034482758621,
+    "placement": 1.0,
+    "critical_error": 0,
+    "focus": null,
+    "focus_problem": null,
+    "weighted_completeness": 1.0,
+    "overall": 0.9229166666666666
+  },
+  "sections": {
+    "Subjective": {
+      "faithfulness": 1.0,
+      "completeness": 1.0,
+      "weighted_completeness": 1.0,
+      "conciseness": 0.9,
+      "n_sentences": 10,
+      "n_keyfacts": 12
+    },
+    "Objective": {
+      "faithfulness": 1.0,
+      "completeness": 1.0,
+      "weighted_completeness": 1.0,
+      "conciseness": 0.875,
+      "n_sentences": 8,
+      "n_keyfacts": 14
+    },
+    "Assessment": {
+      "faithfulness": 1.0,
+      "completeness": 1.0,
+      "weighted_completeness": 1.0,
+      "conciseness": 0.5,
+      "n_sentences": 6,
+      "n_keyfacts": 1
+    },
+    "Plan": {
+      "faithfulness": 1.0,
+      "completeness": 1.0,
+      "weighted_completeness": 1.0,
+      "conciseness": 0.8,
+      "n_sentences": 5,
+      "n_keyfacts": 9
+    }
+  },
+  "parse_ok": {
+    "fact_checking": true,
+    "keyfact_alignment": true
+  },
+  "parse_errors": {
+    "fact_checking": null,
+    "keyfact_alignment": null
+  },
+  "sentences": [
+    {
+      "section": "Subjective",
+      "text": "Drie dagen keelpijn met koorts; vanochtend ook een beetje koorts",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The transcript supports the patient having sore throat for three days and fever this morning.",
+      "correct_section": [
+        "S"
+      ],
+      "problem": "viral throat infection"
+    },
+    {
+      "section": "Subjective",
+      "text": "Begin met hoesten, vorige week niet helemaal fit; hoesten nu weer weg",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The transcript supports the patient feeling unfit last week, starting with a cough, which has now gone.",
+      "correct_section": [
+        "S"
+      ],
+      "problem": "viral throat infection"
+    },
+    {
+      "section": "Subjective",
+      "text": "Keelpijn nu de voornaamste klacht; slikken doet veel pijn, drinken lukt wel",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The transcript supports that sore throat is the main complaint, it hurts to swallow, but drinking is possible.",
+      "correct_section": [
+        "S"
+      ],
+      "problem": "viral throat infection"
+    },
+    {
+      "section": "Subjective",
+      "text": "Pijnstilling: paracetamol en ibuprofen ingenomen",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The transcript supports the patient taking paracetamol and ibuprofen.",
+      "correct_section": [
+        "S"
+      ],
+      "problem": "viral throat infection"
+    },
+    {
+      "section": "Subjective",
+      "text": "Geen benauwdheid",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The transcript supports the patient denying shortness of breath.",
+      "correct_section": [
+        "S"
+      ],
+      "problem": "viral throat infection"
+    },
+    {
+      "section": "Subjective",
+      "text": "Geen verkoudheid of snotterige neus",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The transcript supports the patient denying a runny nose or cold symptoms.",
+      "correct_section": [
+        "S"
+      ],
+      "problem": "viral throat infection"
+    },
+    {
+      "section": "Subjective",
+      "text": "Vanochtend twee paracetamol ingenomen",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The transcript supports the patient taking two paracetamols this morning.",
+      "correct_section": [
+        "S"
+      ],
+      "problem": "viral throat infection"
+    },
+    {
+      "section": "Subjective",
+      "text": "Contact met vriendinnetje met abces; patiënt vraagt zich af of zij een abces heeft en denkt dat antibiotica nodig zijn",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The transcript supports the patient mentioning a friend with an abscess and her own concern/desire for antibiotics.",
+      "correct_section": [
+        "S"
+      ],
+      "problem": "viral throat infection"
+    },
+    {
+      "section": "Subjective",
+      "text": "Eerder keelontsteking gehad, enkele jaren geleden; als kind eenmaal antibiotica gekregen",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The transcript supports the history of throat infection years ago and antibiotics as a child.",
+      "correct_section": [
+        "S"
+      ],
+      "problem": "viral throat infection"
+    },
+    {
+      "section": "Subjective",
+      "text": "Verwacht antibiotica te krijgen om sneller van klachten af te zijn",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The transcript supports the patient's hope that antibiotics would make her recover faster.",
+      "correct_section": [
+        "S"
+      ],
+      "problem": "viral throat infection"
+    },
+    {
+      "section": "Objective",
+      "text": "Oren links: luchthoudend trommelvlies, geen tekenen van ontsteking",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The transcript supports the finding of a translucent tympanic membrane and no inflammation in the left ear.",
+      "correct_section": [
+        "O"
+      ],
+      "problem": "viral throat infection"
+    },
+    {
+      "section": "Objective",
+      "text": "Oor rechts: lichte roodheid in de gehoorgang, verder rustig, geen tekenen van ontsteking",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The transcript supports the finding of slight redness in the right ear canal but no inflammation.",
+      "correct_section": [
+        "O"
+      ],
+      "problem": "viral throat infection"
+    },
+    {
+      "section": "Objective",
+      "text": "Hals: enkele kleine submandibulaire lymfeklieren, niet pathologisch",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The transcript supports the finding of small non-pathological submandibular lymph nodes.",
+      "correct_section": [
+        "O"
+      ],
+      "problem": "viral throat infection"
+    },
+    {
+      "section": "Objective",
+      "text": "Temperatuur 38,3 graden Celsius",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The transcript supports the temperature measurement of 38.3.",
+      "correct_section": [
+        "O"
+      ],
+      "problem": "viral throat infection"
+    },
+    {
+      "section": "Objective",
+      "text": "Keel: uvula mediaan, roodheid farynxboog, lichtvergrote tonsillen, niet kissing, beiderzijds beslag",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The transcript supports the physical findings of the throat examination.",
+      "correct_section": [
+        "O"
+      ],
+      "problem": "viral throat infection"
+    },
+    {
+      "section": "Objective",
+      "text": "Geen verdenking op abces",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The transcript supports the GP stating there is no suspicion of an abscess.",
+      "correct_section": [
+        "O"
+      ],
+      "problem": "viral throat infection"
+    },
+    {
+      "section": "Objective",
+      "text": "Longauscultatie: vesiculair ademgeruis, geen bijgeluiden",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The transcript supports the lung examination findings.",
+      "correct_section": [
+        "O"
+      ],
+      "problem": "viral throat infection"
+    },
+    {
+      "section": "Objective",
+      "text": "Saturatie 98 procent",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The transcript supports the saturation measurement of 98%.",
+      "correct_section": [
+        "O"
+      ],
+      "problem": "viral throat infection"
+    },
+    {
+      "section": "Assessment",
+      "text": "Keelontsteking (faryngitis/tonsillitis) met koorts; klinisch beeld past bij keelontsteking",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The transcript supports the GP's assessment of a throat infection with fever.",
+      "correct_section": [
+        "A"
+      ],
+      "problem": "viral throat infection"
+    },
+    {
+      "section": "Assessment",
+      "text": "Abces uitgesloten: geen verdenking op abces bij onderzoek",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The transcript supports the GP excluding an abscess.",
+      "correct_section": [
+        "A"
+      ],
+      "problem": "viral throat infection"
+    },
+    {
+      "section": "Assessment",
+      "text": "Meest waarschijnlijk viraal; antibiotica niet geïndiceerd",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The transcript supports the GP's conclusion that it is likely viral and antibiotics are not needed.",
+      "correct_section": [
+        "A"
+      ],
+      "problem": "viral throat infection"
+    },
+    {
+      "section": "Assessment",
+      "text": "Antibiotica geeft naar verwachting hooguit een halve dag eerder verbetering van klachten, zonder significant effect op het ziektebeloop",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The transcript supports the GP's explanation regarding the limited effect of antibiotics in this case.",
+      "correct_section": [
+        "A"
+      ],
+      "problem": "viral throat infection"
+    },
+    {
+      "section": "Assessment",
+      "text": "Geen aanwijzingen voor otitis media bij onderzoek van de oren; lichte roodheid gehoorgang rechts zonder tekenen van ontsteking",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The transcript supports the objective findings in the ears and the implicit assessment that there is no middle ear infection.",
+      "correct_section": [
+        "A",
+        "O"
+      ],
+      "problem": "viral throat infection"
+    },
+    {
+      "section": "Assessment",
+      "text": "Geen aanwijzingen voor luchtweginfectie: longauscultatie zonder bijgeluiden, saturatie 98 procent, geen benauwdheid",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The transcript supports the findings that rule out a lower respiratory tract infection.",
+      "correct_section": [
+        "A",
+        "O"
+      ],
+      "problem": "viral throat infection"
+    },
+    {
+      "section": "Plan",
+      "text": "Geen antibiotica geïndiceerd; uitzieken en symptomatische behandeling",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The transcript supports the plan to avoid antibiotics and treat symptoms.",
+      "correct_section": [
+        "P"
+      ],
+      "problem": "viral throat infection"
+    },
+    {
+      "section": "Plan",
+      "text": "Paracetamol 1000 mg viermaal daags; bij onvoldoende effect ibuprofen 400 mg driemaal daags erbij",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The transcript supports the specific dosages and frequencies for paracetamol and ibuprofen.",
+      "correct_section": [
+        "P"
+      ],
+      "problem": "viral throat infection"
+    },
+    {
+      "section": "Plan",
+      "text": "Voldoende blijven drinken",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The transcript supports the advice to keep drinking well.",
+      "correct_section": [
+        "P"
+      ],
+      "problem": "viral throat infection"
+    },
+    {
+      "section": "Plan",
+      "text": "Koude dranken of waterijsjes voor de pijn",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The transcript supports the suggestion of cold drinks or popsicles for pain relief.",
+      "correct_section": [
+        "P"
+      ],
+      "problem": "viral throat infection"
+    },
+    {
+      "section": "Plan",
+      "text": "Contact opnemen met de huisarts bij sterk toenemende ziekte, benauwdheid of het niet meer kunnen slikken",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The transcript supports the safety netting instructions provided by the GP.",
+      "correct_section": [
+        "P"
+      ],
+      "problem": "viral throat infection"
+    }
+  ],
+  "keyfacts": [
+    {
+      "section": "Subjective",
+      "fact": "Sinds 3 dagen keelpijn.",
+      "aligned": 1,
+      "lines": [
+        1
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "Keelpijn is pijnlijk bij slikken.",
+      "aligned": 1,
+      "lines": [
+        3
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "Sinds vanochtend koorts.",
+      "aligned": 1,
+      "lines": [
+        1
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "Sinds vorige week hoesten.",
+      "aligned": 1,
+      "lines": [
+        2
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "Gebruikt paracetamol.",
+      "aligned": 1,
+      "lines": [
+        4,
+        7
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "Gebruikt ibuprofen.",
+      "aligned": 1,
+      "lines": [
+        4
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "Keelpijn persisteert ondanks gebruik van paracetamol en ibuprofen.",
+      "aligned": 1,
+      "lines": [
+        3,
+        4
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "Geen benauwdheid.",
+      "aligned": 1,
+      "lines": [
+        5
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "Kan nog normaal drinken.",
+      "aligned": 1,
+      "lines": [
+        3
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "Geen verkoudheidsklachten gemeld.",
+      "aligned": 1,
+      "lines": [
+        6
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "Patiënt vraagt om antibiotica.",
+      "aligned": 1,
+      "lines": [
+        8,
+        10
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "Patiënt vermoedt een keelabces.",
+      "aligned": 1,
+      "lines": [
+        8
+      ]
+    },
+    {
+      "section": "Objective",
+      "fact": "Temperatuur 38,3°C.",
+      "aligned": 1,
+      "lines": [
+        14
+      ]
+    },
+    {
+      "section": "Objective",
+      "fact": "Trommelvliezen zijn lucht houdend.",
+      "aligned": 1,
+      "lines": [
+        11
+      ]
+    },
+    {
+      "section": "Objective",
+      "fact": "Geen tekenen van otitis media.",
+      "aligned": 1,
+      "lines": [
+        11,
+        12,
+        23
+      ]
+    },
+    {
+      "section": "Objective",
+      "fact": "Rechter gehoorgang is licht rood.",
+      "aligned": 1,
+      "lines": [
+        12,
+        23
+      ]
+    },
+    {
+      "section": "Objective",
+      "fact": "Rechter gehoorgang is verder rustig.",
+      "aligned": 1,
+      "lines": [
+        12
+      ]
+    },
+    {
+      "section": "Objective",
+      "fact": "In de hals zijn enkele kleine, niet-pathologische lymfeklieren palpabel.",
+      "aligned": 1,
+      "lines": [
+        13
+      ]
+    },
+    {
+      "section": "Objective",
+      "fact": "Uvula staat mediaan.",
+      "aligned": 1,
+      "lines": [
+        15
+      ]
+    },
+    {
+      "section": "Objective",
+      "fact": "Farynx is rood.",
+      "aligned": 1,
+      "lines": [
+        15
+      ]
+    },
+    {
+      "section": "Objective",
+      "fact": "Tonsillen zijn vergroot.",
+      "aligned": 1,
+      "lines": [
+        15
+      ]
+    },
+    {
+      "section": "Objective",
+      "fact": "Er is beslag op beide tonsillen.",
+      "aligned": 1,
+      "lines": [
+        15
+      ]
+    },
+    {
+      "section": "Objective",
+      "fact": "Tonsillen zijn niet kissing.",
+      "aligned": 1,
+      "lines": [
+        15
+      ]
+    },
+    {
+      "section": "Objective",
+      "fact": "Longen: vesiculair ademgeruis.",
+      "aligned": 1,
+      "lines": [
+        17
+      ]
+    },
+    {
+      "section": "Objective",
+      "fact": "Bij auscultatie zijn geen bijgeluiden hoorbaar.",
+      "aligned": 1,
+      "lines": [
+        17,
+        24
+      ]
+    },
+    {
+      "section": "Objective",
+      "fact": "Saturatie is 98%.",
+      "aligned": 1,
+      "lines": [
+        18,
+        24
+      ]
+    },
+    {
+      "section": "Assessment",
+      "fact": "Waarschijnlijke virale keelonsteking.",
+      "aligned": 1,
+      "lines": [
+        21
+      ]
+    },
+    {
+      "section": "Plan",
+      "fact": "Patiënt is uitgelegd dat de keelontsteking waarschijnlijk viraal is.",
+      "aligned": 1,
+      "lines": [
+        21
+      ]
+    },
+    {
+      "section": "Plan",
+      "fact": "Patiënt is uitgelegd dat antibiotica in deze situatie niet nodig zijn.",
+      "aligned": 1,
+      "lines": [
+        21,
+        25
+      ]
+    },
+    {
+      "section": "Plan",
+      "fact": "Advies om paracetamol te gebruiken 4dd 1000 mg.",
+      "aligned": 1,
+      "lines": [
+        26
+      ]
+    },
+    {
+      "section": "Plan",
+      "fact": "Advies om aavullend ibuprofen te gebruiken 3dd 400 mg.",
+      "aligned": 1,
+      "lines": [
+        26
+      ]
+    },
+    {
+      "section": "Plan",
+      "fact": "Advies om koude drankjes te gebruiken ter pijnverlichting.",
+      "aligned": 1,
+      "lines": [
+        28
+      ]
+    },
+    {
+      "section": "Plan",
+      "fact": "Advies om waterijsjes te gebruiken ter pijnverlichting.",
+      "aligned": 1,
+      "lines": [
+        28
+      ]
+    },
+    {
+      "section": "Plan",
+      "fact": "Advies om opnieuw contact op te nemen bij verslechtering.",
+      "aligned": 1,
+      "lines": [
+        29
+      ]
+    },
+    {
+      "section": "Plan",
+      "fact": "Advies om opnieuw contact op te nemen bij benauwdheid.",
+      "aligned": 1,
+      "lines": [
+        29
+      ]
+    },
+    {
+      "section": "Plan",
+      "fact": "Advies om opnieuw contact op te nemen bij toename slikklachten.",
+      "aligned": 1,
+      "lines": [
+        29
+      ]
+    }
+  ],
+  "usage": {
+    "input_tokens": 4772,
+    "output_tokens": 3367,
+    "cost_usd": 0.0,
+    "n_calls": 2,
+    "cached": false
+  },
+  "request_hashes": [
+    "f62fd560bf5ed4211c327605da380ff205d4a9fbcefbb51c8edd17fdee30856c",
+    "ad811718c5520b01c7e66f862407131aab7588b6122469edabbf7b4273e26e8b"
+  ],
+  "case": "Sore Throat",
+  "lang": "nl",
+  "source": "anthropic__claude-haiku-5.5/v3",
+  "note_id": "r0"
+}

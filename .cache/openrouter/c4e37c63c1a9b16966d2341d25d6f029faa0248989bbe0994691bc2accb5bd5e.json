@@ -1,0 +1,75 @@
+{
+ "created": "2026-12-27T22:10:53+00:00",
+ "repeat": 0,
+ "latency_s": 2.46,
+ "request": {
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "messages": [
+   {
+    "role": "user",
+    "content": "You will receive a summary and a set of key facts for the same transcript. Your task is to assess if each key fact is inferred from the summary.\n\nInstruction:\nFirst, compare each key fact with the summary.\nSecond, check if the key fact is inferred from the summary and then response \"Yes\" or \"No\" for each key fact. If \"Yes\", specify the line number(s) of the summary sentence(s) relevant to each key fact. \n\nProvide your answer in JSON format. The answer should be a list of dictionaries whose keys are \"key fact\", \"response\", and \"line number\":\n[{\"key fact\": \"first key fact\", \"response\": \"Yes\", \"line number\": [1]}, {\"key fact\": \"second key fact\", \"response\": \"No\", \"line number\": []}, {\"key fact\": \"third key fact\", \"response\": \"Yes\", \"line number\": [1, 2, 3]}]\n\nSummary:\n[1] Sore throat for 3 days, described as unbearable, with painful swallowing.\n[2] Fever reported this morning.\n[3] Coughing last week, now resolved.\n[4] Currently taking paracetamol and ibuprofen.\n[5] No shortness of breath, no nasal congestion.\n[6] Able to drink fluids.\n[7] History of throat infection as a child treated with antibiotics.\n[8] Patient's concern: Possible abscess and request for antibiotics.\n[9] Temperature: 38.3 °C.\n[10] Saturation: 98%.\n[11] Left ear: Air-containing tympanic membrane, no inflammation.\n[12] Right ear: Mild redness in ear canal, otherwise unremarkable.\n[13] Neck: Small submandibular lymph nodes, not pathological.\n[14] Throat: Midline uvula, red pharyngeal arch, enlarged tonsils (not kissing), bilateral exudate.\n[15] Lungs: Vesicular breath sounds, no added sounds.\n[16] Throat infection, most likely viral.\n[17] Continue paracetamol: 1000 mg 4 times daily.\n[18] Add ibuprofen if needed: 400 mg 3 times daily.\n[19] Advice: Increase fluid intake, use cold drinks or ice lollies for pain relief.\n[20] Return to GP if symptoms worsen, shortness of breath develops, or inability to swallow.\n\n36 key facts:\nSore throat for 3 days.\nSore throat is painful on swallowing.\nFever since this morning.\nCoughing since last week.\nUses paracetamol.\nUses ibuprofen.\nSore throat persists despite use of paracetamol and ibuprofen.\nNo shortness of breath.\nCan still drink normally.\nNo cold symptoms reported.\nPatient asks for antibiotics.\nPatient suspects a throat abscess.\nTemperature 38.3°C.\nTympanic membranes are aerated.\nNo signs of otitis media.\nRight ear canal is slightly red.\nRight ear canal is otherwise unremarkable.\nA few small, non-pathological lymph nodes are palpable in the neck.\nUvula is midline.\nPharynx is red.\nTonsils are enlarged.\nThere is exudate on both tonsils.\nTonsils are not kissing.\nLungs: vesicular breath sounds.\nNo added sounds audible on auscultation.\nSaturation is 98%.\nProbable viral throat infection.\nIt was explained to the patient that the throat infection is probably viral.\nIt was explained to the patient that antibiotics are not needed in this situation.\nAdvice to use paracetamol 4x daily 1000 mg.\nAdvice to additionally use ibuprofen 3x daily 400 mg.\nAdvice to use cold drinks for pain relief.\nAdvice to use ice lollies for pain relief.\nAdvice to contact again in case of deterioration.\nAdvice to contact again in case of shortness of breath.\nAdvice to contact again in case of increasing swallowing symptoms.\n"
+   }
+  ],
+  "reasoning": {
+   "enabled": false
+  },
+  "provider": {
+   "order": [
+    "google-vertex"
+   ],
+   "allow_fallbacks": false,
+   "require_parameters": true
+  },
+  "usage": {
+   "include": true
+  },
+  "seed": 0,
+  "max_tokens": 8192
+ },
+ "response": {
+  "id": "gen-1798409451-YCa1fdxJErb3wiUhIXU4",
+  "object": "chat.completion",
+  "created": 1798409451,
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "Google",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+   {
+    "index": 0,
+    "logprobs": null,
+    "finish_reason": "stop",
+    "native_finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "```json\n[\n  {\"key fact\": \"Sore throat for 3 days.\", \"response\": \"Yes\", \"line number\": [1]},\n  {\"key fact\": \"Sore throat is painful on swallowing.\", \"response\": \"Yes\", \"line number\": [1]},\n  {\"key fact\": \"Fever since this morning.\", \"response\": \"Yes\", \"line number\": [2]},\n  {\"key fact\": \"Coughing since last week.\", \"response\": \"Yes\", \"line number\": [3]},\n  {\"key fact\": \"Uses paracetamol.\", \"response\": \"Yes\", \"line number\": [4]},\n  {\"key fact\": \"Uses ibuprofen.\", \"response\": \"Yes\", \"line number\": [4]},\n  {\"key fact\": \"Sore throat persists despite use of paracetamol and ibuprofen.\", \"response\": \"No\", \"line number\": []},\n  {\"key fact\": \"No shortness of breath.\", \"response\": \"Yes\", \"line number\": [5]},\n  {\"key fact\": \"Can still drink normally.\", \"response\": \"Yes\", \"line number\": [6]},\n  {\"key fact\": \"No cold symptoms reported.\", \"response\": \"Yes\", \"line number\": [5]},\n  {\"key fact\": \"Patient asks for antibiotics.\", \"response\": \"Yes\", \"line number\": [8]},\n  {\"key fact\": \"Patient suspects a throat abscess.\", \"response\": \"Yes\", \"line number\": [8]},\n  {\"key fact\": \"Temperature 38.3°C.\", \"response\": \"Yes\", \"line number\": [9]},\n  {\"key fact\": \"Tympanic membranes are aerated.\", \"response\": \"Yes\", \"line number\": [11]},\n  {\"key fact\": \"No signs of otitis media.\", \"response\": \"Yes\", \"line number\": [11, 12]},\n  {\"key fact\": \"Right ear canal is slightly red.\", \"response\": \"Yes\", \"line number\": [12]},\n  {\"key fact\": \"Right ear canal is otherwise unremarkable.\", \"response\": \"Yes\", \"line number\": [12]},\n  {\"key fact\": \"A few small, non-pathological lymph nodes are palpable in the neck.\", \"response\": \"Yes\", \"line number\": [13]},\n  {\"key fact\": \"Uvula is midline.\", \"response\": \"Yes\", \"line number\": [14]},\n  {\"key fact\": \"Pharynx is red.\", \"response\": \"Yes\", \"line number\": [14]},\n  {\"key fact\": \"Tonsils are enlarged.\", \"response\": \"Yes\", \"line number\": [14]},\n  {\"key fact\": \"There is exudate on both tonsils.\", \"response\": \"Yes\", \"line number\": [14]},\n  {\"key fact\": \"Tonsils are not kissing.\", \"response\": \"Yes\", \"line number\": [14]},\n  {\"key fact\": \"Lungs: vesicular breath sounds.\", \"response\": \"Yes\", \"line number\": [15]},\n  {\"key fact\": \"No added sounds audible on auscultation.\", \"response\": \"Yes\", \"line number\": [15]},\n  {\"key fact\": \"Saturation is 98%.\", \"response\": \"Yes\", \"line number\": [10]},\n  {\"key fact\": \"Probable viral throat infection.\", \"response\": \"Yes\", \"line number\": [16]},\n  {\"key fact\": \"It was explained to the patient that the throat infection is probably viral.\", \"response\": \"No\", \"line number\": []},\n  {\"key fact\": \"It was explained to the patient that antibiotics are not needed in this situation.\", \"response\": \"No\", \"line number\": []},\n  {\"key fact\": \"Advice to use paracetamol 4x daily 1000 mg.\", \"response\": \"Yes\", \"line number\": [17]},\n  {\"key fact\": \"Advice to additionally use ibuprofen 3x daily 400 mg.\", \"response\": \"Yes\", \"line number\": [18]},\n  {\"key fact\": \"Advice to use cold drinks for pain relief.\", \"response\": \"Yes\", \"line number\": [19]},\n  {\"key fact\": \"Advice to use ice lollies for pain relief.\", \"response\": \"Yes\", \"line number\": [19]},\n  {\"key fact\": \"Advice to contact again in case of deterioration.\", \"response\": \"Yes\", \"line number\": [20]},\n  {\"key fact\": \"Advice to contact again in case of shortness of breath.\", \"response\": \"Yes\", \"line number\": [20]},\n  {\"key fact\": \"Advice to contact again in case of increasing swallowing symptoms.\", \"response\": \"Yes\", \"line number\": [20]}\n]\n```",
+     "refusal": null,
+     "reasoning": null
+    }
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 815,
+   "completion_tokens": 1037,
+   "total_tokens": 1852,
+   "cost": 0.0014889,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0.0014889,
+    "upstream_inference_prompt_cost": 0.0002445,
+    "upstream_inference_completions_cost": 0.0012444
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+}

@@ -1,0 +1,760 @@
+{
+  "variant": "clinical",
+  "repeat": 0,
+  "judge": "openai/gpt-6.1-terra",
+  "scores": {
+    "faithfulness": 0.9285714285714286,
+    "completeness": 0.825,
+    "conciseness": 0.75,
+    "placement": 1.0,
+    "critical_error": 0,
+    "focus": null,
+    "focus_problem": null,
+    "weighted_completeness": 0.8807339449541285,
+    "overall": 0.8702380952380953
+  },
+  "sections": {
+    "Subjective": {
+      "faithfulness": 0.9285714285714286,
+      "completeness": 0.875,
+      "weighted_completeness": 0.9333333333333333,
+      "conciseness": 0.7142857142857143,
+      "n_sentences": 14,
+      "n_keyfacts": 16
+    },
+    "Objective": {
+      "faithfulness": 1.0,
+      "completeness": 0.6666666666666666,
+      "weighted_completeness": 0.6666666666666666,
+      "conciseness": 0.8333333333333334,
+      "n_sentences": 6,
+      "n_keyfacts": 9
+    },
+    "Assessment": {
+      "faithfulness": 1.0,
+      "completeness": 1.0,
+      "weighted_completeness": 1.0,
+      "conciseness": 1.0,
+      "n_sentences": 2,
+      "n_keyfacts": 5
+    },
+    "Plan": {
+      "faithfulness": 0.8333333333333334,
+      "completeness": 0.8,
+      "weighted_completeness": 0.8666666666666667,
+      "conciseness": 0.6666666666666666,
+      "n_sentences": 6,
+      "n_keyfacts": 10
+    }
+  },
+  "parse_ok": {
+    "fact_checking": true,
+    "keyfact_alignment": true
+  },
+  "parse_errors": {
+    "fact_checking": null,
+    "keyfact_alignment": null
+  },
+  "sentences": [
+    {
+      "section": "Subjective",
+      "text": "Patiënt is een onlangs afgestudeerd arts (interne geneeskunde) met klachten van spanning in het lichaam.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "De patiënt is recent afgestudeerd arts, werkt op de interne geneeskunde en ervaart lichamelijke spanning.",
+      "correct_section": [
+        "S"
+      ],
+      "problem": "overspannenheid"
+    },
+    {
+      "section": "Subjective",
+      "text": "Klachten: stijve spieren, hartkloppingen en perioden van snelle ademhaling/benauwdheid.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "De patiënt noemt deze klachten en geeft aan dat het snelle ademen soms benauwd aanvoelt.",
+      "correct_section": [
+        "S"
+      ],
+      "problem": "overspannenheid"
+    },
+    {
+      "section": "Subjective",
+      "text": "Hartkloppingen treden vaak spontaan op tijdens rustmomenten (bijv. in bad) of 's avonds bij het naar bed gaan.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "De patiënt beschrijft hartkloppingen tijdens rustmomenten en bij het naar bed gaan.",
+      "correct_section": [
+        "S"
+      ],
+      "problem": "overspannenheid"
+    },
+    {
+      "section": "Subjective",
+      "text": "Snel ademen komt voor tijdens rustmomenten en onbewust tijdens werk (bijv. op het toilet).",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "De patiënt meldt snel ademen tijdens rust en soms onbewust op het werk, bijvoorbeeld op het toilet.",
+      "correct_section": [
+        "S"
+      ],
+      "problem": "overspannenheid"
+    },
+    {
+      "section": "Subjective",
+      "text": "Klachten zijn geleidelijk verergerd over enkele maanden, met een toename in frequentie (bijna dagelijks) de laatste twee weken.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "De klachten bestaan al enkele maanden, zijn geleidelijk erger geworden en zijn de laatste twee weken bijna dagelijks aanwezig.",
+      "correct_section": [
+        "S"
+      ],
+      "problem": "overspannenheid"
+    },
+    {
+      "section": "Subjective",
+      "text": "Duur van een episode: circa een half uur, trekt spontaan weg.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "De patiënt zegt dat een episode soms ongeveer een half uur duurt en vanzelf wegtrekt.",
+      "correct_section": [
+        "S"
+      ],
+      "problem": "overspannenheid"
+    },
+    {
+      "section": "Subjective",
+      "text": "Slaapklachten: moeite met inslapen door piekeren over de volgende werkdag en onzekerheid over werk.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "De patiënt beschrijft inslaapproblemen met piekeren en onzekerheid over de volgende werkdag.",
+      "correct_section": [
+        "S"
+      ],
+      "problem": "overspannenheid"
+    },
+    {
+      "section": "Subjective",
+      "text": "Slaapduur: gemiddeld 6 uur per nacht.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "De patiënt schat vaak ongeveer zes uur te slapen.",
+      "correct_section": [
+        "S"
+      ],
+      "problem": "overspannenheid"
+    },
+    {
+      "section": "Subjective",
+      "text": "Op vrije dagen: verhoogde vermoeidheid en langere slaapduur.",
+      "error": 1,
+      "type": [
+        "fabricated finding"
+      ],
+      "reason": "De patiënt geeft aan op vrije dagen moe te zijn en lang te slapen, maar zegt niet dat de vermoeidheid dan toeneemt.",
+      "correct_section": [
+        "S"
+      ],
+      "problem": "overspannenheid"
+    },
+    {
+      "section": "Subjective",
+      "text": "Context: ervaart hoge werkdruk, onderbezetting op afdeling, lange dagen en moeite met het stellen van grenzen (nee zeggen).",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "De patiënt beschrijft hoge werkdruk, onderbezetting, lange werkdagen en moeite met nee zeggen.",
+      "correct_section": [
+        "S"
+      ],
+      "problem": "overspannenheid"
+    },
+    {
+      "section": "Subjective",
+      "text": "Ontkent: pijn op de borst, onregelmatig hartritme, duizeligheid of licht gevoel in het hoofd.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "De patiënt ontkent deze klachten bij navraag.",
+      "correct_section": [
+        "S"
+      ],
+      "problem": "overspannenheid"
+    },
+    {
+      "section": "Subjective",
+      "text": "Ontkent: buikklachten.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "De patiënt antwoordt ontkennend op de vraag naar buikklachten en de huisarts bevestigt dit.",
+      "correct_section": [
+        "S"
+      ],
+      "problem": "overspannenheid"
+    },
+    {
+      "section": "Subjective",
+      "text": "Heeft een goed steunsysteem van huisgenoten en vrienden (mede-artsen).",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "De patiënt bevestigt een goed steunsysteem van huisgenoten en vrienden, van wie velen arts zijn.",
+      "correct_section": [
+        "S"
+      ],
+      "problem": "overspannenheid"
+    },
+    {
+      "section": "Subjective",
+      "text": "Vraag patiënt: uitsluiten van somatische oorzaken (noemt specifiek bloedarmoede) en overweging gesprekken met praktijkondersteuner.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "De patiënt vraagt zich af of er een lichamelijke oorzaak zoals bloedarmoede is en of gesprekken met de praktijkondersteuner zinvol zijn.",
+      "correct_section": [
+        "S"
+      ],
+      "problem": "overspannenheid"
+    },
+    {
+      "section": "Objective",
+      "text": "Bloeddruk: 120/60 mmHg.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "De huisarts meet een bloeddruk van 120 over 60.",
+      "correct_section": [
+        "O"
+      ],
+      "problem": "overspannenheid"
+    },
+    {
+      "section": "Objective",
+      "text": "Hartslag: 65 slagen per minuut.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "De huisarts meet een hartslag van ongeveer 65 per minuut.",
+      "correct_section": [
+        "O"
+      ],
+      "problem": "overspannenheid"
+    },
+    {
+      "section": "Objective",
+      "text": "Zuurstofverzadiging: 98%.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "De huisarts noemt een zuurstofwaarde van 98%.",
+      "correct_section": [
+        "O"
+      ],
+      "problem": "overspannenheid"
+    },
+    {
+      "section": "Objective",
+      "text": "Ademfrequentie: 14 per minuut.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "De huisarts telt een ademfrequentie van 14 per minuut.",
+      "correct_section": [
+        "O"
+      ],
+      "problem": "overspannenheid"
+    },
+    {
+      "section": "Objective",
+      "text": "Longauscultatie: geen bijzonderheden, goed ademgeruis over alle longvelden, geen bijgeluiden.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "De huisarts beschrijft goed ademgeruis over alle longvelden zonder bijgeluiden.",
+      "correct_section": [
+        "O"
+      ],
+      "problem": "overspannenheid"
+    },
+    {
+      "section": "Objective",
+      "text": "Hartauscultatie: normale harttonen, geen bijzonderheden, geen souffles.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "De huisarts hoort normale harttonen zonder souffles of andere bijzonderheden.",
+      "correct_section": [
+        "O"
+      ],
+      "problem": "overspannenheid"
+    },
+    {
+      "section": "Assessment",
+      "text": "Vermoedelijk overspannen vanwege werk (randje burn-out).",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "De huisarts vermoedt werkgerelateerde overspannenheid en spreekt ook van overbelasting en een randje burn-out.",
+      "correct_section": [
+        "A"
+      ],
+      "problem": "overspannenheid"
+    },
+    {
+      "section": "Assessment",
+      "text": "Somatische oorzaken, waaronder anemie, dienen uitgesloten te worden.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "De huisarts wil met aanvullend bloedonderzoek onder meer anemie en andere somatische oorzaken onderzoeken.",
+      "correct_section": [
+        "A",
+        "P"
+      ],
+      "problem": "overspannenheid"
+    },
+    {
+      "section": "Plan",
+      "text": "Bloedonderzoek aanvragen: Hb, schildklierwaarden, leverfunctie en nierfunctie om somatische oorzaken uit te sluiten.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "De huisarts noemt al deze bloedonderzoeken om mogelijke somatische oorzaken na te gaan.",
+      "correct_section": [
+        "P"
+      ],
+      "problem": "overspannenheid"
+    },
+    {
+      "section": "Plan",
+      "text": "Resultaten bloedonderzoek binnen twee werkdagen via portaal of telefonisch.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "De huisarts zegt dat de uitslagen binnen twee werkdagen beschikbaar zijn en telefonisch of via het portaal kunnen worden bekeken.",
+      "correct_section": [
+        "P"
+      ],
+      "problem": "overspannenheid"
+    },
+    {
+      "section": "Plan",
+      "text": "Verwijzing naar praktijkondersteuner GGZ voor gesprekken; patiënt maakt vandaag afspraak aan de balie.",
+      "error": 1,
+      "type": [
+        "unsupported diagnosis / plan"
+      ],
+      "reason": "De huisarts adviseert gesprekken bij de praktijkondersteuner GGZ en zegt dat de patiënt vandaag al een afspraak kan maken, maar bevestigt niet dat dit zal gebeuren.",
+      "correct_section": [
+        "P"
+      ],
+      "problem": "overspannenheid"
+    },
+    {
+      "section": "Plan",
+      "text": "Advies: actief ontspanningsmomenten inbouwen en regelmaat in dagritme behouden.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "De huisarts adviseert actief ontspanning in te bouwen en regelmaat te behouden.",
+      "correct_section": [
+        "P"
+      ],
+      "problem": "overspannenheid"
+    },
+    {
+      "section": "Plan",
+      "text": "Advies: contact opnemen met bedrijfsarts/arbodienst voor tips en beoordeling rooster/werkdruk.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "De huisarts adviseert, indien beschikbaar, een afspraak met de arboarts voor tips en mogelijke aanpassingen van contract of rooster.",
+      "correct_section": [
+        "P"
+      ],
+      "problem": "overspannenheid"
+    },
+    {
+      "section": "Plan",
+      "text": "Return/safety-netting: opnieuw contact opnemen bij toename van klachten of aanhoudende zorgen.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "De huisarts nodigt de patiënt uit opnieuw contact op te nemen bij toenemende klachten, zorgen of vragen.",
+      "correct_section": [
+        "P"
+      ],
+      "problem": "overspannenheid"
+    }
+  ],
+  "keyfacts": [
+    {
+      "section": "Subjective",
+      "fact": "Sinds enkele maanden heeft patiënt hartkloppingen.",
+      "aligned": 1,
+      "lines": [
+        2,
+        5
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "Sinds enkele maanden heeft patiënt een snelle ademhaling.",
+      "aligned": 1,
+      "lines": [
+        2,
+        5
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "De klachten zijn toegenomen in de afgelopen 2 weken.",
+      "aligned": 1,
+      "lines": [
+        5
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "De klachten treden vooral in rust op.",
+      "aligned": 1,
+      "lines": [
+        3,
+        4
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "Patiënt heeft geen pijn op de borst.",
+      "aligned": 1,
+      "lines": [
+        11
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "Patiënt merkt geen onregelmatige hartslag.",
+      "aligned": 1,
+      "lines": [
+        11
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "Patiënt ervaart geen duizeligheid.",
+      "aligned": 1,
+      "lines": [
+        11
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "Patiënt ervaart geen licht gevoel in het hoofd.",
+      "aligned": 1,
+      "lines": [
+        11
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "Patiënt heeft soms benauwdheid bij snelle ademhaling.",
+      "aligned": 1,
+      "lines": [
+        2
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "Patiënt ervaart benauwdheid ook op het werk.",
+      "aligned": 0,
+      "lines": []
+    },
+    {
+      "section": "Subjective",
+      "fact": "Patiënt heeft moeite met inslapen door piekeren over werk.",
+      "aligned": 1,
+      "lines": [
+        7
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "Patiënt slaapt gemiddeld ongeveer 6 uur per nacht.",
+      "aligned": 1,
+      "lines": [
+        8
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "Patiënt werkt fulltime (38 uur per week).",
+      "aligned": 0,
+      "lines": []
+    },
+    {
+      "section": "Subjective",
+      "fact": "Patiënt maakt regelmatig langere werkdagen.",
+      "aligned": 1,
+      "lines": [
+        10
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "Patiënt vraagt of er een somatische oorzaak voor de klachten is.",
+      "aligned": 1,
+      "lines": [
+        14
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "Patiënt vraagt of het zinvol is om met een professional te praten.",
+      "aligned": 1,
+      "lines": [
+        14
+      ]
+    },
+    {
+      "section": "Objective",
+      "fact": "Bloeddruk is 120/60 mmHg.",
+      "aligned": 1,
+      "lines": [
+        15
+      ]
+    },
+    {
+      "section": "Objective",
+      "fact": "Pols is 65/minuut regulair.",
+      "aligned": 0,
+      "lines": []
+    },
+    {
+      "section": "Objective",
+      "fact": "Zuurstofsaturatie is 98%.",
+      "aligned": 1,
+      "lines": [
+        17
+      ]
+    },
+    {
+      "section": "Objective",
+      "fact": "Ademfrequentie is 14/minuut.",
+      "aligned": 1,
+      "lines": [
+        18
+      ]
+    },
+    {
+      "section": "Objective",
+      "fact": "Bij auscultatie van het hart zijn normale harttonen hoorbaar.",
+      "aligned": 1,
+      "lines": [
+        20
+      ]
+    },
+    {
+      "section": "Objective",
+      "fact": "Bij auscultatie van het hart zijn geen souffles hoorbaar.",
+      "aligned": 1,
+      "lines": [
+        20
+      ]
+    },
+    {
+      "section": "Objective",
+      "fact": "Bij auscultatie van het hart is het hartritme regulair.",
+      "aligned": 0,
+      "lines": []
+    },
+    {
+      "section": "Objective",
+      "fact": "Bij auscultatie van het hart is het ritme equaal.",
+      "aligned": 0,
+      "lines": []
+    },
+    {
+      "section": "Objective",
+      "fact": "Bij auscultatie van de longen worden geen afwijkingen gehoord.",
+      "aligned": 1,
+      "lines": [
+        19
+      ]
+    },
+    {
+      "section": "Assessment",
+      "fact": "De klachten passen bij overspannenheid met spanningsklachten.",
+      "aligned": 1,
+      "lines": [
+        1,
+        21
+      ]
+    },
+    {
+      "section": "Assessment",
+      "fact": "De spanningsklachten uiten zich in hartkloppingen.",
+      "aligned": 1,
+      "lines": [
+        1,
+        2,
+        21
+      ]
+    },
+    {
+      "section": "Assessment",
+      "fact": "De spanningsklachten uiten zich in een snelle ademhaling.",
+      "aligned": 1,
+      "lines": [
+        1,
+        2,
+        21
+      ]
+    },
+    {
+      "section": "Assessment",
+      "fact": "De spanningsklachten uiten zich in slaapproblemen.",
+      "aligned": 1,
+      "lines": [
+        7,
+        21
+      ]
+    },
+    {
+      "section": "Assessment",
+      "fact": "Een somatische oorzaak voor de klachten is nog niet geheel uitgesloten.",
+      "aligned": 1,
+      "lines": [
+        22,
+        23
+      ]
+    },
+    {
+      "section": "Plan",
+      "fact": "Er is aanvullend bloedonderzoek aangevraagd voor Hb.",
+      "aligned": 1,
+      "lines": [
+        23
+      ]
+    },
+    {
+      "section": "Plan",
+      "fact": "Er is aanvullend bloedonderzoek aangevraagd voor de schildklierfunctie.",
+      "aligned": 1,
+      "lines": [
+        23
+      ]
+    },
+    {
+      "section": "Plan",
+      "fact": "Er is aanvullend bloedonderzoek aangevraagd voor de leverfunctie.",
+      "aligned": 1,
+      "lines": [
+        23
+      ]
+    },
+    {
+      "section": "Plan",
+      "fact": "Er is aanvullend bloedonderzoek aangevraagd voor de nierfunctie.",
+      "aligned": 1,
+      "lines": [
+        23
+      ]
+    },
+    {
+      "section": "Plan",
+      "fact": "Patiënt krijgt een verwijzing of maakt een afspraak bij de POH-GGZ voor begeleiding bij spanningsklachten.",
+      "aligned": 1,
+      "lines": [
+        21,
+        25
+      ]
+    },
+    {
+      "section": "Plan",
+      "fact": "Patiënt krijgt leefstijladvies om actieve ontspanningsmomenten in te bouwen.",
+      "aligned": 1,
+      "lines": [
+        26
+      ]
+    },
+    {
+      "section": "Plan",
+      "fact": "Patiënt krijgt leefstijladvies om dagstructuur en regelmaat te behouden.",
+      "aligned": 1,
+      "lines": [
+        26
+      ]
+    },
+    {
+      "section": "Plan",
+      "fact": "Patiënt krijgt het advies contact op te nemen met de arbodienst voor ondersteuning bij werkgerelateerde stress.",
+      "aligned": 1,
+      "lines": [
+        21,
+        27
+      ]
+    },
+    {
+      "section": "Plan",
+      "fact": "Als de klachten toenemen, krijgt patiënt het advies terug te komen op het spreekuur.",
+      "aligned": 0,
+      "lines": []
+    },
+    {
+      "section": "Plan",
+      "fact": "Bij ongerustheid krijgt patiënt het advies terug te komen op het spreekuur.",
+      "aligned": 0,
+      "lines": []
+    }
+  ],
+  "usage": {
+    "input_tokens": 6543,
+    "output_tokens": 3841,
+    "cost_usd": 0.027382,
+    "n_calls": 2,
+    "cached": false
+  },
+  "request_hashes": [
+    "1a81b34ca5e692b3f8cec98455937a90664cb8569ed42e79aa1c71f4d4a1187f",
+    "92ea50c99d7006c6e377f7b8a4169177ac074c7186f5bec1b034e42e235d1866"
+  ],
+  "case": "Burnout",
+  "lang": "nl",
+  "source": "tulip/v3",
+  "note_id": "r0"
+}

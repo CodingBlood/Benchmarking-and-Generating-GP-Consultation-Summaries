@@ -1,0 +1,668 @@
+{
+  "variant": "clinical",
+  "repeat": 0,
+  "judge": "deepseek/deepseek-v4.1-flash-1017",
+  "scores": {
+    "faithfulness": 1.0,
+    "completeness": 0.9,
+    "conciseness": 0.9523809523809523,
+    "placement": 1.0,
+    "critical_error": 0,
+    "focus": null,
+    "focus_problem": null,
+    "weighted_completeness": 0.9279279279279279,
+    "overall": 0.9636574074074074
+  },
+  "sections": {
+    "Subjective": {
+      "faithfulness": 1.0,
+      "completeness": 0.875,
+      "weighted_completeness": 0.9111111111111111,
+      "conciseness": 0.875,
+      "n_sentences": 8,
+      "n_keyfacts": 16
+    },
+    "Objective": {
+      "faithfulness": 1.0,
+      "completeness": 0.7777777777777778,
+      "weighted_completeness": 0.7777777777777778,
+      "conciseness": 1.0,
+      "n_sentences": 6,
+      "n_keyfacts": 9
+    },
+    "Assessment": {
+      "faithfulness": 1.0,
+      "completeness": 1.0,
+      "weighted_completeness": 1.0,
+      "conciseness": 1.0,
+      "n_sentences": 1,
+      "n_keyfacts": 5
+    },
+    "Plan": {
+      "faithfulness": 1.0,
+      "completeness": 1.0,
+      "weighted_completeness": 1.0,
+      "conciseness": 1.0,
+      "n_sentences": 6,
+      "n_keyfacts": 10
+    }
+  },
+  "parse_ok": {
+    "fact_checking": true,
+    "keyfact_alignment": true
+  },
+  "parse_errors": {
+    "fact_checking": null,
+    "keyfact_alignment": null
+  },
+  "sentences": [
+    {
+      "section": "Subjective",
+      "text": "Palpitations and fast breathing for several months, increasing in frequency to almost daily over the last two weeks.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The transcript states palpitations and fast breathing for a few months, now daily over the last two weeks, consistent with the summary.",
+      "correct_section": [
+        "S"
+      ],
+      "problem": "stress-related symptoms"
+    },
+    {
+      "section": "Subjective",
+      "text": "Symptoms occur spontaneously, often during moments of rest (e.g., taking a bath) or at work (e.g., in the toilet).",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The transcript describes palpitations in the bath and fast breathing on the toilet at work, and explicitly notes symptoms can come on spontaneously.",
+      "correct_section": [
+        "S"
+      ],
+      "problem": "stress-related symptoms"
+    },
+    {
+      "section": "Subjective",
+      "text": "Reports heart pounding felt in the neck and shortness of breath.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The transcript mentions feeling the heartbeat through in the neck and episodes of fast breathing that can feel breathless.",
+      "correct_section": [
+        "S"
+      ],
+      "problem": "stress-related symptoms"
+    },
+    {
+      "section": "Subjective",
+      "text": "No chest pain, irregular heartbeat, dizziness, or light-headedness.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The transcript explicitly denies chest pain, irregular heartbeat, and dizziness/light-headedness.",
+      "correct_section": [
+        "S",
+        "O"
+      ],
+      "problem": "stress-related symptoms"
+    },
+    {
+      "section": "Subjective",
+      "text": "Difficulty falling asleep due to ruminating and worrying about the next workday; sleeps approximately 6 hours per night.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The transcript describes problems falling asleep due to worrying about the next day and a usual sleep of about six hours.",
+      "correct_section": [
+        "S"
+      ],
+      "problem": "stress-related symptoms"
+    },
+    {
+      "section": "Subjective",
+      "text": "Reports high work stress as a newly qualified doctor in internal medicine due to understaffing and long hours.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The transcript states she is a newly qualified doctor in internal medicine with understaffing, long days, and extra shifts.",
+      "correct_section": [
+        "S"
+      ],
+      "problem": "stress-related symptoms"
+    },
+    {
+      "section": "Subjective",
+      "text": "Describes difficulty saying no to extra shifts and feelings of guilt.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The transcript describes difficulty saying no and feeling guilty about leaving colleagues with work.",
+      "correct_section": [
+        "S"
+      ],
+      "problem": "stress-related symptoms"
+    },
+    {
+      "section": "Subjective",
+      "text": "Patient's request: Rule out somatic causes (e.g., anaemia) and advice on professional support.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The transcript shows the patient asking whether a somatic cause like anaemia could underlie symptoms and whether it would be sensible to talk to a professional/practice nurse.",
+      "correct_section": [
+        "S"
+      ],
+      "problem": "stress-related symptoms"
+    },
+    {
+      "section": "Objective",
+      "text": "Blood pressure: 120/60 mmHg.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The transcript reports blood pressure 120 over 60.",
+      "correct_section": [
+        "O"
+      ],
+      "problem": "stress-related symptoms"
+    },
+    {
+      "section": "Objective",
+      "text": "Heart rate: 65 bpm.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The transcript reports heart rate around 65 per minute.",
+      "correct_section": [
+        "O"
+      ],
+      "problem": "stress-related symptoms"
+    },
+    {
+      "section": "Objective",
+      "text": "Oxygen saturation: 98%.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The transcript reports oxygen saturation of 98%.",
+      "correct_section": [
+        "O"
+      ],
+      "problem": "stress-related symptoms"
+    },
+    {
+      "section": "Objective",
+      "text": "Respiratory rate: 14 breaths per minute.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The transcript reports breathing at 14 per minute.",
+      "correct_section": [
+        "O"
+      ],
+      "problem": "stress-related symptoms"
+    },
+    {
+      "section": "Objective",
+      "text": "Lungs: Normal breath sounds throughout all fields, no added sounds.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The transcript states good breath sounds over all lung fields with no added sounds.",
+      "correct_section": [
+        "O"
+      ],
+      "problem": "stress-related symptoms"
+    },
+    {
+      "section": "Objective",
+      "text": "Heart: Normal heart sounds, no murmurs.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The transcript states normal heart sounds with no murmurs.",
+      "correct_section": [
+        "O"
+      ],
+      "problem": "stress-related symptoms"
+    },
+    {
+      "section": "Assessment",
+      "text": "Overstrained due to work, borderline burnout",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The GP said the patient may be a bit overstrained because of work and referred to a period of overload/borderline burnout, which matches the summary.",
+      "correct_section": [
+        "A"
+      ],
+      "problem": "stress-related symptoms"
+    },
+    {
+      "section": "Plan",
+      "text": "Blood tests: Hb, thyroid levels, liver function, and kidney function.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The transcript lists blood tests for Hb, thyroid, liver, and kidney function.",
+      "correct_section": [
+        "P"
+      ],
+      "problem": "stress-related symptoms"
+    },
+    {
+      "section": "Plan",
+      "text": "Results available within two working days via phone or online portal.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The transcript states results within two working days and that the patient can call the practice or view them in the online portal.",
+      "correct_section": [
+        "P"
+      ],
+      "problem": "stress-related symptoms"
+    },
+    {
+      "section": "Plan",
+      "text": "Referral to mental health practice nurse for support; appointment to be made at front desk today.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The transcript advises an appointment with the mental health practice nurse, which can be made at the front desk today.",
+      "correct_section": [
+        "P"
+      ],
+      "problem": "stress-related symptoms"
+    },
+    {
+      "section": "Plan",
+      "text": "Advice to actively incorporate relaxation moments and maintain regular daily routines.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The transcript advises actively building in moments of relaxation and keeping regularity in daily life.",
+      "correct_section": [
+        "P"
+      ],
+      "problem": "stress-related symptoms"
+    },
+    {
+      "section": "Plan",
+      "text": "Suggestion to consult the hospital's occupational health physician regarding rosters and workload.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The transcript suggests making an appointment with the occupational health physician to discuss rosters/contract and workload.",
+      "correct_section": [
+        "P"
+      ],
+      "problem": "stress-related symptoms"
+    },
+    {
+      "section": "Plan",
+      "text": "Safety-net: Return to GP if symptoms worsen or worries persist.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The transcript advises returning to the GP if symptoms worsen or worries/questions persist.",
+      "correct_section": [
+        "P"
+      ],
+      "problem": "stress-related symptoms"
+    }
+  ],
+  "keyfacts": [
+    {
+      "section": "Subjective",
+      "fact": "The patient has had palpitations for several months.",
+      "aligned": 1,
+      "lines": [
+        1
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "The patient has had rapid breathing for several months.",
+      "aligned": 1,
+      "lines": [
+        1
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "The symptoms have increased in the past 2 weeks.",
+      "aligned": 1,
+      "lines": [
+        1
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "The symptoms occur mainly at rest.",
+      "aligned": 1,
+      "lines": [
+        2
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "The patient has no chest pain.",
+      "aligned": 1,
+      "lines": [
+        4
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "The patient notices no irregular heartbeat.",
+      "aligned": 1,
+      "lines": [
+        4
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "The patient experiences no dizziness.",
+      "aligned": 1,
+      "lines": [
+        4
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "The patient experiences no light-headedness.",
+      "aligned": 1,
+      "lines": [
+        4
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "The patient sometimes has shortness of breath with rapid breathing.",
+      "aligned": 1,
+      "lines": [
+        3
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "The patient also experiences shortness of breath at work.",
+      "aligned": 0,
+      "lines": []
+    },
+    {
+      "section": "Subjective",
+      "fact": "The patient has difficulty falling asleep due to worrying about work.",
+      "aligned": 1,
+      "lines": [
+        5
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "The patient sleeps on average about 6 hours per night.",
+      "aligned": 1,
+      "lines": [
+        5
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "The patient works full-time (38 hours per week).",
+      "aligned": 0,
+      "lines": []
+    },
+    {
+      "section": "Subjective",
+      "fact": "The patient regularly works longer days.",
+      "aligned": 1,
+      "lines": [
+        6
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "The patient asks whether there is a somatic cause for the symptoms.",
+      "aligned": 1,
+      "lines": [
+        8
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "The patient asks whether it is worthwhile to talk to a professional.",
+      "aligned": 1,
+      "lines": [
+        8
+      ]
+    },
+    {
+      "section": "Objective",
+      "fact": "Blood pressure is 120/60 mmHg.",
+      "aligned": 1,
+      "lines": [
+        9
+      ]
+    },
+    {
+      "section": "Objective",
+      "fact": "Pulse is 65/minute, regular.",
+      "aligned": 1,
+      "lines": [
+        10
+      ]
+    },
+    {
+      "section": "Objective",
+      "fact": "Oxygen saturation is 98%.",
+      "aligned": 1,
+      "lines": [
+        11
+      ]
+    },
+    {
+      "section": "Objective",
+      "fact": "Respiratory rate is 14/minute.",
+      "aligned": 1,
+      "lines": [
+        12
+      ]
+    },
+    {
+      "section": "Objective",
+      "fact": "On auscultation of the heart, normal heart sounds are heard.",
+      "aligned": 1,
+      "lines": [
+        14
+      ]
+    },
+    {
+      "section": "Objective",
+      "fact": "On auscultation of the heart, no murmurs are heard.",
+      "aligned": 1,
+      "lines": [
+        14
+      ]
+    },
+    {
+      "section": "Objective",
+      "fact": "On auscultation of the heart, the heart rhythm is regular.",
+      "aligned": 0,
+      "lines": []
+    },
+    {
+      "section": "Objective",
+      "fact": "On auscultation of the heart, the rhythm is equal.",
+      "aligned": 0,
+      "lines": []
+    },
+    {
+      "section": "Objective",
+      "fact": "On auscultation of the lungs, no abnormalities are heard.",
+      "aligned": 1,
+      "lines": [
+        13
+      ]
+    },
+    {
+      "section": "Assessment",
+      "fact": "The symptoms are consistent with overstrain with stress-related symptoms.",
+      "aligned": 1,
+      "lines": [
+        15
+      ]
+    },
+    {
+      "section": "Assessment",
+      "fact": "The stress-related symptoms manifest as palpitations.",
+      "aligned": 1,
+      "lines": [
+        1,
+        15
+      ]
+    },
+    {
+      "section": "Assessment",
+      "fact": "The stress-related symptoms manifest as rapid breathing.",
+      "aligned": 1,
+      "lines": [
+        1,
+        15
+      ]
+    },
+    {
+      "section": "Assessment",
+      "fact": "The stress-related symptoms manifest as sleep problems.",
+      "aligned": 1,
+      "lines": [
+        5,
+        15
+      ]
+    },
+    {
+      "section": "Assessment",
+      "fact": "A somatic cause for the symptoms has not yet been fully ruled out.",
+      "aligned": 1,
+      "lines": [
+        8,
+        16,
+        17
+      ]
+    },
+    {
+      "section": "Plan",
+      "fact": "Additional blood tests have been requested for Hb.",
+      "aligned": 1,
+      "lines": [
+        16
+      ]
+    },
+    {
+      "section": "Plan",
+      "fact": "Additional blood tests have been requested for thyroid function.",
+      "aligned": 1,
+      "lines": [
+        16
+      ]
+    },
+    {
+      "section": "Plan",
+      "fact": "Additional blood tests have been requested for liver function.",
+      "aligned": 1,
+      "lines": [
+        16
+      ]
+    },
+    {
+      "section": "Plan",
+      "fact": "Additional blood tests have been requested for kidney function.",
+      "aligned": 1,
+      "lines": [
+        16
+      ]
+    },
+    {
+      "section": "Plan",
+      "fact": "The patient is referred to or makes an appointment with the mental health practice nurse (POH-GGZ) for support with stress-related symptoms.",
+      "aligned": 1,
+      "lines": [
+        18
+      ]
+    },
+    {
+      "section": "Plan",
+      "fact": "The patient receives lifestyle advice to build in active moments of relaxation.",
+      "aligned": 1,
+      "lines": [
+        19
+      ]
+    },
+    {
+      "section": "Plan",
+      "fact": "The patient receives lifestyle advice to maintain daily structure and regularity.",
+      "aligned": 1,
+      "lines": [
+        19
+      ]
+    },
+    {
+      "section": "Plan",
+      "fact": "The patient is advised to contact the occupational health service for support with work-related stress.",
+      "aligned": 1,
+      "lines": [
+        20
+      ]
+    },
+    {
+      "section": "Plan",
+      "fact": "If the symptoms increase, the patient is advised to return to the GP.",
+      "aligned": 1,
+      "lines": [
+        21
+      ]
+    },
+    {
+      "section": "Plan",
+      "fact": "If worried, the patient is advised to return to the GP.",
+      "aligned": 1,
+      "lines": [
+        21
+      ]
+    }
+  ],
+  "usage": {
+    "input_tokens": 5801,
+    "output_tokens": 3249,
+    "cost_usd": 0.005639,
+    "n_calls": 2,
+    "cached": false
+  },
+  "request_hashes": [
+    "76634ecaa904e9d2b83b67ceb3eb9494d0c5057d583d9668224513807ef6300a",
+    "af5721db8f5e165438d85d1f5131eb39950ce9874bc72c66edc5e5c6dad00a67"
+  ],
+  "case": "Burnout",
+  "lang": "en",
+  "source": "tulip/v2",
+  "note_id": "r0"
+}

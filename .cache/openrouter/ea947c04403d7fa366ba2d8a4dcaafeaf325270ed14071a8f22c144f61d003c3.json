@@ -1,0 +1,79 @@
+{
+ "created": "2026-12-27T21:31:51+00:00",
+ "repeat": 0,
+ "latency_s": 14.89,
+ "request": {
+  "model": "openai/gpt-6.1-terra",
+  "messages": [
+   {
+    "role": "user",
+    "content": "You will receive a summary and a set of key facts for the same transcript. Your task is to assess if each key fact is inferred from the summary.\n\nInstruction:\nFirst, compare each key fact with the summary.\nSecond, check if the key fact is inferred from the summary and then response \"Yes\" or \"No\" for each key fact. If \"Yes\", specify the line number(s) of the summary sentence(s) relevant to each key fact. \n\nProvide your answer in JSON format. The answer should be a list of dictionaries whose keys are \"key fact\", \"response\", and \"line number\":\n[{\"key fact\": \"first key fact\", \"response\": \"Yes\", \"line number\": [1]}, {\"key fact\": \"second key fact\", \"response\": \"No\", \"line number\": []}, {\"key fact\": \"third key fact\", \"response\": \"Yes\", \"line number\": [1, 2, 3]}]\n\nSummary:\n[1] Stress symptoms: muscle tension and stiffness, rapid breathing, palpitations at work; attributes to busy job as newly qualified doctor in internal medicine, understaffing, long days.\n[2] Symptoms for several months, gradually worsening; daily for last two weeks.\n[3] Palpitations occur spontaneously, especially when resting (e.g. in bath, evening); lasts about half an hour, resolves spontaneously.\n[4] No chest pain, no irregular heartbeat, no dizziness or light-headedness, no exertional symptoms.\n[5] Breathlessness at times; notices fast breathing at rest and at work.\n[6] Sleep: falls asleep with difficulty due to worry about next day; sleeps about 6 hours; wakes at 06:15 for work; reduced coffee intake.\n[7] Works full-time (38-hour contract), often longer days.\n[8] Good support from housemates, doctor friends and colleagues; talks about stress.\n[9] Feels guilt about leaving colleagues with work and difficulty saying no.\n[10] No abdominal symptoms.\n[11] Wants to rule out a somatic cause such as anaemia; open to talking to practice nurse.\n[12] Blood pressure 120/60 mmHg.\n[13] Heart rate about 65 bpm.\n[14] Oxygen saturation 98%.\n[15] Respiratory rate 14/min.\n[16] Lungs: good breath sounds in all fields, no added sounds.\n[17] Heart: normal heart sounds, no murmurs.\n[18] Physical examination completely normal.\n[19] Stress-related symptoms, possibly overstrain from work; clinician considers borderline burnout\n[20] Somatic causes not yet excluded; normal physical examination, blood tests planned (Hb, thyroid, liver and kidney function) to rule out anaemia and other causes\n[21] Blood tests: Hb, thyroid function, liver function, kidney function.\n[22] Blood test results within two working days; call practice or view online portal.\n[23] Make appointment with mental health practice nurse today at front desk, while awaiting blood tests.\n[24] Advised building regular relaxation moments into life several times weekly.\n[25] Maintain regularity: keep going to work, get up in the morning, go to bed on time.\n[26] Consider occupational health physician appointment for tips and contract/roster adjustments.\n[27] Return to GP if questions, worsening symptoms or ongoing worry.\n\n40 key facts:\nThe patient has had palpitations for several months.\nThe patient has had rapid breathing for several months.\nThe symptoms have increased in the past 2 weeks.\nThe symptoms occur mainly at rest.\nThe patient has no chest pain.\nThe patient notices no irregular heartbeat.\nThe patient experiences no dizziness.\nThe patient experiences no light-headedness.\nThe patient sometimes has shortness of breath with rapid breathing.\nThe patient also experiences shortness of breath at work.\nThe patient has difficulty falling asleep due to worrying about work.\nThe patient sleeps on average about 6 hours per night.\nThe patient works full-time (38 hours per week).\nThe patient regularly works longer days.\nThe patient asks whether there is a somatic cause for the symptoms.\nThe patient asks whether it is worthwhile to talk to a professional.\nBlood pressure is 120/60 mmHg.\nPulse is 65/minute, regular.\nOxygen saturation is 98%.\nRespiratory rate is 14/minute.\nOn auscultation of the heart, normal heart sounds are heard.\nOn auscultation of the heart, no murmurs are heard.\nOn auscultation of the heart, the heart rhythm is regular.\nOn auscultation of the heart, the rhythm is equal.\nOn auscultation of the lungs, no abnormalities are heard.\nThe symptoms are consistent with overstrain with stress-related symptoms.\nThe stress-related symptoms manifest as palpitations.\nThe stress-related symptoms manifest as rapid breathing.\nThe stress-related symptoms manifest as sleep problems.\nA somatic cause for the symptoms has not yet been fully ruled out.\nAdditional blood tests have been requested for Hb.\nAdditional blood tests have been requested for thyroid function.\nAdditional blood tests have been requested for liver function.\nAdditional blood tests have been requested for kidney function.\nThe patient is referred to or makes an appointment with the mental health practice nurse (POH-GGZ) for support with stress-related symptoms.\nThe patient receives lifestyle advice to build in active moments of relaxation.\nThe patient receives lifestyle advice to maintain daily structure and regularity.\nThe patient is advised to contact the occupational health service for support with work-related stress.\nIf the symptoms increase, the patient is advised to return to the GP.\nIf worried, the patient is advised to return to the GP.\n"
+   }
+  ],
+  "reasoning": {
+   "enabled": false
+  },
+  "provider": {
+   "order": [
+    "openai"
+   ],
+   "allow_fallbacks": false,
+   "require_parameters": true
+  },
+  "usage": {
+   "include": true
+  },
+  "seed": 0,
+  "max_tokens": 8192
+ },
+ "response": {
+  "id": "gen-1798407097-D9c482gElHLraLWmein4",
+  "object": "chat.completion",
+  "created": 1798407097,
+  "model": "openai/gpt-6.1-terra",
+  "provider": "OpenAI",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+   {
+    "index": 0,
+    "logprobs": null,
+    "finish_reason": "stop",
+    "native_finish_reason": "completed",
+    "message": {
+     "role": "assistant",
+     "content": "[\n  {\"key fact\": \"The patient has had palpitations for several months.\", \"response\": \"Yes\", \"line number\": [1, 2]},\n  {\"key fact\": \"The patient has had rapid breathing for several months.\", \"response\": \"Yes\", \"line number\": [1, 2]},\n  {\"key fact\": \"The symptoms have increased in the past 2 weeks.\", \"response\": \"Yes\", \"line number\": [2]},\n  {\"key fact\": \"The symptoms occur mainly at rest.\", \"response\": \"No\", \"line number\": []},\n  {\"key fact\": \"The patient has no chest pain.\", \"response\": \"Yes\", \"line number\": [4]},\n  {\"key fact\": \"The patient notices no irregular heartbeat.\", \"response\": \"Yes\", \"line number\": [4]},\n  {\"key fact\": \"The patient experiences no dizziness.\", \"response\": \"Yes\", \"line number\": [4]},\n  {\"key fact\": \"The patient experiences no light-headedness.\", \"response\": \"Yes\", \"line number\": [4]},\n  {\"key fact\": \"The patient sometimes has shortness of breath with rapid breathing.\", \"response\": \"Yes\", \"line number\": [5]},\n  {\"key fact\": \"The patient also experiences shortness of breath at work.\", \"response\": \"No\", \"line number\": []},\n  {\"key fact\": \"The patient has difficulty falling asleep due to worrying about work.\", \"response\": \"Yes\", \"line number\": [6]},\n  {\"key fact\": \"The patient sleeps on average about 6 hours per night.\", \"response\": \"Yes\", \"line number\": [6]},\n  {\"key fact\": \"The patient works full-time (38 hours per week).\", \"response\": \"Yes\", \"line number\": [7]},\n  {\"key fact\": \"The patient regularly works longer days.\", \"response\": \"Yes\", \"line number\": [7]},\n  {\"key fact\": \"The patient asks whether there is a somatic cause for the symptoms.\", \"response\": \"Yes\", \"line number\": [11]},\n  {\"key fact\": \"The patient asks whether it is worthwhile to talk to a professional.\", \"response\": \"No\", \"line number\": []},\n  {\"key fact\": \"Blood pressure is 120/60 mmHg.\", \"response\": \"Yes\", \"line number\": [12]},\n  {\"key fact\": \"Pulse is 65/minute, regular.\", \"response\": \"Yes\", \"line number\": [13, 18]},\n  {\"key fact\": \"Oxygen saturation is 98%.\", \"response\": \"Yes\", \"line number\": [14]},\n  {\"key fact\": \"Respiratory rate is 14/minute.\", \"response\": \"Yes\", \"line number\": [15]},\n  {\"key fact\": \"On auscultation of the heart, normal heart sounds are heard.\", \"response\": \"Yes\", \"line number\": [17]},\n  {\"key fact\": \"On auscultation of the heart, no murmurs are heard.\", \"response\": \"Yes\", \"line number\": [17]},\n  {\"key fact\": \"On auscultation of the heart, the heart rhythm is regular.\", \"response\": \"Yes\", \"line number\": [17, 18]},\n  {\"key fact\": \"On auscultation of the heart, the rhythm is equal.\", \"response\": \"Yes\", \"line number\": [17, 18]},\n  {\"key fact\": \"On auscultation of the lungs, no abnormalities are heard.\", \"response\": \"Yes\", \"line number\": [16]},\n  {\"key fact\": \"The symptoms are consistent with overstrain with stress-related symptoms.\", \"response\": \"Yes\", \"line number\": [19]},\n  {\"key fact\": \"The stress-related symptoms manifest as palpitations.\", \"response\": \"Yes\", \"line number\": [1, 19]},\n  {\"key fact\": \"The stress-related symptoms manifest as rapid breathing.\", \"response\": \"Yes\", \"line number\": [1, 19]},\n  {\"key fact\": \"The stress-related symptoms manifest as sleep problems.\", \"response\": \"Yes\", \"line number\": [6, 19]},\n  {\"key fact\": \"A somatic cause for the symptoms has not yet been fully ruled out.\", \"response\": \"Yes\", \"line number\": [20]},\n  {\"key fact\": \"Additional blood tests have been requested for Hb.\", \"response\": \"Yes\", \"line number\": [20, 21]},\n  {\"key fact\": \"Additional blood tests have been requested for thyroid function.\", \"response\": \"Yes\", \"line number\": [20, 21]},\n  {\"key fact\": \"Additional blood tests have been requested for liver function.\", \"response\": \"Yes\", \"line number\": [20, 21]},\n  {\"key fact\": \"Additional blood tests have been requested for kidney function.\", \"response\": \"Yes\", \"line number\": [20, 21]},\n  {\"key fact\": \"The patient is referred to or makes an appointment with the mental health practice nurse (POH-GGZ) for support with stress-related symptoms.\", \"response\": \"Yes\", \"line number\": [19, 23]},\n  {\"key fact\": \"The patient receives lifestyle advice to build in active moments of relaxation.\", \"response\": \"Yes\", \"line number\": [24]},\n  {\"key fact\": \"The patient receives lifestyle advice to maintain daily structure and regularity.\", \"response\": \"Yes\", \"line number\": [25]},\n  {\"key fact\": \"The patient is advised to contact the occupational health service for support with work-related stress.\", \"response\": \"Yes\", \"line number\": [26]},\n  {\"key fact\": \"If the symptoms increase, the patient is advised to return to the GP.\", \"response\": \"Yes\", \"line number\": [27]},\n  {\"key fact\": \"If worried, the patient is advised to return to the GP.\", \"response\": \"Yes\", \"line number\": [27]}\n]",
+     "refusal": null,
+     "reasoning": null
+    }
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1163,
+   "completion_tokens": 1261,
+   "total_tokens": 2424,
+   "cost": 0.007758,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 1160,
+    "audio_tokens": 0,
+    "video_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 1160
+    }
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0.007758,
+    "upstream_inference_prompt_cost": 0.001453,
+    "upstream_inference_completions_cost": 0.006305
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+}

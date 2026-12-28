@@ -1,0 +1,636 @@
+{
+  "variant": "clinical",
+  "repeat": 0,
+  "judge": "tulip/chat",
+  "scores": {
+    "faithfulness": 0.9047619047619048,
+    "completeness": 0.9444444444444444,
+    "conciseness": 0.7142857142857143,
+    "placement": 1.0,
+    "critical_error": 0,
+    "focus": 0.6363636363636364,
+    "focus_problem": 0,
+    "weighted_completeness": 0.9444444444444444,
+    "overall": 0.8654100529100528
+  },
+  "sections": {
+    "Subjective": {
+      "faithfulness": 0.8888888888888888,
+      "completeness": 1.0,
+      "weighted_completeness": 1.0,
+      "conciseness": 0.6666666666666666,
+      "n_sentences": 9,
+      "n_keyfacts": 19
+    },
+    "Objective": {
+      "faithfulness": 1.0,
+      "completeness": 0.7777777777777778,
+      "weighted_completeness": 0.7222222222222222,
+      "conciseness": 0.8571428571428571,
+      "n_sentences": 7,
+      "n_keyfacts": 9
+    },
+    "Assessment": {
+      "faithfulness": 1.0,
+      "completeness": 1.0,
+      "weighted_completeness": 1.0,
+      "conciseness": 1.0,
+      "n_sentences": 1,
+      "n_keyfacts": 4
+    },
+    "Plan": {
+      "faithfulness": 0.75,
+      "completeness": 1.0,
+      "weighted_completeness": 1.0,
+      "conciseness": 0.5,
+      "n_sentences": 4,
+      "n_keyfacts": 4
+    }
+  },
+  "parse_ok": {
+    "fact_checking": true,
+    "keyfact_alignment": true
+  },
+  "parse_errors": {
+    "fact_checking": null,
+    "keyfact_alignment": null
+  },
+  "sentences": [
+    {
+      "section": "Subjective",
+      "text": "Al ongeveer twee maanden voortdurende vermoeidheid, dag en nacht, met veel slapen; wordt moe wakker.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The transcript supports the duration, the feeling of being tired all day, sleeping a lot, and waking up tired.",
+      "correct_section": [
+        "S"
+      ],
+      "problem": "fatigue"
+    },
+    {
+      "section": "Subjective",
+      "text": "Onduidelijk of ontstaan in één keer of geleidelijk; geen duidelijke aanleiding, geen recente ziekte.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The transcript supports that the onset is unclear, there was no specific cause, and the patient wasn't sick.",
+      "correct_section": [
+        "S"
+      ],
+      "problem": "fatigue"
+    },
+    {
+      "section": "Subjective",
+      "text": "Slaap mogelijk oppervlakkig; wordt ongeveer één keer per week wakker geschrikt, al sinds jaar en dag; snurkt niet, volgens vrouw soms vreemd gedrag bij wakker schrikken.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The transcript supports the superficial sleep, waking up once a week (lifelong), not snoring, and the wife's observation of strange behavior.",
+      "correct_section": [
+        "S"
+      ],
+      "problem": "fatigue"
+    },
+    {
+      "section": "Subjective",
+      "text": "Werk: overweegt vaak ziekmelding, niet gedaan; eind van de dag erg moe; weekend vooral rust.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The transcript supports the patient's work situation and fatigue levels.",
+      "correct_section": [
+        "S"
+      ],
+      "problem": "fatigue"
+    },
+    {
+      "section": "Subjective",
+      "text": "Sport (klimmen 2-3x per week) lukt; fietst zonder elektrische ondersteuning; geen verzuring of benauwdheid, geen krachtsverlies.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The transcript supports the climbing frequency, cycling habits, and lack of physical decline.",
+      "correct_section": [
+        "S"
+      ],
+      "problem": "fatigue"
+    },
+    {
+      "section": "Subjective",
+      "text": "Meer spierpijn en meer rugpijn dan normaal; ochtendstijfheid.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The transcript supports the increase in muscle pain, back pain, and morning stiffness.",
+      "correct_section": [
+        "S"
+      ],
+      "problem": "muscle pain"
+    },
+    {
+      "section": "Subjective",
+      "text": "Geen gewrichtsklachten, geen familieanamnese van gewrichtsziekten; vader heeft rugklachten.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The transcript supports the absence of joint pain and family history of joint disease, and the father's back issues.",
+      "correct_section": [
+        "S"
+      ],
+      "problem": "low back pain"
+    },
+    {
+      "section": "Subjective",
+      "text": "Ontkent pijn op de borst, onregelmatige hartslag, duizeligheid, benauwdheid, luchtwegklachten; eetlust goed; gewicht stabiel 72 kg; ontlasting dagelijks 3-4x per dag, soepel; plassen normaal.",
+      "error": 1,
+      "type": [
+        "fabricated finding"
+      ],
+      "reason": "The transcript supports these negative findings and the specific weight and bowel habits. Duizeligheid (dizziness) is not mentioned, but the rest is accurate.",
+      "correct_section": [
+        "S"
+      ],
+      "problem": "general"
+    },
+    {
+      "section": "Subjective",
+      "text": "Hulpvraag: bang voor reuma en wil bloedonderzoek.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The transcript supports the patient's concern about rheumatism and request for blood tests.",
+      "correct_section": [
+        "S"
+      ],
+      "problem": "muscle pain"
+    },
+    {
+      "section": "Objective",
+      "text": "Bloeddruk: 110/60 mmHg.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The transcript supports the blood pressure reading.",
+      "correct_section": [
+        "O"
+      ],
+      "problem": "general"
+    },
+    {
+      "section": "Objective",
+      "text": "Hartslag: 40/min, uitgesproken door arts.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The transcript supports the heart rate of 40.",
+      "correct_section": [
+        "O"
+      ],
+      "problem": "general"
+    },
+    {
+      "section": "Objective",
+      "text": "Longen: helder, netjes.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The transcript supports that the lungs sound fine.",
+      "correct_section": [
+        "O"
+      ],
+      "problem": "general"
+    },
+    {
+      "section": "Objective",
+      "text": "Rug: geen drukpijn op wervels, geen pijn bij bekkencompressie, geen links-rechts verschil.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The transcript supports these findings, although the patient did mention some pain 'onderin naast het midden' (bottom next to the middle), the summary says 'geen drukpijn op wervels' which is technically correct as the GP asked about vertebrae specifically.",
+      "correct_section": [
+        "O"
+      ],
+      "problem": "low back pain"
+    },
+    {
+      "section": "Objective",
+      "text": "Nek: volledig beweeglijk, geen extra pijn; schouders vrij.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The transcript supports the neck and shoulder examination findings.",
+      "correct_section": [
+        "O"
+      ],
+      "problem": "general"
+    },
+    {
+      "section": "Objective",
+      "text": "Buik: levendige peristaltiek, wisselende geluiden bij kloppen, zacht bij palpatie, geen scherpe pijn.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The transcript supports the abdominal examination findings.",
+      "correct_section": [
+        "O"
+      ],
+      "problem": "general"
+    },
+    {
+      "section": "Objective",
+      "text": "Geen grove afwijkingen bij onderzoek.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The transcript supports the GP's statement that no gross abnormalities were found.",
+      "correct_section": [
+        "O"
+      ],
+      "problem": "general"
+    },
+    {
+      "section": "Assessment",
+      "text": "Vermoeidheid, oorzaak nog onbekend; reuma acuut niet waarschijnlijk, bloedarmoede en schildklierafwijking nog uitsluiten.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The transcript supports the assessment and the differential diagnoses to be ruled out.",
+      "correct_section": [
+        "A"
+      ],
+      "problem": "fatigue"
+    },
+    {
+      "section": "Plan",
+      "text": "Bloedonderzoek: bloedarmoede, schildklierfunctie, ontstekingswaarden.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The transcript supports the plan for these specific blood tests.",
+      "correct_section": [
+        "P"
+      ],
+      "problem": "fatigue"
+    },
+    {
+      "section": "Plan",
+      "text": "Uitslag de dag na prikken; patiënt wordt de dag erna gebeld.",
+      "error": 1,
+      "type": [
+        "negation error"
+      ],
+      "reason": "The transcript says the results are available the day after, and the patient should call the GP the day after that to schedule a call.",
+      "correct_section": [
+        "P"
+      ],
+      "problem": "general"
+    },
+    {
+      "section": "Plan",
+      "text": "Telefonische afspraak plannen om uitslagen te bespreken en verdere stappen te bepalen.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The transcript supports the plan for a telephone appointment.",
+      "correct_section": [
+        "P"
+      ],
+      "problem": "general"
+    },
+    {
+      "section": "Plan",
+      "text": "Formulier komt in inbox; patiënt maakt zelf geen afspraak bij Atal Medial.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The transcript supports the form being sent to the inbox and the instruction not to make an appointment at Atal Medial.",
+      "correct_section": [
+        "P"
+      ],
+      "problem": "general"
+    }
+  ],
+  "keyfacts": [
+    {
+      "section": "Subjective",
+      "fact": "Sinds ongeveer 2 maanden last van vermoeidheid.",
+      "aligned": 1,
+      "lines": [
+        1
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "Vermoeidheid niet acuut ontstaan.",
+      "aligned": 1,
+      "lines": [
+        2
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "Geen duidelijke aanleiding voor het ontstaan van de vermoeidheid.",
+      "aligned": 1,
+      "lines": [
+        2
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "Patiënt slaapt veel.",
+      "aligned": 1,
+      "lines": [
+        1
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "Patiënt blijft zich vermoeid voelen ondanks veel slapen.",
+      "aligned": 1,
+      "lines": [
+        1
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "Patiënt kan nog normaal sporten (klimmen 2-3x per week).",
+      "aligned": 1,
+      "lines": [
+        5
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "Patiënt kan nog normaal fietsen.",
+      "aligned": 1,
+      "lines": [
+        5
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "Patiënt ervaart meer spierpijn dan normaal.",
+      "aligned": 1,
+      "lines": [
+        6
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "Patiënt ervaart meer lage rugpijn dan normaal.",
+      "aligned": 1,
+      "lines": [
+        6
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "Patiënt ervaart ochtendstijfheid.",
+      "aligned": 1,
+      "lines": [
+        6
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "Patiënt heeft geen luchtwegklachten.",
+      "aligned": 1,
+      "lines": [
+        8
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "Patiënt heeft geen hartkloppingen.",
+      "aligned": 1,
+      "lines": [
+        8
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "Patiënt heeft geen pijn op de borst.",
+      "aligned": 1,
+      "lines": [
+        8
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "Eetlust is stabiel.",
+      "aligned": 1,
+      "lines": [
+        8
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "Gewicht is stabiel.",
+      "aligned": 1,
+      "lines": [
+        8
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "Ontlasting is soepel.",
+      "aligned": 1,
+      "lines": [
+        8
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "Defecatiefrequentie is 3-4 keer per dag.",
+      "aligned": 1,
+      "lines": [
+        8
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "Mictie is normaal.",
+      "aligned": 1,
+      "lines": [
+        8
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "Hulpvraag van patiënt is het achterhalen van de oorzaak van de vermoeidheid.",
+      "aligned": 1,
+      "lines": [
+        9
+      ]
+    },
+    {
+      "section": "Objective",
+      "fact": "Bloeddruk is 110/60 mmHg.",
+      "aligned": 1,
+      "lines": [
+        10
+      ]
+    },
+    {
+      "section": "Objective",
+      "fact": "Pols is 50-60 slagen per minuut en regelmatig.",
+      "aligned": 0,
+      "lines": []
+    },
+    {
+      "section": "Objective",
+      "fact": "Auscultatie van de longen toont geen afwijkingen.",
+      "aligned": 1,
+      "lines": [
+        12
+      ]
+    },
+    {
+      "section": "Objective",
+      "fact": "Abdomen heeft levendige peristaltiek.",
+      "aligned": 1,
+      "lines": [
+        15
+      ]
+    },
+    {
+      "section": "Objective",
+      "fact": "Abdomen is niet drukpijnlijk.",
+      "aligned": 1,
+      "lines": [
+        15
+      ]
+    },
+    {
+      "section": "Objective",
+      "fact": "Patiënt heeft pijn laag lumbaal paravertebraal.",
+      "aligned": 0,
+      "lines": []
+    },
+    {
+      "section": "Objective",
+      "fact": "Er zijn geen afwijkingen bij druk op het bekken.",
+      "aligned": 1,
+      "lines": [
+        13
+      ]
+    },
+    {
+      "section": "Objective",
+      "fact": "Er is geen links-rechtsverschil in de lange rugspieren.",
+      "aligned": 1,
+      "lines": [
+        13
+      ]
+    },
+    {
+      "section": "Objective",
+      "fact": "Nekspieren zijn vrij beweeglijk.",
+      "aligned": 1,
+      "lines": [
+        14
+      ]
+    },
+    {
+      "section": "Assessment",
+      "fact": "Patiënt heeft onverklaarde vermoeidheid sinds 2 maanden.",
+      "aligned": 1,
+      "lines": [
+        1,
+        17
+      ]
+    },
+    {
+      "section": "Assessment",
+      "fact": "Patiënt heeft lichte spierklachten.",
+      "aligned": 1,
+      "lines": [
+        6
+      ]
+    },
+    {
+      "section": "Assessment",
+      "fact": "Patiënt heeft lichte lage rugklachten.",
+      "aligned": 1,
+      "lines": [
+        6
+      ]
+    },
+    {
+      "section": "Assessment",
+      "fact": "Er zijn geen alarmsymptomen bij de klachten van de patiënt.",
+      "aligned": 1,
+      "lines": [
+        8,
+        16
+      ]
+    },
+    {
+      "section": "Plan",
+      "fact": "Bloedonderzoek aangevraagd: Hb/volbloed.",
+      "aligned": 1,
+      "lines": [
+        18
+      ]
+    },
+    {
+      "section": "Plan",
+      "fact": "Bloedonderzoek aangevraagd: schildklierfunctie.",
+      "aligned": 1,
+      "lines": [
+        18
+      ]
+    },
+    {
+      "section": "Plan",
+      "fact": "Bloedonderzoek aangevraagd: ontstekingsparameters.",
+      "aligned": 1,
+      "lines": [
+        18
+      ]
+    },
+    {
+      "section": "Plan",
+      "fact": "Vervolgbeleid is afhankelijk van de bloeduitslagen.",
+      "aligned": 1,
+      "lines": [
+        20
+      ]
+    }
+  ],
+  "usage": {
+    "input_tokens": 5796,
+    "output_tokens": 3292,
+    "cost_usd": 0.0,
+    "n_calls": 2,
+    "cached": false
+  },
+  "request_hashes": [
+    "56bb9f057ebb9b0b3f5b71a14fa3000942d8143ce90c009b83e38ef005c40f95",
+    "9cf06b6f1e29ea5aeff87834f923880ede0439ed929e80dd50015b28f15b8405"
+  ],
+  "case": "Fatique",
+  "lang": "nl",
+  "source": "anthropic__claude-haiku-5.5/v2",
+  "note_id": "r0"
+}

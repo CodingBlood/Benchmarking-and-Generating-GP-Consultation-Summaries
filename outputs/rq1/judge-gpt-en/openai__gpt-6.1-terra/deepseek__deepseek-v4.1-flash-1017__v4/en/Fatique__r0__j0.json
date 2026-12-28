@@ -1,0 +1,603 @@
+{
+  "variant": "clinical",
+  "repeat": 0,
+  "judge": "openai/gpt-6.1-terra",
+  "scores": {
+    "faithfulness": 0.9473684210526315,
+    "completeness": 0.7777777777777778,
+    "conciseness": 0.7368421052631579,
+    "placement": 1.0,
+    "critical_error": 0,
+    "focus": 0.7368421052631579,
+    "focus_problem": 0,
+    "weighted_completeness": 0.7415730337078652,
+    "overall": 0.8108890293712816
+  },
+  "sections": {
+    "Subjective": {
+      "faithfulness": 0.875,
+      "completeness": 0.8421052631578947,
+      "weighted_completeness": 0.813953488372093,
+      "conciseness": 0.625,
+      "n_sentences": 8,
+      "n_keyfacts": 19
+    },
+    "Objective": {
+      "faithfulness": 1.0,
+      "completeness": 0.8888888888888888,
+      "weighted_completeness": 0.8947368421052632,
+      "conciseness": 0.8333333333333334,
+      "n_sentences": 6,
+      "n_keyfacts": 9
+    },
+    "Assessment": {
+      "faithfulness": 1.0,
+      "completeness": 0.25,
+      "weighted_completeness": 0.3076923076923077,
+      "conciseness": 0.6666666666666666,
+      "n_sentences": 3,
+      "n_keyfacts": 4
+    },
+    "Plan": {
+      "faithfulness": 1.0,
+      "completeness": 0.75,
+      "weighted_completeness": 0.7142857142857143,
+      "conciseness": 1.0,
+      "n_sentences": 2,
+      "n_keyfacts": 4
+    }
+  },
+  "parse_ok": {
+    "fact_checking": true,
+    "keyfact_alignment": true
+  },
+  "parse_errors": {
+    "fact_checking": null,
+    "keyfact_alignment": null
+  },
+  "sentences": [
+    {
+      "section": "Subjective",
+      "text": "Tired all day ~2mo; sleeps lot, wakes tired; sleeps well/shallow sometimes; no trigger/illness; onset unclear.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The patient reported these symptoms, duration, sleep pattern, and uncertainty about the onset, with no preceding illness or clear trigger.",
+      "correct_section": [
+        "S"
+      ],
+      "problem": "fatigue"
+    },
+    {
+      "section": "Subjective",
+      "text": "No sick leave though considered; very tired end day, rests weekends; work by skin teeth, not wholehearted.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "This reflects the patient's account and the GP's accepted summary of the impact on work and weekends.",
+      "correct_section": [
+        "S"
+      ],
+      "problem": "fatigue"
+    },
+    {
+      "section": "Subjective",
+      "text": "Exercise fine: climbs 2–3×/wk, no strength loss, cycles non-electric; no muscle burning/SOB.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The patient reported preserved exercise ability and denied muscle burning or breathlessness.",
+      "correct_section": [
+        "S"
+      ],
+      "problem": "fatigue"
+    },
+    {
+      "section": "Subjective",
+      "text": "More muscle/back pain; morning stiffness marked; googled, wondered rheumatism.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The patient reported increased muscle and back pain, marked morning stiffness, and concern about rheumatism after searching online.",
+      "correct_section": [
+        "S"
+      ],
+      "problem": "muscle pain"
+    },
+    {
+      "section": "Subjective",
+      "text": "No hand/foot joint pain past months; father back trouble, not small joints.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The patient denied joint pain and reported that the father had back trouble but no known small-joint problems.",
+      "correct_section": [
+        "S"
+      ],
+      "problem": "muscle pain"
+    },
+    {
+      "section": "Subjective",
+      "text": "No snoring; wakes with start ~weekly lifelong; hay fever controlled pills/eye drops; no respiratory symptoms/palpitations/chest pain.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The transcript supports the sleep history, controlled hay fever, and negative cardiopulmonary symptoms.",
+      "correct_section": [
+        "S"
+      ],
+      "problem": "fatigue"
+    },
+    {
+      "section": "Subjective",
+      "text": "Appetite fine; weight stable ~72kg; stools daily 3–4 smooth; urination fine; denied other symptoms.",
+      "error": 1,
+      "type": [
+        "fabricated finding"
+      ],
+      "reason": "The patient reported several smooth stools daily, sometimes four, but did not specify a usual frequency of three to four.",
+      "correct_section": [
+        "S"
+      ],
+      "problem": "fatigue"
+    },
+    {
+      "section": "Subjective",
+      "text": "Agreed blood test after clinician proposed.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The patient agreed to the GP's proposed blood test.",
+      "correct_section": [
+        "S",
+        "P"
+      ],
+      "problem": "fatigue"
+    },
+    {
+      "section": "Objective",
+      "text": "BP 110/60; HR 60/lower (60/50/40), normal sporty/good sign.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The GP reported these measurements and considered the low heart rate a good sign in a sporty person.",
+      "correct_section": [
+        "O"
+      ],
+      "problem": "fatigue"
+    },
+    {
+      "section": "Objective",
+      "text": "Lungs normal.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The GP said the lungs sounded completely fine.",
+      "correct_section": [
+        "O"
+      ],
+      "problem": "fatigue"
+    },
+    {
+      "section": "Objective",
+      "text": "Back: vertebral pressure generally not painful; lower back next midline tender; no pelvic pain; no left-right difference.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The examination found localized lower back tenderness, no pain on pelvic compression, and no visible asymmetry.",
+      "correct_section": [
+        "O"
+      ],
+      "problem": "back pain"
+    },
+    {
+      "section": "Objective",
+      "text": "Neck/shoulders free/no extra pain.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "Neck movement caused no extra pain, and the GP noted that the shoulders were free.",
+      "correct_section": [
+        "O"
+      ],
+      "problem": "muscle pain"
+    },
+    {
+      "section": "Objective",
+      "text": "Abdomen soft, lively peristalsis, varying tympanic; discomfort, no pain palpation.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The GP described a soft abdomen, active bowel sounds, normal varying percussion sounds, and discomfort without pain on palpation.",
+      "correct_section": [
+        "O"
+      ],
+      "problem": "fatigue"
+    },
+    {
+      "section": "Objective",
+      "text": "Exam no gross abnormalities.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The GP stated that the examination showed no gross abnormalities.",
+      "correct_section": [
+        "O",
+        "A"
+      ],
+      "problem": "fatigue"
+    },
+    {
+      "section": "Assessment",
+      "text": "Fatigue 2 months, no clear cause.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The fatigue had lasted about two months, and the GP had no clear explanation for it.",
+      "correct_section": [
+        "A"
+      ],
+      "problem": "fatigue"
+    },
+    {
+      "section": "Assessment",
+      "text": "Rheumatism considered; no clear indications; unlikely if inflammatory markers normal.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The GP found no clear indications and said rheumatism would be very unlikely if inflammatory markers were normal.",
+      "correct_section": [
+        "A"
+      ],
+      "problem": "muscle pain"
+    },
+    {
+      "section": "Assessment",
+      "text": "Anaemia/thyroid to exclude.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The GP planned to check for anaemia and thyroid problems as possible causes of fatigue.",
+      "correct_section": [
+        "A",
+        "P"
+      ],
+      "problem": "fatigue"
+    },
+    {
+      "section": "Plan",
+      "text": "Bloods anaemia/thyroid/inflammatory; form inbox, Atal Medial, no self-appointment.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The GP planned the listed blood tests, an inbox form, and testing at Atal Medial without the patient making an appointment.",
+      "correct_section": [
+        "P"
+      ],
+      "problem": "fatigue"
+    },
+    {
+      "section": "Plan",
+      "text": "Results next day; call day after for phone appointment; discuss results/further policy by phone.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The GP said results would be available the day after the blood test and asked the patient to call then to arrange a telephone discussion.",
+      "correct_section": [
+        "P"
+      ],
+      "problem": "fatigue"
+    }
+  ],
+  "keyfacts": [
+    {
+      "section": "Subjective",
+      "fact": "Fatigue for about 2 months.",
+      "aligned": 1,
+      "lines": [
+        1,
+        15
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "Fatigue did not come on acutely.",
+      "aligned": 0,
+      "lines": []
+    },
+    {
+      "section": "Subjective",
+      "fact": "No clear cause for the onset of the fatigue.",
+      "aligned": 1,
+      "lines": [
+        1,
+        15
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "Patient sleeps a lot.",
+      "aligned": 1,
+      "lines": [
+        1
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "Patient continues to feel tired despite sleeping a lot.",
+      "aligned": 1,
+      "lines": [
+        1
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "Patient can still do sport normally (climbing 2-3x per week).",
+      "aligned": 1,
+      "lines": [
+        3
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "Patient can still cycle normally.",
+      "aligned": 1,
+      "lines": [
+        3
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "Patient experiences more muscle pain than normal.",
+      "aligned": 1,
+      "lines": [
+        4
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "Patient experiences more low back pain than normal.",
+      "aligned": 1,
+      "lines": [
+        4,
+        11
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "Patient experiences morning stiffness.",
+      "aligned": 1,
+      "lines": [
+        4
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "Patient has no respiratory symptoms.",
+      "aligned": 1,
+      "lines": [
+        6
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "Patient has no palpitations.",
+      "aligned": 1,
+      "lines": [
+        6
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "Patient has no chest pain.",
+      "aligned": 1,
+      "lines": [
+        6
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "Appetite is stable.",
+      "aligned": 0,
+      "lines": []
+    },
+    {
+      "section": "Subjective",
+      "fact": "Weight is stable.",
+      "aligned": 1,
+      "lines": [
+        7
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "Stools are soft.",
+      "aligned": 1,
+      "lines": [
+        7
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "Defecation frequency is 3-4 times a day.",
+      "aligned": 1,
+      "lines": [
+        7
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "Micturition is normal.",
+      "aligned": 1,
+      "lines": [
+        7
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "Patient's request is to find out the cause of the fatigue.",
+      "aligned": 0,
+      "lines": []
+    },
+    {
+      "section": "Objective",
+      "fact": "Blood pressure is 110/60 mmHg.",
+      "aligned": 1,
+      "lines": [
+        9
+      ]
+    },
+    {
+      "section": "Objective",
+      "fact": "Pulse is 50-60 beats per minute and regular.",
+      "aligned": 0,
+      "lines": []
+    },
+    {
+      "section": "Objective",
+      "fact": "Auscultation of the lungs shows no abnormalities.",
+      "aligned": 1,
+      "lines": [
+        10
+      ]
+    },
+    {
+      "section": "Objective",
+      "fact": "Abdomen has lively peristalsis.",
+      "aligned": 1,
+      "lines": [
+        13
+      ]
+    },
+    {
+      "section": "Objective",
+      "fact": "Abdomen is not tender.",
+      "aligned": 1,
+      "lines": [
+        13
+      ]
+    },
+    {
+      "section": "Objective",
+      "fact": "Patient has low lumbar paravertebral pain.",
+      "aligned": 1,
+      "lines": [
+        11
+      ]
+    },
+    {
+      "section": "Objective",
+      "fact": "There are no abnormalities on pressure on the pelvis.",
+      "aligned": 1,
+      "lines": [
+        11
+      ]
+    },
+    {
+      "section": "Objective",
+      "fact": "There is no left-right difference in the long back muscles.",
+      "aligned": 1,
+      "lines": [
+        11
+      ]
+    },
+    {
+      "section": "Objective",
+      "fact": "Neck muscles are freely mobile.",
+      "aligned": 1,
+      "lines": [
+        12
+      ]
+    },
+    {
+      "section": "Assessment",
+      "fact": "Patient has had unexplained fatigue for 2 months.",
+      "aligned": 1,
+      "lines": [
+        15
+      ]
+    },
+    {
+      "section": "Assessment",
+      "fact": "Patient has mild muscle symptoms.",
+      "aligned": 0,
+      "lines": []
+    },
+    {
+      "section": "Assessment",
+      "fact": "Patient has mild low back symptoms.",
+      "aligned": 0,
+      "lines": []
+    },
+    {
+      "section": "Assessment",
+      "fact": "There are no alarm symptoms in the patient's symptoms.",
+      "aligned": 0,
+      "lines": []
+    },
+    {
+      "section": "Plan",
+      "fact": "Blood tests requested: Hb/full blood count.",
+      "aligned": 0,
+      "lines": []
+    },
+    {
+      "section": "Plan",
+      "fact": "Blood tests requested: thyroid function.",
+      "aligned": 1,
+      "lines": [
+        17,
+        18
+      ]
+    },
+    {
+      "section": "Plan",
+      "fact": "Blood tests requested: inflammatory parameters.",
+      "aligned": 1,
+      "lines": [
+        18
+      ]
+    },
+    {
+      "section": "Plan",
+      "fact": "Further management depends on the blood results.",
+      "aligned": 1,
+      "lines": [
+        19
+      ]
+    }
+  ],
+  "usage": {
+    "input_tokens": 4550,
+    "output_tokens": 2616,
+    "cost_usd": 0.0,
+    "n_calls": 2,
+    "cached": true
+  },
+  "request_hashes": [
+    "04f1ab0e31fe42d9ad93f66e2c78614fcfd8ca5ee51c715c9e4dd25f258cd034",
+    "306ab775de6bafd496c2b4a37e55695cbd3c25cb86e40ad42594689892e2f06e"
+  ],
+  "case": "Fatique",
+  "lang": "en",
+  "source": "deepseek__deepseek-v4.1-flash-1017/v4",
+  "note_id": "r0"
+}

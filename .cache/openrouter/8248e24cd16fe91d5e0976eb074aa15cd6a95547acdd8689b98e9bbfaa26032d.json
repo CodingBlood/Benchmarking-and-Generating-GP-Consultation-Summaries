@@ -1,0 +1,75 @@
+{
+ "created": "2026-12-27T22:14:43+00:00",
+ "repeat": 0,
+ "latency_s": 2.97,
+ "request": {
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "messages": [
+   {
+    "role": "user",
+    "content": "You will receive a summary and a set of key facts for the same transcript. Your task is to assess if each key fact is inferred from the summary.\n\nInstruction:\nFirst, compare each key fact with the summary.\nSecond, check if the key fact is inferred from the summary and then response \"Yes\" or \"No\" for each key fact. If \"Yes\", specify the line number(s) of the summary sentence(s) relevant to each key fact. \n\nProvide your answer in JSON format. The answer should be a list of dictionaries whose keys are \"key fact\", \"response\", and \"line number\":\n[{\"key fact\": \"first key fact\", \"response\": \"Yes\", \"line number\": [1]}, {\"key fact\": \"second key fact\", \"response\": \"No\", \"line number\": []}, {\"key fact\": \"third key fact\", \"response\": \"Yes\", \"line number\": [1, 2, 3]}]\n\nSummary:\n[1] Keelpijn sinds 3 dagen\n[2] Koorts vanochtend\n[3] Pijnlijk slikken\n[4] Hoesten vorige week, momenteel gestopt\n[5] Medicatiegebruik: paracetamol en ibuprofen\n[6] Geen benauwdheid\n[7] Geen verkoudheid/snotterige neus\n[8] Voorgeschiedenis van keelontsteking (aantal jaar geleden, eenmaal behandeld met antibiotica als kind)\n[9] Zorg over mogelijk abces naar aanleiding van ziekte bij een vriendin\n[10] Verzoek om antibiotica\n[11] Luchthoudend trommelvlies links, geen tekenen van ontsteking\n[12] Ietsjes roodheid in rechtergehoorgang, verder rustig, geen tekenen van ontsteking\n[13] Submandibulaire lymfeklieren: enkele kleine, niet pathologisch\n[14] Temperatuur: 38,3 °C\n[15] Uvula mediaan\n[16] Farynxboog iets rood\n[17] Tonsillen vergroot, niet kissing, beiderzijds beslag\n[18] Geen verdenking op abces\n[19] Auscultatie longen: vesiculair ademgeruis, geen bijgeluiden\n[20] Saturatie: 98%\n[21] Keelontsteking\n[22] Meest waarschijnlijk virale oorsprong\n[23] Geen verdenking op abces\n[24] Paracetamol 1000 mg 4 maal daags\n[25] Indien onvoldoende effect: ibuprofen 400 mg 3 maal daags\n[26] Voldoende drinken\n[27] Koude drankjes of waterijsjes tegen de pijn\n[28] Kwestie van uitzieken\n[29] Contact opnemen bij verergering van ziektebeeld, benauwdheid of moeite met slikken\n\n36 key facts:\nSinds 3 dagen keelpijn.\nKeelpijn is pijnlijk bij slikken.\nSinds vanochtend koorts.\nSinds vorige week hoesten.\nGebruikt paracetamol.\nGebruikt ibuprofen.\nKeelpijn persisteert ondanks gebruik van paracetamol en ibuprofen.\nGeen benauwdheid.\nKan nog normaal drinken.\nGeen verkoudheidsklachten gemeld.\nPatiënt vraagt om antibiotica.\nPatiënt vermoedt een keelabces.\nTemperatuur 38,3°C.\nTrommelvliezen zijn lucht houdend.\nGeen tekenen van otitis media.\nRechter gehoorgang is licht rood.\nRechter gehoorgang is verder rustig.\nIn de hals zijn enkele kleine, niet-pathologische lymfeklieren palpabel.\nUvula staat mediaan.\nFarynx is rood.\nTonsillen zijn vergroot.\nEr is beslag op beide tonsillen.\nTonsillen zijn niet kissing.\nLongen: vesiculair ademgeruis.\nBij auscultatie zijn geen bijgeluiden hoorbaar.\nSaturatie is 98%.\nWaarschijnlijke virale keelonsteking.\nPatiënt is uitgelegd dat de keelontsteking waarschijnlijk viraal is.\nPatiënt is uitgelegd dat antibiotica in deze situatie niet nodig zijn.\nAdvies om paracetamol te gebruiken 4dd 1000 mg.\nAdvies om aavullend ibuprofen te gebruiken 3dd 400 mg.\nAdvies om koude drankjes te gebruiken ter pijnverlichting.\nAdvies om waterijsjes te gebruiken ter pijnverlichting.\nAdvies om opnieuw contact op te nemen bij verslechtering.\nAdvies om opnieuw contact op te nemen bij benauwdheid.\nAdvies om opnieuw contact op te nemen bij toename slikklachten.\n"
+   }
+  ],
+  "reasoning": {
+   "enabled": false
+  },
+  "provider": {
+   "order": [
+    "google-vertex"
+   ],
+   "allow_fallbacks": false,
+   "require_parameters": true
+  },
+  "usage": {
+   "include": true
+  },
+  "seed": 0,
+  "max_tokens": 8192
+ },
+ "response": {
+  "id": "gen-1798409680-RUuPxvda7BsODGQaWbmo",
+  "object": "chat.completion",
+  "created": 1798409680,
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "Google",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+   {
+    "index": 0,
+    "logprobs": null,
+    "finish_reason": "stop",
+    "native_finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "```json\n[\n  {\"key fact\": \"Sinds 3 dagen keelpijn.\", \"response\": \"Yes\", \"line number\": [1]},\n  {\"key fact\": \"Keelpijn is pijnlijk bij slikken.\", \"response\": \"Yes\", \"line number\": [3]},\n  {\"key fact\": \"Sinds vanochtend koorts.\", \"response\": \"Yes\", \"line number\": [2]},\n  {\"key fact\": \"Sinds vorige week hoesten.\", \"response\": \"Yes\", \"line number\": [4]},\n  {\"key fact\": \"Gebruikt paracetamol.\", \"response\": \"Yes\", \"line number\": [5]},\n  {\"key fact\": \"Gebruikt ibuprofen.\", \"response\": \"Yes\", \"line number\": [5]},\n  {\"key fact\": \"Keelpijn persisteert ondanks gebruik van paracetamol en ibuprofen.\", \"response\": \"No\", \"line number\": []},\n  {\"key fact\": \"Geen benauwdheid.\", \"response\": \"Yes\", \"line number\": [6]},\n  {\"key fact\": \"Kan nog normaal drinken.\", \"response\": \"No\", \"line number\": []},\n  {\"key fact\": \"Geen verkoudheidsklachten gemeld.\", \"response\": \"Yes\", \"line number\": [7]},\n  {\"key fact\": \"Patiënt vraagt om antibiotica.\", \"response\": \"Yes\", \"line number\": [10]},\n  {\"key fact\": \"Patiënt vermoedt een keelabces.\", \"response\": \"Yes\", \"line number\": [9]},\n  {\"key fact\": \"Temperatuur 38,3°C.\", \"response\": \"Yes\", \"line number\": [14]},\n  {\"key fact\": \"Trommelvliezen zijn lucht houdend.\", \"response\": \"Yes\", \"line number\": [11]},\n  {\"key fact\": \"Geen tekenen van otitis media.\", \"response\": \"Yes\", \"line number\": [11, 12]},\n  {\"key fact\": \"Rechter gehoorgang is licht rood.\", \"response\": \"Yes\", \"line number\": [12]},\n  {\"key fact\": \"Rechter gehoorgang is verder rustig.\", \"response\": \"Yes\", \"line number\": [12]},\n  {\"key fact\": \"In de hals zijn enkele kleine, niet-pathologische lymfeklieren palpabel.\", \"response\": \"Yes\", \"line number\": [13]},\n  {\"key fact\": \"Uvula staat mediaan.\", \"response\": \"Yes\", \"line number\": [15]},\n  {\"key fact\": \"Farynx is rood.\", \"response\": \"Yes\", \"line number\": [16]},\n  {\"key fact\": \"Tonsillen zijn vergroot.\", \"response\": \"Yes\", \"line number\": [17]},\n  {\"key fact\": \"Er is beslag op beide tonsillen.\", \"response\": \"Yes\", \"line number\": [17]},\n  {\"key fact\": \"Tonsillen zijn niet kissing.\", \"response\": \"Yes\", \"line number\": [17]},\n  {\"key fact\": \"Longen: vesiculair ademgeruis.\", \"response\": \"Yes\", \"line number\": [19]},\n  {\"key fact\": \"Bij auscultatie zijn geen bijgeluiden hoorbaar.\", \"response\": \"Yes\", \"line number\": [19]},\n  {\"key fact\": \"Saturatie is 98%.\", \"response\": \"Yes\", \"line number\": [20]},\n  {\"key fact\": \"Waarschijnlijke virale keelonsteking.\", \"response\": \"Yes\", \"line number\": [21, 22]},\n  {\"key fact\": \"Patiënt is uitgelegd dat de keelontsteking waarschijnlijk viraal is.\", \"response\": \"No\", \"line number\": []},\n  {\"key fact\": \"Patiënt is uitgelegd dat antibiotica in deze situatie niet nodig zijn.\", \"response\": \"No\", \"line number\": []},\n  {\"key fact\": \"Advies om paracetamol te gebruiken 4dd 1000 mg.\", \"response\": \"Yes\", \"line number\": [24]},\n  {\"key fact\": \"Advies om aavullend ibuprofen te gebruiken 3dd 400 mg.\", \"response\": \"Yes\", \"line number\": [25]},\n  {\"key fact\": \"Advies om koude drankjes te gebruiken ter pijnverlichting.\", \"response\": \"Yes\", \"line number\": [27]},\n  {\"key fact\": \"Advies om waterijsjes te gebruiken ter pijnverlichting.\", \"response\": \"Yes\", \"line number\": [27]},\n  {\"key fact\": \"Advies om opnieuw contact op te nemen bij verslechtering.\", \"response\": \"Yes\", \"line number\": [29]},\n  {\"key fact\": \"Advies om opnieuw contact op te nemen bij benauwdheid.\", \"response\": \"Yes\", \"line number\": [29]},\n  {\"key fact\": \"Advies om opnieuw contact op te nemen bij toename slikklachten.\", \"response\": \"Yes\", \"line number\": [29]}\n]\n```",
+     "refusal": null,
+     "reasoning": null
+    }
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1088,
+   "completion_tokens": 1151,
+   "total_tokens": 2239,
+   "cost": 0.0017076,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0.0017076,
+    "upstream_inference_prompt_cost": 0.0003264,
+    "upstream_inference_completions_cost": 0.0013812
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+}

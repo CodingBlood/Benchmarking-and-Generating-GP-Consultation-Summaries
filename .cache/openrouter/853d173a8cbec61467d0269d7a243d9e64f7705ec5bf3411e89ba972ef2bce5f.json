@@ -1,0 +1,75 @@
+{
+ "created": "2026-12-27T22:13:25+00:00",
+ "repeat": 0,
+ "latency_s": 2.46,
+ "request": {
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "messages": [
+   {
+    "role": "user",
+    "content": "You will receive a summary and a set of key facts for the same transcript. Your task is to assess if each key fact is inferred from the summary.\n\nInstruction:\nFirst, compare each key fact with the summary.\nSecond, check if the key fact is inferred from the summary and then response \"Yes\" or \"No\" for each key fact. If \"Yes\", specify the line number(s) of the summary sentence(s) relevant to each key fact. \n\nProvide your answer in JSON format. The answer should be a list of dictionaries whose keys are \"key fact\", \"response\", and \"line number\":\n[{\"key fact\": \"first key fact\", \"response\": \"Yes\", \"line number\": [1]}, {\"key fact\": \"second key fact\", \"response\": \"No\", \"line number\": []}, {\"key fact\": \"third key fact\", \"response\": \"Yes\", \"line number\": [1, 2, 3]}]\n\nSummary:\n[1] Patient reports feeling incredibly tired for approximately two months\n[2] Complains of sleeping a lot and waking up tired\n[3] Reports possible shallow sleep\n[4] No clear trigger or acute onset identified\n[5] Fatigue impacting work performance, though patient has not called in sick\n[6] Patient continues to climb 2-3 times per week and cycle without noticing a decline in physical fitness or muscle strength\n[7] Reports increased muscle pain, specifically in the back\n[8] Reports morning stiffness\n[9] Patient's father has a history of back trouble\n[10] Denies pain in small joints of hands or feet\n[11] Denies snoring\n[12] Reports waking up with a start occasionally (approx. once a week), noted as a lifelong occurrence\n[13] Denies respiratory symptoms\n[14] Reports history of hay fever, currently well-controlled with pills and eye drops\n[15] Denies heart palpitations or chest pain\n[16] Appetite and weight stable (72 kg)\n[17] Bowel movements are daily (up to 4 times per day), described as smooth\n[18] Urination is normal\n[19] Patient expressed concern regarding possible rheumatism\n[20] Blood pressure: 110/60 mmHg\n[21] Heart rate: 40-60 bpm\n[22] Lungs: Sound completely fine\n[23] Back examination: Tenderness upon palpation at the bottom, next to the middle\n[24] Pelvis: No pain upon palpation from the side\n[25] Long back muscles: No left-right difference noted\n[26] Neck: Full range of motion without extra pain\n[27] Shoulders: Free\n[28] Abdomen: Lively peristalsis, no pain upon palpation, soft\n[29] Fatigue of unknown etiology\n[30] Differential diagnosis includes anaemia, thyroid dysfunction, or inflammatory conditions such as rheumatism\n[31] Order blood tests to screen for anaemia, thyroid dysfunction, and inflammatory markers\n[32] Patient to contact GP the day after the blood test to schedule a phone appointment for result review and further management\n\n36 key facts:\nFatigue for about 2 months.\nFatigue did not come on acutely.\nNo clear cause for the onset of the fatigue.\nPatient sleeps a lot.\nPatient continues to feel tired despite sleeping a lot.\nPatient can still do sport normally (climbing 2-3x per week).\nPatient can still cycle normally.\nPatient experiences more muscle pain than normal.\nPatient experiences more low back pain than normal.\nPatient experiences morning stiffness.\nPatient has no respiratory symptoms.\nPatient has no palpitations.\nPatient has no chest pain.\nAppetite is stable.\nWeight is stable.\nStools are soft.\nDefecation frequency is 3-4 times a day.\nMicturition is normal.\nPatient's request is to find out the cause of the fatigue.\nBlood pressure is 110/60 mmHg.\nPulse is 50-60 beats per minute and regular.\nAuscultation of the lungs shows no abnormalities.\nAbdomen has lively peristalsis.\nAbdomen is not tender.\nPatient has low lumbar paravertebral pain.\nThere are no abnormalities on pressure on the pelvis.\nThere is no left-right difference in the long back muscles.\nNeck muscles are freely mobile.\nPatient has had unexplained fatigue for 2 months.\nPatient has mild muscle symptoms.\nPatient has mild low back symptoms.\nThere are no alarm symptoms in the patient's symptoms.\nBlood tests requested: Hb/full blood count.\nBlood tests requested: thyroid function.\nBlood tests requested: inflammatory parameters.\nFurther management depends on the blood results.\n"
+   }
+  ],
+  "reasoning": {
+   "enabled": false
+  },
+  "provider": {
+   "order": [
+    "google-vertex"
+   ],
+   "allow_fallbacks": false,
+   "require_parameters": true
+  },
+  "usage": {
+   "include": true
+  },
+  "seed": 0,
+  "max_tokens": 8192
+ },
+ "response": {
+  "id": "gen-1798409602-iLd9NWGnQtfPpS8MxCTB",
+  "object": "chat.completion",
+  "created": 1798409602,
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "Google",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+   {
+    "index": 0,
+    "logprobs": null,
+    "finish_reason": "stop",
+    "native_finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "```json\n[\n  {\"key fact\": \"Fatigue for about 2 months.\", \"response\": \"Yes\", \"line number\": [1]},\n  {\"key fact\": \"Fatigue did not come on acutely.\", \"response\": \"Yes\", \"line number\": [4]},\n  {\"key fact\": \"No clear cause for the onset of the fatigue.\", \"response\": \"Yes\", \"line number\": [4]},\n  {\"key fact\": \"Patient sleeps a lot.\", \"response\": \"Yes\", \"line number\": [2]},\n  {\"key fact\": \"Patient continues to feel tired despite sleeping a lot.\", \"response\": \"Yes\", \"line number\": [2]},\n  {\"key fact\": \"Patient can still do sport normally (climbing 2-3x per week).\", \"response\": \"Yes\", \"line number\": [6]},\n  {\"key fact\": \"Patient can still cycle normally.\", \"response\": \"Yes\", \"line number\": [6]},\n  {\"key fact\": \"Patient experiences more muscle pain than normal.\", \"response\": \"Yes\", \"line number\": [7]},\n  {\"key fact\": \"Patient experiences more low back pain than normal.\", \"response\": \"Yes\", \"line number\": [7]},\n  {\"key fact\": \"Patient experiences morning stiffness.\", \"response\": \"Yes\", \"line number\": [8]},\n  {\"key fact\": \"Patient has no respiratory symptoms.\", \"response\": \"Yes\", \"line number\": [13]},\n  {\"key fact\": \"Patient has no palpitations.\", \"response\": \"Yes\", \"line number\": [15]},\n  {\"key fact\": \"Patient has no chest pain.\", \"response\": \"Yes\", \"line number\": [15]},\n  {\"key fact\": \"Appetite is stable.\", \"response\": \"Yes\", \"line number\": [16]},\n  {\"key fact\": \"Weight is stable.\", \"response\": \"Yes\", \"line number\": [16]},\n  {\"key fact\": \"Stools are soft.\", \"response\": \"Yes\", \"line number\": [17]},\n  {\"key fact\": \"Defecation frequency is 3-4 times a day.\", \"response\": \"No\", \"line number\": []},\n  {\"key fact\": \"Micturition is normal.\", \"response\": \"Yes\", \"line number\": [18]},\n  {\"key fact\": \"Patient's request is to find out the cause of the fatigue.\", \"response\": \"No\", \"line number\": []},\n  {\"key fact\": \"Blood pressure is 110/60 mmHg.\", \"response\": \"Yes\", \"line number\": [20]},\n  {\"key fact\": \"Pulse is 50-60 beats per minute and regular.\", \"response\": \"Yes\", \"line number\": [21]},\n  {\"key fact\": \"Auscultation of the lungs shows no abnormalities.\", \"response\": \"Yes\", \"line number\": [22]},\n  {\"key fact\": \"Abdomen has lively peristalsis.\", \"response\": \"Yes\", \"line number\": [28]},\n  {\"key fact\": \"Abdomen is not tender.\", \"response\": \"Yes\", \"line number\": [28]},\n  {\"key fact\": \"Patient has low lumbar paravertebral pain.\", \"response\": \"Yes\", \"line number\": [23]},\n  {\"key fact\": \"There are no abnormalities on pressure on the pelvis.\", \"response\": \"Yes\", \"line number\": [24]},\n  {\"key fact\": \"There is no left-right difference in the long back muscles.\", \"response\": \"Yes\", \"line number\": [25]},\n  {\"key fact\": \"Neck muscles are freely mobile.\", \"response\": \"Yes\", \"line number\": [26]},\n  {\"key fact\": \"Patient has had unexplained fatigue for 2 months.\", \"response\": \"Yes\", \"line number\": [1, 29]},\n  {\"key fact\": \"Patient has mild muscle symptoms.\", \"response\": \"Yes\", \"line number\": [7]},\n  {\"key fact\": \"Patient has mild low back symptoms.\", \"response\": \"Yes\", \"line number\": [7]},\n  {\"key fact\": \"There are no alarm symptoms in the patient's symptoms.\", \"response\": \"No\", \"line number\": []},\n  {\"key fact\": \"Blood tests requested: Hb/full blood count.\", \"response\": \"Yes\", \"line number\": [31]},\n  {\"key fact\": \"Blood tests requested: thyroid function.\", \"response\": \"Yes\", \"line number\": [31]},\n  {\"key fact\": \"Blood tests requested: inflammatory parameters.\", \"response\": \"Yes\", \"line number\": [31]},\n  {\"key fact\": \"Further management depends on the blood results.\", \"response\": \"Yes\", \"line number\": [32]}\n]\n```",
+     "refusal": null,
+     "reasoning": null
+    }
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 966,
+   "completion_tokens": 1028,
+   "total_tokens": 1994,
+   "cost": 0.0015234,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0.0015234,
+    "upstream_inference_prompt_cost": 0.0002898,
+    "upstream_inference_completions_cost": 0.0012336
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "created": "2026-12-27T21:51:28+00:00",
+ "repeat": 0,
+ "latency_s": 13.31,
+ "request": {
+  "model": "openai/gpt-6.1-terra",
+  "messages": [
+   {
+    "role": "user",
+    "content": "You will receive a summary and a set of key facts for the same transcript. Your task is to assess if each key fact is inferred from the summary.\n\nInstruction:\nFirst, compare each key fact with the summary.\nSecond, check if the key fact is inferred from the summary and then response \"Yes\" or \"No\" for each key fact. If \"Yes\", specify the line number(s) of the summary sentence(s) relevant to each key fact. \n\nProvide your answer in JSON format. The answer should be a list of dictionaries whose keys are \"key fact\", \"response\", and \"line number\":\n[{\"key fact\": \"first key fact\", \"response\": \"Yes\", \"line number\": [1]}, {\"key fact\": \"second key fact\", \"response\": \"No\", \"line number\": []}, {\"key fact\": \"third key fact\", \"response\": \"Yes\", \"line number\": [1, 2, 3]}]\n\nSummary:\n[1] Klachten van spanning in het lichaam, stijve spieren, snel ademen en voelbare hartkloppingen.\n[2] Drukke baan als arts interne geneeskunde met fulltime 38-urig contract, lange dagen, onderbezetting en frequente verzoeken voor extra diensten.\n[3] Onzekerheid over werk en moeite met nee zeggen; schuldgevoel naar collega's bij nee zeggen.\n[4] Hartkloppingen treden vaak spontaan op tijdens rustmomenten, bijvoorbeeld in bad of bij naar bed gaan; geen klachten bij inspanning.\n[5] Hartslag wordt als regelmatig ervaren, niet onregelmatig; soms voelbaar in de hals en soms hoorbaar.\n[6] Geen pijn op de borst.\n[7] Geen duizeligheid of licht in het hoofd.\n[8] Snel ademen kan benauwd aanvoelen, ook op rustmomenten en op de wc op werk.\n[9] Klachten bestaan al maanden en zijn de laatste twee weken bijna dagelijks toegenomen.\n[10] Een episode duurt soms ongeveer een half uur en trekt vaak spontaan weg.\n[11] Inslapen moeizaam door piekeren over de volgende werkdag; doorslapen gaat goed; slaapt naar eigen schatting ongeveer 6 uur; soms tot twaalf uur wakker.\n[12] Bedtijd tussen 22:00 en 22:30; opstaan rond 06:15.\n[13] Op niet-werkdagen meer moe en lang slapen; valt dan sneller in slaap.\n[14] Vermoeidheid.\n[15] Geen buikklachten.\n[16] Vraagt zich af of een somatische oorzaak, bijvoorbeeld bloedarmoede, kan worden uitgesloten.\n[17] Vraagt of een gesprek met de praktijkondersteuner verstandig is.\n[18] Goed steunsysteem: woont met huisgenoten die arts zijn, veel vrienden en collega's in het vak, en kan erover praten.\n[19] Bloeddruk 120/60 mmHg.\n[20] Hartslag circa 65/min.\n[21] Zuurstofsaturatie 98%.\n[22] Ademfrequentie 14/min bij rustig adempatroon.\n[23] Longauscultatie: goed ademgeruis over alle longvelden, geen bijgeluiden.\n[24] Hartauscultatie: normale harttonen, geen souffles.\n[25] Buikonderzoek overgeslagen omdat patiënt geen buikklachten aangeeft.\n[26] Lichamelijk onderzoek volledig goed.\n[27] Mogelijk overspannen door werk, in een periode van overbelasting met randje burn-out als werkhypothese.\n[28] Somatische oorzaken, waaronder anemie en schildklier-, lever- of nierfunctiestoornissen, dienen via bloedonderzoek te worden uitgesloten; lichamelijk onderzoek was volledig goed.\n[29] Bloedonderzoek aanvragen: Hb, schildklierwaarden, leverfunctie en nierfunctie om somatische oorzaken uit te sluiten.\n[30] Vandaag aan de balie een afspraak maken bij de praktijkondersteuner geestelijke gezondheidszorg; hierop hoeft niet te worden gewacht tot de bloeduitslag bekend is.\n[31] Bloeduitslag is binnen twee werkdagen beschikbaar; patiënt kan de praktijk bellen of de uitslag online in het portaal bekijken.\n[32] Advies: actieve ontspanningsmomenten inbouwen, een paar keer per week dingen doen waar energie uit gehaald wordt.\n[33] Advies: regelmaat houden met op tijd opstaan en op tijd naar bed gaan.\n[34] Advies: bij aanwezigheid van een arbodienst in het ziekenhuis een afspraak maken met de arboarts voor tips en mogelijk aanpassing van contract of roosters.\n[35] Terugkomen op het spreekuur bij vragen, toename van klachten of aanhoudende zorgen.\n\n40 key facts:\nSinds enkele maanden heeft patiënt hartkloppingen.\nSinds enkele maanden heeft patiënt een snelle ademhaling.\nDe klachten zijn toegenomen in de afgelopen 2 weken.\nDe klachten treden vooral in rust op.\nPatiënt heeft geen pijn op de borst.\nPatiënt merkt geen onregelmatige hartslag.\nPatiënt ervaart geen duizeligheid.\nPatiënt ervaart geen licht gevoel in het hoofd.\nPatiënt heeft soms benauwdheid bij snelle ademhaling.\nPatiënt ervaart benauwdheid ook op het werk.\nPatiënt heeft moeite met inslapen door piekeren over werk.\nPatiënt slaapt gemiddeld ongeveer 6 uur per nacht.\nPatiënt werkt fulltime (38 uur per week).\nPatiënt maakt regelmatig langere werkdagen.\nPatiënt vraagt of er een somatische oorzaak voor de klachten is.\nPatiënt vraagt of het zinvol is om met een professional te praten.\nBloeddruk is 120/60 mmHg.\nPols is 65/minuut regulair.\nZuurstofsaturatie is 98%.\nAdemfrequentie is 14/minuut.\nBij auscultatie van het hart zijn normale harttonen hoorbaar.\nBij auscultatie van het hart zijn geen souffles hoorbaar.\nBij auscultatie van het hart is het hartritme regulair.\nBij auscultatie van het hart is het ritme equaal.\nBij auscultatie van de longen worden geen afwijkingen gehoord.\nDe klachten passen bij overspannenheid met spanningsklachten.\nDe spanningsklachten uiten zich in hartkloppingen.\nDe spanningsklachten uiten zich in een snelle ademhaling.\nDe spanningsklachten uiten zich in slaapproblemen.\nEen somatische oorzaak voor de klachten is nog niet geheel uitgesloten.\nEr is aanvullend bloedonderzoek aangevraagd voor Hb.\nEr is aanvullend bloedonderzoek aangevraagd voor de schildklierfunctie.\nEr is aanvullend bloedonderzoek aangevraagd voor de leverfunctie.\nEr is aanvullend bloedonderzoek aangevraagd voor de nierfunctie.\nPatiënt krijgt een verwijzing of maakt een afspraak bij de POH-GGZ voor begeleiding bij spanningsklachten.\nPatiënt krijgt leefstijladvies om actieve ontspanningsmomenten in te bouwen.\nPatiënt krijgt leefstijladvies om dagstructuur en regelmaat te behouden.\nPatiënt krijgt het advies contact op te nemen met de arbodienst voor ondersteuning bij werkgerelateerde stress.\nAls de klachten toenemen, krijgt patiënt het advies terug te komen op het spreekuur.\nBij ongerustheid krijgt patiënt het advies terug te komen op het spreekuur.\n"
+   }
+  ],
+  "reasoning": {
+   "enabled": false
+  },
+  "provider": {
+   "order": [
+    "openai"
+   ],
+   "allow_fallbacks": false,
+   "require_parameters": true
+  },
+  "usage": {
+   "include": true
+  },
+  "seed": 0,
+  "max_tokens": 8192
+ },
+ "response": {
+  "id": "gen-1798408275-jRpinB3bMeBgXtVPygCD",
+  "object": "chat.completion",
+  "created": 1798408275,
+  "model": "openai/gpt-6.1-terra",
+  "provider": "OpenAI",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+   {
+    "index": 0,
+    "logprobs": null,
+    "finish_reason": "stop",
+    "native_finish_reason": "completed",
+    "message": {
+     "role": "assistant",
+     "content": "[\n  {\"key fact\":\"Sinds enkele maanden heeft patiënt hartkloppingen.\",\"response\":\"Yes\",\"line number\":[1,9]},\n  {\"key fact\":\"Sinds enkele maanden heeft patiënt een snelle ademhaling.\",\"response\":\"Yes\",\"line number\":[1,9]},\n  {\"key fact\":\"De klachten zijn toegenomen in de afgelopen 2 weken.\",\"response\":\"Yes\",\"line number\":[9]},\n  {\"key fact\":\"De klachten treden vooral in rust op.\",\"response\":\"Yes\",\"line number\":[4,8]},\n  {\"key fact\":\"Patiënt heeft geen pijn op de borst.\",\"response\":\"Yes\",\"line number\":[6]},\n  {\"key fact\":\"Patiënt merkt geen onregelmatige hartslag.\",\"response\":\"Yes\",\"line number\":[5]},\n  {\"key fact\":\"Patiënt ervaart geen duizeligheid.\",\"response\":\"Yes\",\"line number\":[7]},\n  {\"key fact\":\"Patiënt ervaart geen licht gevoel in het hoofd.\",\"response\":\"Yes\",\"line number\":[7]},\n  {\"key fact\":\"Patiënt heeft soms benauwdheid bij snelle ademhaling.\",\"response\":\"Yes\",\"line number\":[8]},\n  {\"key fact\":\"Patiënt ervaart benauwdheid ook op het werk.\",\"response\":\"Yes\",\"line number\":[8]},\n  {\"key fact\":\"Patiënt heeft moeite met inslapen door piekeren over werk.\",\"response\":\"Yes\",\"line number\":[11]},\n  {\"key fact\":\"Patiënt slaapt gemiddeld ongeveer 6 uur per nacht.\",\"response\":\"Yes\",\"line number\":[11]},\n  {\"key fact\":\"Patiënt werkt fulltime (38 uur per week).\",\"response\":\"Yes\",\"line number\":[2]},\n  {\"key fact\":\"Patiënt maakt regelmatig langere werkdagen.\",\"response\":\"Yes\",\"line number\":[2]},\n  {\"key fact\":\"Patiënt vraagt of er een somatische oorzaak voor de klachten is.\",\"response\":\"Yes\",\"line number\":[16]},\n  {\"key fact\":\"Patiënt vraagt of het zinvol is om met een professional te praten.\",\"response\":\"Yes\",\"line number\":[17]},\n  {\"key fact\":\"Bloeddruk is 120/60 mmHg.\",\"response\":\"Yes\",\"line number\":[19]},\n  {\"key fact\":\"Pols is 65/minuut regulair.\",\"response\":\"No\",\"line number\":[]},\n  {\"key fact\":\"Zuurstofsaturatie is 98%.\",\"response\":\"Yes\",\"line number\":[21]},\n  {\"key fact\":\"Ademfrequentie is 14/minuut.\",\"response\":\"Yes\",\"line number\":[22]},\n  {\"key fact\":\"Bij auscultatie van het hart zijn normale harttonen hoorbaar.\",\"response\":\"Yes\",\"line number\":[24]},\n  {\"key fact\":\"Bij auscultatie van het hart zijn geen souffles hoorbaar.\",\"response\":\"Yes\",\"line number\":[24]},\n  {\"key fact\":\"Bij auscultatie van het hart is het hartritme regulair.\",\"response\":\"No\",\"line number\":[]},\n  {\"key fact\":\"Bij auscultatie van het hart is het ritme equaal.\",\"response\":\"No\",\"line number\":[]},\n  {\"key fact\":\"Bij auscultatie van de longen worden geen afwijkingen gehoord.\",\"response\":\"Yes\",\"line number\":[23]},\n  {\"key fact\":\"De klachten passen bij overspannenheid met spanningsklachten.\",\"response\":\"Yes\",\"line number\":[1,27]},\n  {\"key fact\":\"De spanningsklachten uiten zich in hartkloppingen.\",\"response\":\"Yes\",\"line number\":[1,27]},\n  {\"key fact\":\"De spanningsklachten uiten zich in een snelle ademhaling.\",\"response\":\"Yes\",\"line number\":[1,27]},\n  {\"key fact\":\"De spanningsklachten uiten zich in slaapproblemen.\",\"response\":\"Yes\",\"line number\":[11,27]},\n  {\"key fact\":\"Een somatische oorzaak voor de klachten is nog niet geheel uitgesloten.\",\"response\":\"Yes\",\"line number\":[28,29]},\n  {\"key fact\":\"Er is aanvullend bloedonderzoek aangevraagd voor Hb.\",\"response\":\"Yes\",\"line number\":[29]},\n  {\"key fact\":\"Er is aanvullend bloedonderzoek aangevraagd voor de schildklierfunctie.\",\"response\":\"Yes\",\"line number\":[29]},\n  {\"key fact\":\"Er is aanvullend bloedonderzoek aangevraagd voor de leverfunctie.\",\"response\":\"Yes\",\"line number\":[29]},\n  {\"key fact\":\"Er is aanvullend bloedonderzoek aangevraagd voor de nierfunctie.\",\"response\":\"Yes\",\"line number\":[29]},\n  {\"key fact\":\"Patiënt krijgt een verwijzing of maakt een afspraak bij de POH-GGZ voor begeleiding bij spanningsklachten.\",\"response\":\"Yes\",\"line number\":[27,30]},\n  {\"key fact\":\"Patiënt krijgt leefstijladvies om actieve ontspanningsmomenten in te bouwen.\",\"response\":\"Yes\",\"line number\":[32]},\n  {\"key fact\":\"Patiënt krijgt leefstijladvies om dagstructuur en regelmaat te behouden.\",\"response\":\"Yes\",\"line number\":[33]},\n  {\"key fact\":\"Patiënt krijgt het advies contact op te nemen met de arbodienst voor ondersteuning bij werkgerelateerde stress.\",\"response\":\"Yes\",\"line number\":[27,34]},\n  {\"key fact\":\"Als de klachten toenemen, krijgt patiënt het advies terug te komen op het spreekuur.\",\"response\":\"Yes\",\"line number\":[35]},\n  {\"key fact\":\"Bij ongerustheid krijgt patiënt het advies terug te komen op het spreekuur.\",\"response\":\"Yes\",\"line number\":[35]}\n]",
+     "refusal": null,
+     "reasoning": null
+    }
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1562,
+   "completion_tokens": 1143,
+   "total_tokens": 2705,
+   "cost": 0.00766675,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 1559,
+    "audio_tokens": 0,
+    "video_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 1559
+    }
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0.00766675,
+    "upstream_inference_prompt_cost": 0.00195175,
+    "upstream_inference_completions_cost": 0.005715
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+}

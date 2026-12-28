@@ -72,6 +72,28 @@ def _pace() -> None:
     _last_start = time.monotonic()
 
 
+def _read_stream(resp) -> dict:
+    """Read a streamed (SSE) answer and return it in the normal, non-streamed shape.
+    Streaming keeps the connection busy, so TULIP does not drop answers that take over ~60 s."""
+    parts, finish, usage, model = [], None, {}, MODEL
+    for raw in resp:
+        line = raw.decode("utf-8").strip()
+        if not line.startswith("data:"):
+            continue
+        chunk = line[5:].strip()
+        if chunk == "[DONE]":
+            break
+        d = json.loads(chunk)
+        model = d.get("model", model)
+        if d.get("usage"):
+            usage = d["usage"]
+        for c in d.get("choices") or []:
+            parts.append((c.get("delta") or {}).get("content") or "")
+            finish = c.get("finish_reason") or finish
+    return {"choices": [{"message": {"content": "".join(parts)}, "finish_reason": finish}],
+            "usage": usage, "model": model}
+
+
 def chat(prompt: str, max_tokens: int = 8192, temperature: float = 0.0, repeat: int = 0,
          use_cache: bool = True) -> Completion:
     body = {
@@ -89,7 +111,8 @@ def chat(prompt: str, max_tokens: int = 8192, temperature: float = 0.0, repeat: 
         rec = json.loads(path.read_text(encoding="utf-8"))
         return Completion(rec["text"], rec["finish_reason"], rec["usage"], rec["latency_s"], True, h)
 
-    data = json.dumps(body).encode("utf-8")
+    # stream fields are sent but not part of the cache key (h is computed from body above)
+    data = json.dumps({**body, "stream": True, "stream_options": {"include_usage": True}}).encode("utf-8")
     headers = {"Authorization": f"Bearer {api_key()}", "Content-Type": "application/json", **HEADERS}
     last = None
     for attempt in range(MAX_ATTEMPTS):
@@ -98,7 +121,7 @@ def chat(prompt: str, max_tokens: int = 8192, temperature: float = 0.0, repeat: 
         try:
             req = urllib.request.Request(URL, data=data, headers=headers, method="POST")
             with urllib.request.urlopen(req, timeout=TIMEOUT_S) as resp:
-                out = json.loads(resp.read().decode("utf-8"))
+                out = _read_stream(resp)
             break
         except urllib.error.HTTPError as e:
             last = f"HTTP {e.code}: {e.read().decode('utf-8', 'replace')[:300]}"
