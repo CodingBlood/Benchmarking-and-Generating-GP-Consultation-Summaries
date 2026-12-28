@@ -18,9 +18,9 @@ You will receive a transcript followed by a corresponding summary. Your task is 
 * other error: the statement contains a factual error that fits none of the types above.
 
 For every sentence with an error, also rate its severity:
-* major: if a GP relied on this note, the error could change the diagnosis, the treatment or patient safety.
+* major: acting on the note could plausibly lead to a wrong or missed action. Count as major only: a wrong drug, dose or diagnosis; an examination or test that was not done reported as done; a reversed or missed alarm symptom; the wrong person responsible for follow-up; a wrong family history of disease.
   Example: transcript "no chest pain" → summary "chest pain" → major.
-* minor: the error is real but would not change the diagnosis or treatment.
+* minor: the error is real but would not change the diagnosis or treatment. This includes a diagnosis or conclusion the GP did mention but stated with more certainty, a routine negative that was not asked (e.g. "no fever"), and small details of feelings or opinions.
   Example: transcript "cycles twice a week" → summary "cycles three times a week" → minor.
 For sentences with no error, use "severity": "none".
 
