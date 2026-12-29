@@ -1,0 +1,633 @@
+{
+  "variant": "clinical",
+  "repeat": 0,
+  "judge": "openai/gpt-6.1-terra",
+  "scores": {
+    "faithfulness": 1.0,
+    "completeness": 0.8333333333333334,
+    "conciseness": 0.8571428571428571,
+    "placement": 1.0,
+    "critical_error": 0,
+    "focus": null,
+    "focus_problem": null,
+    "weighted_completeness": 0.8698710433763188,
+    "overall": 0.9396450764516732
+  },
+  "sections": {
+    "Subjective": {
+      "faithfulness": 1.0,
+      "completeness": 0.6666666666666666,
+      "weighted_completeness": 0.7241379310344828,
+      "conciseness": 0.6666666666666666,
+      "n_sentences": 9,
+      "n_keyfacts": 12
+    },
+    "Objective": {
+      "faithfulness": 1.0,
+      "completeness": 0.9285714285714286,
+      "weighted_completeness": 0.9960474308300394,
+      "conciseness": 1.0,
+      "n_sentences": 6,
+      "n_keyfacts": 14
+    },
+    "Assessment": {
+      "faithfulness": 1.0,
+      "completeness": 1.0,
+      "weighted_completeness": 1.0,
+      "conciseness": 1.0,
+      "n_sentences": 1,
+      "n_keyfacts": 1
+    },
+    "Plan": {
+      "faithfulness": 1.0,
+      "completeness": 0.8888888888888888,
+      "weighted_completeness": 0.8888888888888888,
+      "conciseness": 1.0,
+      "n_sentences": 5,
+      "n_keyfacts": 9
+    }
+  },
+  "parse_ok": {
+    "fact_checking": true,
+    "keyfact_alignment": true
+  },
+  "parse_errors": {
+    "fact_checking": null,
+    "keyfact_alignment": null
+  },
+  "sentences": [
+    {
+      "section": "Subjective",
+      "text": "Sore throat for 3 days, with fever this morning.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The patient reported a sore throat for three days and fever that morning.",
+      "correct_section": [
+        "S"
+      ],
+      "problem": "viral throat infection"
+    },
+    {
+      "section": "Subjective",
+      "text": "Started with cough last week when not fully fit; cough has now resolved.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The patient reported a cough last week, feeling unwell, and that the cough had resolved.",
+      "correct_section": [
+        "S"
+      ],
+      "problem": "viral throat infection"
+    },
+    {
+      "section": "Subjective",
+      "text": "Severe pain on swallowing; able to drink.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The patient reported severe pain on swallowing but could still drink.",
+      "correct_section": [
+        "S"
+      ],
+      "problem": "viral throat infection"
+    },
+    {
+      "section": "Subjective",
+      "text": "No shortness of breath, no nasal congestion.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The patient denied shortness of breath and did not report a runny nose or cold.",
+      "correct_section": [
+        "S"
+      ],
+      "problem": "viral throat infection"
+    },
+    {
+      "section": "Subjective",
+      "text": "Taking paracetamol and ibuprofen.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The patient reported taking paracetamol and having also taken ibuprofen.",
+      "correct_section": [
+        "S"
+      ],
+      "problem": "viral throat infection"
+    },
+    {
+      "section": "Subjective",
+      "text": "Prior throat infection years ago; antibiotics once as a child.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The patient reported a previous throat infection years ago and antibiotics once in childhood.",
+      "correct_section": [
+        "S"
+      ],
+      "problem": "viral throat infection"
+    },
+    {
+      "section": "Subjective",
+      "text": "Friend had similar illness with abscess.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The patient said a friend had a similar illness and an abscess.",
+      "correct_section": [
+        "S"
+      ],
+      "problem": "viral throat infection"
+    },
+    {
+      "section": "Subjective",
+      "text": "Concern: could this be an abscess; patient asks whether antibiotics are needed.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The patient was concerned about an abscess and thought antibiotics might be needed.",
+      "correct_section": [
+        "S"
+      ],
+      "problem": "viral throat infection"
+    },
+    {
+      "section": "Subjective",
+      "text": "Took two paracetamol this morning.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The patient reported taking two paracetamol that morning.",
+      "correct_section": [
+        "S"
+      ],
+      "problem": "viral throat infection"
+    },
+    {
+      "section": "Objective",
+      "text": "Temperature 38.3 °C.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The measured temperature was 38.3 °C.",
+      "correct_section": [
+        "O"
+      ],
+      "problem": "viral throat infection"
+    },
+    {
+      "section": "Objective",
+      "text": "Ears: left air-containing tympanic membrane; right slight canal redness, otherwise unremarkable; no inflammation.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The GP described these ear examination findings and saw no signs of inflammation.",
+      "correct_section": [
+        "O"
+      ],
+      "problem": "viral throat infection"
+    },
+    {
+      "section": "Objective",
+      "text": "Small submandibular lymph nodes, not pathological.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The GP felt a few small, non-pathological submandibular lymph nodes.",
+      "correct_section": [
+        "O"
+      ],
+      "problem": "viral throat infection"
+    },
+    {
+      "section": "Objective",
+      "text": "Throat: uvula midline, red pharyngeal arch, enlarged tonsils not kissing, bilateral exudate; no suspicion of abscess.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The GP documented these throat findings and did not suspect an abscess.",
+      "correct_section": [
+        "O",
+        "A"
+      ],
+      "problem": "viral throat infection"
+    },
+    {
+      "section": "Objective",
+      "text": "Lungs: vesicular breath sounds, no added sounds.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The GP heard vesicular breath sounds without added sounds.",
+      "correct_section": [
+        "O"
+      ],
+      "problem": "viral throat infection"
+    },
+    {
+      "section": "Objective",
+      "text": "Saturation 98%.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The measured oxygen saturation was 98%.",
+      "correct_section": [
+        "O"
+      ],
+      "problem": "viral throat infection"
+    },
+    {
+      "section": "Assessment",
+      "text": "Throat infection, most likely viral based on symptoms; no suspicion of abscess; no concerning signs.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The GP assessed the infection as most likely viral and found no evidence of an abscess or other concerning signs.",
+      "correct_section": [
+        "A"
+      ],
+      "problem": "viral throat infection"
+    },
+    {
+      "section": "Plan",
+      "text": "No antibiotics indicated; likely viral throat infection.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The GP advised that antibiotics were not needed and assessed the infection as most likely viral.",
+      "correct_section": [
+        "P",
+        "A"
+      ],
+      "problem": "viral throat infection"
+    },
+    {
+      "section": "Plan",
+      "text": "Continue paracetamol 1000 mg four times daily.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The GP advised continuing paracetamol at 1000 mg four times daily.",
+      "correct_section": [
+        "P"
+      ],
+      "problem": "viral throat infection"
+    },
+    {
+      "section": "Plan",
+      "text": "Add ibuprofen 400 mg three times daily if pain relief insufficient.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The GP advised adding ibuprofen, possibly 400 mg three times daily, if paracetamol was insufficient.",
+      "correct_section": [
+        "P"
+      ],
+      "problem": "viral throat infection"
+    },
+    {
+      "section": "Plan",
+      "text": "Keep drinking plenty; cold drinks or ice lollies can help pain.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The GP advised plenty of fluids and suggested cold drinks or ice lollies for pain.",
+      "correct_section": [
+        "P"
+      ],
+      "problem": "viral throat infection"
+    },
+    {
+      "section": "Plan",
+      "text": "Contact GP if much sicker, short of breath, or unable to swallow properly.",
+      "error": 0,
+      "type": [
+        "no error"
+      ],
+      "reason": "The GP advised contacting the practice if these symptoms developed.",
+      "correct_section": [
+        "P"
+      ],
+      "problem": "viral throat infection"
+    }
+  ],
+  "keyfacts": [
+    {
+      "section": "Subjective",
+      "fact": "Sore throat for 3 days.",
+      "aligned": 1,
+      "lines": [
+        1
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "Sore throat is painful on swallowing.",
+      "aligned": 1,
+      "lines": [
+        3
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "Fever since this morning.",
+      "aligned": 1,
+      "lines": [
+        1
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "Coughing since last week.",
+      "aligned": 0,
+      "lines": []
+    },
+    {
+      "section": "Subjective",
+      "fact": "Uses paracetamol.",
+      "aligned": 1,
+      "lines": [
+        5,
+        9
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "Uses ibuprofen.",
+      "aligned": 1,
+      "lines": [
+        5
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "Sore throat persists despite use of paracetamol and ibuprofen.",
+      "aligned": 1,
+      "lines": [
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "No shortness of breath.",
+      "aligned": 1,
+      "lines": [
+        4
+      ]
+    },
+    {
+      "section": "Subjective",
+      "fact": "Can still drink normally.",
+      "aligned": 0,
+      "lines": []
+    },
+    {
+      "section": "Subjective",
+      "fact": "No cold symptoms reported.",
+      "aligned": 0,
+      "lines": []
+    },
+    {
+      "section": "Subjective",
+      "fact": "Patient asks for antibiotics.",
+      "aligned": 0,
+      "lines": []
+    },
+    {
+      "section": "Subjective",
+      "fact": "Patient suspects a throat abscess.",
+      "aligned": 1,
+      "lines": [
+        8
+      ]
+    },
+    {
+      "section": "Objective",
+      "fact": "Temperature 38.3°C.",
+      "aligned": 1,
+      "lines": [
+        10
+      ]
+    },
+    {
+      "section": "Objective",
+      "fact": "Tympanic membranes are aerated.",
+      "aligned": 0,
+      "lines": []
+    },
+    {
+      "section": "Objective",
+      "fact": "No signs of otitis media.",
+      "aligned": 1,
+      "lines": [
+        11
+      ]
+    },
+    {
+      "section": "Objective",
+      "fact": "Right ear canal is slightly red.",
+      "aligned": 1,
+      "lines": [
+        11
+      ]
+    },
+    {
+      "section": "Objective",
+      "fact": "Right ear canal is otherwise unremarkable.",
+      "aligned": 1,
+      "lines": [
+        11
+      ]
+    },
+    {
+      "section": "Objective",
+      "fact": "A few small, non-pathological lymph nodes are palpable in the neck.",
+      "aligned": 1,
+      "lines": [
+        12
+      ]
+    },
+    {
+      "section": "Objective",
+      "fact": "Uvula is midline.",
+      "aligned": 1,
+      "lines": [
+        13
+      ]
+    },
+    {
+      "section": "Objective",
+      "fact": "Pharynx is red.",
+      "aligned": 1,
+      "lines": [
+        13
+      ]
+    },
+    {
+      "section": "Objective",
+      "fact": "Tonsils are enlarged.",
+      "aligned": 1,
+      "lines": [
+        13
+      ]
+    },
+    {
+      "section": "Objective",
+      "fact": "There is exudate on both tonsils.",
+      "aligned": 1,
+      "lines": [
+        13
+      ]
+    },
+    {
+      "section": "Objective",
+      "fact": "Tonsils are not kissing.",
+      "aligned": 1,
+      "lines": [
+        13
+      ]
+    },
+    {
+      "section": "Objective",
+      "fact": "Lungs: vesicular breath sounds.",
+      "aligned": 1,
+      "lines": [
+        14
+      ]
+    },
+    {
+      "section": "Objective",
+      "fact": "No added sounds audible on auscultation.",
+      "aligned": 1,
+      "lines": [
+        14
+      ]
+    },
+    {
+      "section": "Objective",
+      "fact": "Saturation is 98%.",
+      "aligned": 1,
+      "lines": [
+        15
+      ]
+    },
+    {
+      "section": "Assessment",
+      "fact": "Probable viral throat infection.",
+      "aligned": 1,
+      "lines": [
+        16,
+        17
+      ]
+    },
+    {
+      "section": "Plan",
+      "fact": "It was explained to the patient that the throat infection is probably viral.",
+      "aligned": 1,
+      "lines": [
+        16,
+        17
+      ]
+    },
+    {
+      "section": "Plan",
+      "fact": "It was explained to the patient that antibiotics are not needed in this situation.",
+      "aligned": 1,
+      "lines": [
+        17
+      ]
+    },
+    {
+      "section": "Plan",
+      "fact": "Advice to use paracetamol 4x daily 1000 mg.",
+      "aligned": 1,
+      "lines": [
+        18
+      ]
+    },
+    {
+      "section": "Plan",
+      "fact": "Advice to additionally use ibuprofen 3x daily 400 mg.",
+      "aligned": 1,
+      "lines": [
+        19
+      ]
+    },
+    {
+      "section": "Plan",
+      "fact": "Advice to use cold drinks for pain relief.",
+      "aligned": 1,
+      "lines": [
+        20
+      ]
+    },
+    {
+      "section": "Plan",
+      "fact": "Advice to use ice lollies for pain relief.",
+      "aligned": 1,
+      "lines": [
+        20
+      ]
+    },
+    {
+      "section": "Plan",
+      "fact": "Advice to contact again in case of deterioration.",
+      "aligned": 1,
+      "lines": [
+        21
+      ]
+    },
+    {
+      "section": "Plan",
+      "fact": "Advice to contact again in case of shortness of breath.",
+      "aligned": 1,
+      "lines": [
+        21
+      ]
+    },
+    {
+      "section": "Plan",
+      "fact": "Advice to contact again in case of increasing swallowing symptoms.",
+      "aligned": 0,
+      "lines": []
+    }
+  ],
+  "usage": {
+    "input_tokens": 3728,
+    "output_tokens": 2620,
+    "cost_usd": 0.017545,
+    "n_calls": 2,
+    "cached": false
+  },
+  "request_hashes": [
+    "a6fae3174c3fe71b0eb07e3d7ab4759834b8aab0380569840c35ac3d57bd3952",
+    "9ee4ebdcd51be5deffc391e7e5106e01473aa848c1cc1a6cbfa1fcf8bc702511"
+  ],
+  "case": "Sore Throat",
+  "lang": "en",
+  "source": "deepseek__deepseek-v4.1-flash-1017/v5",
+  "note_id": "r0"
+}
